@@ -1,0 +1,914 @@
+[
+  {
+    "surahNumber": 1,
+    "nameArabic": "الفاتحة",
+    "nameEnglish": "The Opening",
+    "revelationType": "Meccan",
+    "totalAyahs": 7,
+    "revelationOrder": 5
+  },
+  {
+    "surahNumber": 2,
+    "nameArabic": "البقرة",
+    "nameEnglish": "The Cow",
+    "revelationType": "Medinan",
+    "totalAyahs": 286,
+    "revelationOrder": 87
+  },
+  {
+    "surahNumber": 3,
+    "nameArabic": "آل عمران",
+    "nameEnglish": "The Family of Imraan",
+    "revelationType": "Medinan",
+    "totalAyahs": 200,
+    "revelationOrder": 89
+  },
+  {
+    "surahNumber": 4,
+    "nameArabic": "النساء",
+    "nameEnglish": "The Women",
+    "revelationType": "Medinan",
+    "totalAyahs": 176,
+    "revelationOrder": 92
+  },
+  {
+    "surahNumber": 5,
+    "nameArabic": "المائدة",
+    "nameEnglish": "The Table",
+    "revelationType": "Medinan",
+    "totalAyahs": 120,
+    "revelationOrder": 112
+  },
+  {
+    "surahNumber": 6,
+    "nameArabic": "الأنعام",
+    "nameEnglish": "The Cattle",
+    "revelationType": "Meccan",
+    "totalAyahs": 165,
+    "revelationOrder": 55
+  },
+  {
+    "surahNumber": 7,
+    "nameArabic": "الأعراف",
+    "nameEnglish": "The Heights",
+    "revelationType": "Meccan",
+    "totalAyahs": 206,
+    "revelationOrder": 39
+  },
+  {
+    "surahNumber": 8,
+    "nameArabic": "الأنفال",
+    "nameEnglish": "The Spoils of War",
+    "revelationType": "Medinan",
+    "totalAyahs": 75,
+    "revelationOrder": 88
+  },
+  {
+    "surahNumber": 9,
+    "nameArabic": "التوبة",
+    "nameEnglish": "The Repentance",
+    "revelationType": "Medinan",
+    "totalAyahs": 129,
+    "revelationOrder": 113
+  },
+  {
+    "surahNumber": 10,
+    "nameArabic": "يونس",
+    "nameEnglish": "Jonas",
+    "revelationType": "Meccan",
+    "totalAyahs": 109,
+    "revelationOrder": 51
+  },
+  {
+    "surahNumber": 11,
+    "nameArabic": "هود",
+    "nameEnglish": "Hud",
+    "revelationType": "Meccan",
+    "totalAyahs": 123,
+    "revelationOrder": 52
+  },
+  {
+    "surahNumber": 12,
+    "nameArabic": "يوسف",
+    "nameEnglish": "Joseph",
+    "revelationType": "Meccan",
+    "totalAyahs": 111,
+    "revelationOrder": 53
+  },
+  {
+    "surahNumber": 13,
+    "nameArabic": "الرعد",
+    "nameEnglish": "The Thunder",
+    "revelationType": "Medinan",
+    "totalAyahs": 43,
+    "revelationOrder": 96
+  },
+  {
+    "surahNumber": 14,
+    "nameArabic": "ابراهيم",
+    "nameEnglish": "Abraham",
+    "revelationType": "Meccan",
+    "totalAyahs": 52,
+    "revelationOrder": 72
+  },
+  {
+    "surahNumber": 15,
+    "nameArabic": "الحجر",
+    "nameEnglish": "The Rock",
+    "revelationType": "Meccan",
+    "totalAyahs": 99,
+    "revelationOrder": 54
+  },
+  {
+    "surahNumber": 16,
+    "nameArabic": "النحل",
+    "nameEnglish": "The Bee",
+    "revelationType": "Meccan",
+    "totalAyahs": 128,
+    "revelationOrder": 70
+  },
+  {
+    "surahNumber": 17,
+    "nameArabic": "الإسراء",
+    "nameEnglish": "The Night Journey",
+    "revelationType": "Meccan",
+    "totalAyahs": 111,
+    "revelationOrder": 50
+  },
+  {
+    "surahNumber": 18,
+    "nameArabic": "الكهف",
+    "nameEnglish": "The Cave",
+    "revelationType": "Meccan",
+    "totalAyahs": 110,
+    "revelationOrder": 69
+  },
+  {
+    "surahNumber": 19,
+    "nameArabic": "مريم",
+    "nameEnglish": "Mary",
+    "revelationType": "Meccan",
+    "totalAyahs": 98,
+    "revelationOrder": 44
+  },
+  {
+    "surahNumber": 20,
+    "nameArabic": "طه",
+    "nameEnglish": "Taa-Haa",
+    "revelationType": "Meccan",
+    "totalAyahs": 135,
+    "revelationOrder": 45
+  },
+  {
+    "surahNumber": 21,
+    "nameArabic": "الأنبياء",
+    "nameEnglish": "The Prophets",
+    "revelationType": "Meccan",
+    "totalAyahs": 112,
+    "revelationOrder": 73
+  },
+  {
+    "surahNumber": 22,
+    "nameArabic": "الحج",
+    "nameEnglish": "The Pilgrimage",
+    "revelationType": "Medinan",
+    "totalAyahs": 78,
+    "revelationOrder": 103
+  },
+  {
+    "surahNumber": 23,
+    "nameArabic": "المؤمنون",
+    "nameEnglish": "The Believers",
+    "revelationType": "Meccan",
+    "totalAyahs": 118,
+    "revelationOrder": 74
+  },
+  {
+    "surahNumber": 24,
+    "nameArabic": "النور",
+    "nameEnglish": "The Light",
+    "revelationType": "Medinan",
+    "totalAyahs": 64,
+    "revelationOrder": 102
+  },
+  {
+    "surahNumber": 25,
+    "nameArabic": "الفرقان",
+    "nameEnglish": "The Criterion",
+    "revelationType": "Meccan",
+    "totalAyahs": 77,
+    "revelationOrder": 42
+  },
+  {
+    "surahNumber": 26,
+    "nameArabic": "الشعراء",
+    "nameEnglish": "The Poets",
+    "revelationType": "Meccan",
+    "totalAyahs": 227,
+    "revelationOrder": 47
+  },
+  {
+    "surahNumber": 27,
+    "nameArabic": "النمل",
+    "nameEnglish": "The Ant",
+    "revelationType": "Meccan",
+    "totalAyahs": 93,
+    "revelationOrder": 48
+  },
+  {
+    "surahNumber": 28,
+    "nameArabic": "القصص",
+    "nameEnglish": "The Stories",
+    "revelationType": "Meccan",
+    "totalAyahs": 88,
+    "revelationOrder": 49
+  },
+  {
+    "surahNumber": 29,
+    "nameArabic": "العنكبوت",
+    "nameEnglish": "The Spider",
+    "revelationType": "Meccan",
+    "totalAyahs": 69,
+    "revelationOrder": 85
+  },
+  {
+    "surahNumber": 30,
+    "nameArabic": "الروم",
+    "nameEnglish": "The Romans",
+    "revelationType": "Meccan",
+    "totalAyahs": 60,
+    "revelationOrder": 84
+  },
+  {
+    "surahNumber": 31,
+    "nameArabic": "لقمان",
+    "nameEnglish": "Luqman",
+    "revelationType": "Meccan",
+    "totalAyahs": 34,
+    "revelationOrder": 57
+  },
+  {
+    "surahNumber": 32,
+    "nameArabic": "السجدة",
+    "nameEnglish": "The Prostration",
+    "revelationType": "Meccan",
+    "totalAyahs": 30,
+    "revelationOrder": 75
+  },
+  {
+    "surahNumber": 33,
+    "nameArabic": "الأحزاب",
+    "nameEnglish": "The Clans",
+    "revelationType": "Medinan",
+    "totalAyahs": 73,
+    "revelationOrder": 90
+  },
+  {
+    "surahNumber": 34,
+    "nameArabic": "سبإ",
+    "nameEnglish": "Sheba",
+    "revelationType": "Meccan",
+    "totalAyahs": 54,
+    "revelationOrder": 58
+  },
+  {
+    "surahNumber": 35,
+    "nameArabic": "فاطر",
+    "nameEnglish": "The Originator",
+    "revelationType": "Meccan",
+    "totalAyahs": 45,
+    "revelationOrder": 43
+  },
+  {
+    "surahNumber": 36,
+    "nameArabic": "يس",
+    "nameEnglish": "Yaseen",
+    "revelationType": "Meccan",
+    "totalAyahs": 83,
+    "revelationOrder": 41
+  },
+  {
+    "surahNumber": 37,
+    "nameArabic": "الصافات",
+    "nameEnglish": "Those drawn up in Ranks",
+    "revelationType": "Meccan",
+    "totalAyahs": 182,
+    "revelationOrder": 56
+  },
+  {
+    "surahNumber": 38,
+    "nameArabic": "ص",
+    "nameEnglish": "The letter Saad",
+    "revelationType": "Meccan",
+    "totalAyahs": 88,
+    "revelationOrder": 38
+  },
+  {
+    "surahNumber": 39,
+    "nameArabic": "الزمر",
+    "nameEnglish": "The Groups",
+    "revelationType": "Meccan",
+    "totalAyahs": 75,
+    "revelationOrder": 59
+  },
+  {
+    "surahNumber": 40,
+    "nameArabic": "غافر",
+    "nameEnglish": "The Forgiver",
+    "revelationType": "Meccan",
+    "totalAyahs": 85,
+    "revelationOrder": 60
+  },
+  {
+    "surahNumber": 41,
+    "nameArabic": "فصلت",
+    "nameEnglish": "Explained in detail",
+    "revelationType": "Meccan",
+    "totalAyahs": 54,
+    "revelationOrder": 61
+  },
+  {
+    "surahNumber": 42,
+    "nameArabic": "الشورى",
+    "nameEnglish": "Consultation",
+    "revelationType": "Meccan",
+    "totalAyahs": 53,
+    "revelationOrder": 62
+  },
+  {
+    "surahNumber": 43,
+    "nameArabic": "الزخرف",
+    "nameEnglish": "Ornaments of gold",
+    "revelationType": "Meccan",
+    "totalAyahs": 89,
+    "revelationOrder": 63
+  },
+  {
+    "surahNumber": 44,
+    "nameArabic": "الدخان",
+    "nameEnglish": "The Smoke",
+    "revelationType": "Meccan",
+    "totalAyahs": 59,
+    "revelationOrder": 64
+  },
+  {
+    "surahNumber": 45,
+    "nameArabic": "الجاثية",
+    "nameEnglish": "Crouching",
+    "revelationType": "Meccan",
+    "totalAyahs": 37,
+    "revelationOrder": 65
+  },
+  {
+    "surahNumber": 46,
+    "nameArabic": "الأحقاف",
+    "nameEnglish": "The Dunes",
+    "revelationType": "Meccan",
+    "totalAyahs": 35,
+    "revelationOrder": 66
+  },
+  {
+    "surahNumber": 47,
+    "nameArabic": "محمد",
+    "nameEnglish": "Muhammad",
+    "revelationType": "Medinan",
+    "totalAyahs": 38,
+    "revelationOrder": 95
+  },
+  {
+    "surahNumber": 48,
+    "nameArabic": "الفتح",
+    "nameEnglish": "The Victory",
+    "revelationType": "Medinan",
+    "totalAyahs": 29,
+    "revelationOrder": 111
+  },
+  {
+    "surahNumber": 49,
+    "nameArabic": "الحجرات",
+    "nameEnglish": "The Inner Apartments",
+    "revelationType": "Medinan",
+    "totalAyahs": 18,
+    "revelationOrder": 106
+  },
+  {
+    "surahNumber": 50,
+    "nameArabic": "ق",
+    "nameEnglish": "The letter Qaaf",
+    "revelationType": "Meccan",
+    "totalAyahs": 45,
+    "revelationOrder": 34
+  },
+  {
+    "surahNumber": 51,
+    "nameArabic": "الذاريات",
+    "nameEnglish": "The Winnowing Winds",
+    "revelationType": "Meccan",
+    "totalAyahs": 60,
+    "revelationOrder": 67
+  },
+  {
+    "surahNumber": 52,
+    "nameArabic": "الطور",
+    "nameEnglish": "The Mount",
+    "revelationType": "Meccan",
+    "totalAyahs": 49,
+    "revelationOrder": 76
+  },
+  {
+    "surahNumber": 53,
+    "nameArabic": "النجم",
+    "nameEnglish": "The Star",
+    "revelationType": "Meccan",
+    "totalAyahs": 62,
+    "revelationOrder": 23
+  },
+  {
+    "surahNumber": 54,
+    "nameArabic": "القمر",
+    "nameEnglish": "The Moon",
+    "revelationType": "Meccan",
+    "totalAyahs": 55,
+    "revelationOrder": 37
+  },
+  {
+    "surahNumber": 55,
+    "nameArabic": "الرحمن",
+    "nameEnglish": "The Beneficent",
+    "revelationType": "Medinan",
+    "totalAyahs": 78,
+    "revelationOrder": 97
+  },
+  {
+    "surahNumber": 56,
+    "nameArabic": "الواقعة",
+    "nameEnglish": "The Inevitable",
+    "revelationType": "Meccan",
+    "totalAyahs": 96,
+    "revelationOrder": 46
+  },
+  {
+    "surahNumber": 57,
+    "nameArabic": "الحديد",
+    "nameEnglish": "The Iron",
+    "revelationType": "Medinan",
+    "totalAyahs": 29,
+    "revelationOrder": 94
+  },
+  {
+    "surahNumber": 58,
+    "nameArabic": "المجادلة",
+    "nameEnglish": "The Pleading Woman",
+    "revelationType": "Medinan",
+    "totalAyahs": 22,
+    "revelationOrder": 105
+  },
+  {
+    "surahNumber": 59,
+    "nameArabic": "الحشر",
+    "nameEnglish": "The Exile",
+    "revelationType": "Medinan",
+    "totalAyahs": 24,
+    "revelationOrder": 101
+  },
+  {
+    "surahNumber": 60,
+    "nameArabic": "الممتحنة",
+    "nameEnglish": "She that is to be examined",
+    "revelationType": "Medinan",
+    "totalAyahs": 13,
+    "revelationOrder": 91
+  },
+  {
+    "surahNumber": 61,
+    "nameArabic": "الصف",
+    "nameEnglish": "The Ranks",
+    "revelationType": "Medinan",
+    "totalAyahs": 14,
+    "revelationOrder": 109
+  },
+  {
+    "surahNumber": 62,
+    "nameArabic": "الجمعة",
+    "nameEnglish": "Friday",
+    "revelationType": "Medinan",
+    "totalAyahs": 11,
+    "revelationOrder": 110
+  },
+  {
+    "surahNumber": 63,
+    "nameArabic": "المنافقون",
+    "nameEnglish": "The Hypocrites",
+    "revelationType": "Medinan",
+    "totalAyahs": 11,
+    "revelationOrder": 104
+  },
+  {
+    "surahNumber": 64,
+    "nameArabic": "التغابن",
+    "nameEnglish": "Mutual Disillusion",
+    "revelationType": "Medinan",
+    "totalAyahs": 18,
+    "revelationOrder": 108
+  },
+  {
+    "surahNumber": 65,
+    "nameArabic": "الطلاق",
+    "nameEnglish": "Divorce",
+    "revelationType": "Medinan",
+    "totalAyahs": 12,
+    "revelationOrder": 99
+  },
+  {
+    "surahNumber": 66,
+    "nameArabic": "التحريم",
+    "nameEnglish": "The Prohibition",
+    "revelationType": "Medinan",
+    "totalAyahs": 12,
+    "revelationOrder": 107
+  },
+  {
+    "surahNumber": 67,
+    "nameArabic": "الملك",
+    "nameEnglish": "The Sovereignty",
+    "revelationType": "Meccan",
+    "totalAyahs": 30,
+    "revelationOrder": 77
+  },
+  {
+    "surahNumber": 68,
+    "nameArabic": "القلم",
+    "nameEnglish": "The Pen",
+    "revelationType": "Meccan",
+    "totalAyahs": 52,
+    "revelationOrder": 2
+  },
+  {
+    "surahNumber": 69,
+    "nameArabic": "الحاقة",
+    "nameEnglish": "The Reality",
+    "revelationType": "Meccan",
+    "totalAyahs": 52,
+    "revelationOrder": 78
+  },
+  {
+    "surahNumber": 70,
+    "nameArabic": "المعارج",
+    "nameEnglish": "The Ascending Stairways",
+    "revelationType": "Meccan",
+    "totalAyahs": 44,
+    "revelationOrder": 79
+  },
+  {
+    "surahNumber": 71,
+    "nameArabic": "نوح",
+    "nameEnglish": "Noah",
+    "revelationType": "Meccan",
+    "totalAyahs": 28,
+    "revelationOrder": 71
+  },
+  {
+    "surahNumber": 72,
+    "nameArabic": "الجن",
+    "nameEnglish": "The Jinn",
+    "revelationType": "Meccan",
+    "totalAyahs": 28,
+    "revelationOrder": 40
+  },
+  {
+    "surahNumber": 73,
+    "nameArabic": "المزمل",
+    "nameEnglish": "The Enshrouded One",
+    "revelationType": "Meccan",
+    "totalAyahs": 20,
+    "revelationOrder": 3
+  },
+  {
+    "surahNumber": 74,
+    "nameArabic": "المدثر",
+    "nameEnglish": "The Cloaked One",
+    "revelationType": "Meccan",
+    "totalAyahs": 56,
+    "revelationOrder": 4
+  },
+  {
+    "surahNumber": 75,
+    "nameArabic": "القيامة",
+    "nameEnglish": "The Resurrection",
+    "revelationType": "Meccan",
+    "totalAyahs": 40,
+    "revelationOrder": 31
+  },
+  {
+    "surahNumber": 76,
+    "nameArabic": "الانسان",
+    "nameEnglish": "Man",
+    "revelationType": "Medinan",
+    "totalAyahs": 31,
+    "revelationOrder": 98
+  },
+  {
+    "surahNumber": 77,
+    "nameArabic": "المرسلات",
+    "nameEnglish": "The Emissaries",
+    "revelationType": "Meccan",
+    "totalAyahs": 50,
+    "revelationOrder": 33
+  },
+  {
+    "surahNumber": 78,
+    "nameArabic": "النبإ",
+    "nameEnglish": "The Announcement",
+    "revelationType": "Meccan",
+    "totalAyahs": 40,
+    "revelationOrder": 80
+  },
+  {
+    "surahNumber": 79,
+    "nameArabic": "النازعات",
+    "nameEnglish": "Those who drag forth",
+    "revelationType": "Meccan",
+    "totalAyahs": 46,
+    "revelationOrder": 81
+  },
+  {
+    "surahNumber": 80,
+    "nameArabic": "عبس",
+    "nameEnglish": "He frowned",
+    "revelationType": "Meccan",
+    "totalAyahs": 42,
+    "revelationOrder": 24
+  },
+  {
+    "surahNumber": 81,
+    "nameArabic": "التكوير",
+    "nameEnglish": "The Overthrowing",
+    "revelationType": "Meccan",
+    "totalAyahs": 29,
+    "revelationOrder": 7
+  },
+  {
+    "surahNumber": 82,
+    "nameArabic": "الإنفطار",
+    "nameEnglish": "The Cleaving",
+    "revelationType": "Meccan",
+    "totalAyahs": 19,
+    "revelationOrder": 82
+  },
+  {
+    "surahNumber": 83,
+    "nameArabic": "المطففين",
+    "nameEnglish": "Defrauding",
+    "revelationType": "Meccan",
+    "totalAyahs": 36,
+    "revelationOrder": 86
+  },
+  {
+    "surahNumber": 84,
+    "nameArabic": "الإنشقاق",
+    "nameEnglish": "The Splitting Open",
+    "revelationType": "Meccan",
+    "totalAyahs": 25,
+    "revelationOrder": 83
+  },
+  {
+    "surahNumber": 85,
+    "nameArabic": "البروج",
+    "nameEnglish": "The Constellations",
+    "revelationType": "Meccan",
+    "totalAyahs": 22,
+    "revelationOrder": 27
+  },
+  {
+    "surahNumber": 86,
+    "nameArabic": "الطارق",
+    "nameEnglish": "The Morning Star",
+    "revelationType": "Meccan",
+    "totalAyahs": 17,
+    "revelationOrder": 36
+  },
+  {
+    "surahNumber": 87,
+    "nameArabic": "الأعلى",
+    "nameEnglish": "The Most High",
+    "revelationType": "Meccan",
+    "totalAyahs": 19,
+    "revelationOrder": 8
+  },
+  {
+    "surahNumber": 88,
+    "nameArabic": "الغاشية",
+    "nameEnglish": "The Overwhelming",
+    "revelationType": "Meccan",
+    "totalAyahs": 26,
+    "revelationOrder": 68
+  },
+  {
+    "surahNumber": 89,
+    "nameArabic": "الفجر",
+    "nameEnglish": "The Dawn",
+    "revelationType": "Meccan",
+    "totalAyahs": 30,
+    "revelationOrder": 10
+  },
+  {
+    "surahNumber": 90,
+    "nameArabic": "البلد",
+    "nameEnglish": "The City",
+    "revelationType": "Meccan",
+    "totalAyahs": 20,
+    "revelationOrder": 35
+  },
+  {
+    "surahNumber": 91,
+    "nameArabic": "الشمس",
+    "nameEnglish": "The Sun",
+    "revelationType": "Meccan",
+    "totalAyahs": 15,
+    "revelationOrder": 26
+  },
+  {
+    "surahNumber": 92,
+    "nameArabic": "الليل",
+    "nameEnglish": "The Night",
+    "revelationType": "Meccan",
+    "totalAyahs": 21,
+    "revelationOrder": 9
+  },
+  {
+    "surahNumber": 93,
+    "nameArabic": "الضحى",
+    "nameEnglish": "The Morning Hours",
+    "revelationType": "Meccan",
+    "totalAyahs": 11,
+    "revelationOrder": 11
+  },
+  {
+    "surahNumber": 94,
+    "nameArabic": "الشرح",
+    "nameEnglish": "The Consolation",
+    "revelationType": "Meccan",
+    "totalAyahs": 8,
+    "revelationOrder": 12
+  },
+  {
+    "surahNumber": 95,
+    "nameArabic": "التين",
+    "nameEnglish": "The Fig",
+    "revelationType": "Meccan",
+    "totalAyahs": 8,
+    "revelationOrder": 28
+  },
+  {
+    "surahNumber": 96,
+    "nameArabic": "العلق",
+    "nameEnglish": "The Clot",
+    "revelationType": "Meccan",
+    "totalAyahs": 19,
+    "revelationOrder": 1
+  },
+  {
+    "surahNumber": 97,
+    "nameArabic": "القدر",
+    "nameEnglish": "The Power, Fate",
+    "revelationType": "Meccan",
+    "totalAyahs": 5,
+    "revelationOrder": 25
+  },
+  {
+    "surahNumber": 98,
+    "nameArabic": "البينة",
+    "nameEnglish": "The Evidence",
+    "revelationType": "Medinan",
+    "totalAyahs": 8,
+    "revelationOrder": 100
+  },
+  {
+    "surahNumber": 99,
+    "nameArabic": "الزلزلة",
+    "nameEnglish": "The Earthquake",
+    "revelationType": "Medinan",
+    "totalAyahs": 8,
+    "revelationOrder": 93
+  },
+  {
+    "surahNumber": 100,
+    "nameArabic": "العاديات",
+    "nameEnglish": "The Chargers",
+    "revelationType": "Meccan",
+    "totalAyahs": 11,
+    "revelationOrder": 14
+  },
+  {
+    "surahNumber": 101,
+    "nameArabic": "القارعة",
+    "nameEnglish": "The Calamity",
+    "revelationType": "Meccan",
+    "totalAyahs": 11,
+    "revelationOrder": 30
+  },
+  {
+    "surahNumber": 102,
+    "nameArabic": "التكاثر",
+    "nameEnglish": "Competition",
+    "revelationType": "Meccan",
+    "totalAyahs": 8,
+    "revelationOrder": 16
+  },
+  {
+    "surahNumber": 103,
+    "nameArabic": "العصر",
+    "nameEnglish": "The Declining Day, Epoch",
+    "revelationType": "Meccan",
+    "totalAyahs": 3,
+    "revelationOrder": 13
+  },
+  {
+    "surahNumber": 104,
+    "nameArabic": "الهمزة",
+    "nameEnglish": "The Traducer",
+    "revelationType": "Meccan",
+    "totalAyahs": 9,
+    "revelationOrder": 32
+  },
+  {
+    "surahNumber": 105,
+    "nameArabic": "الفيل",
+    "nameEnglish": "The Elephant",
+    "revelationType": "Meccan",
+    "totalAyahs": 5,
+    "revelationOrder": 19
+  },
+  {
+    "surahNumber": 106,
+    "nameArabic": "قريش",
+    "nameEnglish": "Quraysh",
+    "revelationType": "Meccan",
+    "totalAyahs": 4,
+    "revelationOrder": 29
+  },
+  {
+    "surahNumber": 107,
+    "nameArabic": "الماعون",
+    "nameEnglish": "Almsgiving",
+    "revelationType": "Meccan",
+    "totalAyahs": 7,
+    "revelationOrder": 17
+  },
+  {
+    "surahNumber": 108,
+    "nameArabic": "الكوثر",
+    "nameEnglish": "Abundance",
+    "revelationType": "Meccan",
+    "totalAyahs": 3,
+    "revelationOrder": 15
+  },
+  {
+    "surahNumber": 109,
+    "nameArabic": "الكافرون",
+    "nameEnglish": "The Disbelievers",
+    "revelationType": "Meccan",
+    "totalAyahs": 6,
+    "revelationOrder": 18
+  },
+  {
+    "surahNumber": 110,
+    "nameArabic": "النصر",
+    "nameEnglish": "Divine Support",
+    "revelationType": "Medinan",
+    "totalAyahs": 3,
+    "revelationOrder": 114
+  },
+  {
+    "surahNumber": 111,
+    "nameArabic": "المسد",
+    "nameEnglish": "The Palm Fibre",
+    "revelationType": "Meccan",
+    "totalAyahs": 5,
+    "revelationOrder": 6
+  },
+  {
+    "surahNumber": 112,
+    "nameArabic": "الإخلاص",
+    "nameEnglish": "Sincerity",
+    "revelationType": "Meccan",
+    "totalAyahs": 4,
+    "revelationOrder": 22
+  },
+  {
+    "surahNumber": 113,
+    "nameArabic": "الفلق",
+    "nameEnglish": "The Dawn",
+    "revelationType": "Meccan",
+    "totalAyahs": 5,
+    "revelationOrder": 20
+  },
+  {
+    "surahNumber": 114,
+    "nameArabic": "الناس",
+    "nameEnglish": "Mankind",
+    "revelationType": "Meccan",
+    "totalAyahs": 6,
+    "revelationOrder": 21
+  }
+]
