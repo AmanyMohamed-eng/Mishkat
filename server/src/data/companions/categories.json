@@ -1,0 +1,90 @@
+[
+  {
+    "nameArabic": "الخلفاء الراشدون",
+    "nameEnglish": "The Rightly Guided Caliphs",
+    "slug": "rightly-guided-caliphs",
+    "description": "الصحابة الذين تولوا الخلافة بعد وفاة النبي ﷺ.",
+    "order": 1,
+    "status": "published"
+  },
+  {
+    "nameArabic": "العشرة المبشرون بالجنة",
+    "nameEnglish": "The Ten Promised Paradise",
+    "slug": "ten-promised-paradise",
+    "description": "الصحابة العشرة الذين وردت أسماؤهم مجتمعين في حديث العشرة المبشرين بالجنة.",
+    "order": 2,
+    "status": "published"
+  },
+  {
+    "nameArabic": "السابقون الأولون",
+    "nameEnglish": "The Early Muslims",
+    "slug": "early-muslims",
+    "description": "من سبقوا إلى الإسلام وكان لهم دور بارز في بدايات الدعوة.",
+    "order": 3,
+    "status": "published"
+  },
+  {
+    "nameArabic": "المهاجرون",
+    "nameEnglish": "Al-Muhajirun",
+    "slug": "al-muhajirun",
+    "description": "الصحابة الذين هاجروا من مكة إلى المدينة نصرةً للدين.",
+    "order": 4,
+    "status": "published"
+  },
+  {
+    "nameArabic": "أهل بدر",
+    "nameEnglish": "People of Badr",
+    "slug": "people-of-badr",
+    "description": "الصحابة الذين شهدوا غزوة بدر.",
+    "order": 5,
+    "status": "published"
+  },
+  {
+    "nameArabic": "قادة الفتوحات",
+    "nameEnglish": "Military Leaders",
+    "slug": "military-leaders",
+    "description": "الصحابة الذين كان لهم دور قيادي في الأحداث العسكرية والفتوحات الإسلامية.",
+    "order": 6,
+    "status": "published"
+  },
+  {
+    "nameArabic": "كتبة الوحي وجمع القرآن",
+    "nameEnglish": "Revelation Scribes and Quran Compilation",
+    "slug": "quran-scribes",
+    "description": "الصحابة الذين ارتبطت أدوارهم بكتابة الوحي أو جمع القرآن الكريم.",
+    "order": 7,
+    "status": "published"
+  },
+  {
+    "nameArabic": "الصحابيات",
+    "nameEnglish": "Women Companions",
+    "slug": "women-companions",
+    "description": "النساء اللاتي لقين النبي ﷺ مؤمنات به ومتن على الإسلام.",
+    "order": 8,
+    "status": "published"
+  },
+  {
+    "nameArabic": "أمهات المؤمنين",
+    "nameEnglish": "Mothers of the Believers",
+    "slug": "mothers-of-the-believers",
+    "description": "زوجات النبي ﷺ اللاتي لهن مكانة خاصة في الإسلام.",
+    "order": 9,
+    "status": "published"
+  },
+  {
+    "nameArabic": "المهاجرات",
+    "nameEnglish": "Women Emigrants",
+    "slug": "women-emigrants",
+    "description": "الصحابيات اللاتي هاجرن في سبيل الله.",
+    "order": 10,
+    "status": "published"
+  },
+  {
+    "nameArabic": "الأنصاريات",
+    "nameEnglish": "Women of the Ansar",
+    "slug": "women-of-the-ansar",
+    "description": "الصحابيات من أهل المدينة اللاتي نصرن الإسلام ورسوله ﷺ.",
+    "order": 11,
+    "status": "published"
+  }
+]

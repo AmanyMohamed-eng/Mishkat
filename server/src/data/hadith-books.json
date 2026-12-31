@@ -1,0 +1,22 @@
+[
+  {
+    "nameArabic": "صحيح البخاري",
+    "nameEnglish": "Sahih al-Bukhari",
+    "author": "الإمام محمد بن إسماعيل البخاري",
+    "slug": "sahih-al-bukhari",
+    "description": "كتاب جامع للأحاديث الصحيحة، للإمام محمد بن إسماعيل البخاري.",
+    "sourceUrl": "https://sunnah.com/bukhari",
+    "order": 1,
+    "status": "published"
+  },
+  {
+    "nameArabic": "صحيح مسلم",
+    "nameEnglish": "Sahih Muslim",
+    "author": "الإمام مسلم بن الحجاج",
+    "slug": "sahih-muslim",
+    "description": "كتاب من أشهر كتب الحديث الصحيحة، للإمام مسلم بن الحجاج.",
+    "sourceUrl": "https://sunnah.com/muslim",
+    "order": 2,
+    "status": "published"
+  }
+]

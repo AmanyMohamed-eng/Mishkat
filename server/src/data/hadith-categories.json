@@ -1,0 +1,42 @@
+[
+  {
+    "nameArabic": "الإيمان والعقيدة",
+    "nameEnglish": "Faith and Creed",
+    "slug": "faith",
+    "description": "أحاديث تتعلق بالإيمان وأصول العقيدة.",
+    "order": 1,
+    "status": "published"
+  },
+  {
+    "nameArabic": "العبادات والطهارة",
+    "nameEnglish": "Worship and Purification",
+    "slug": "worship",
+    "description": "أحاديث عن العبادات والطهارة وأعمال القربات.",
+    "order": 2,
+    "status": "published"
+  },
+  {
+    "nameArabic": "الأخلاق والآداب",
+    "nameEnglish": "Manners and Ethics",
+    "slug": "manners",
+    "description": "أحاديث عن حسن الخلق وآداب التعامل.",
+    "order": 3,
+    "status": "published"
+  },
+  {
+    "nameArabic": "الذكر والتقرب إلى الله",
+    "nameEnglish": "Remembrance and Devotion",
+    "slug": "remembrance",
+    "description": "أحاديث عن ذكر الله والنوافل والتقرب إليه.",
+    "order": 4,
+    "status": "published"
+  },
+  {
+    "nameArabic": "الأحاديث القدسية",
+    "nameEnglish": "Hadith Qudsi",
+    "slug": "qudsi",
+    "description": "أحاديث يروي فيها النبي ﷺ عن ربه سبحانه وتعالى.",
+    "order": 5,
+    "status": "published"
+  }
+]

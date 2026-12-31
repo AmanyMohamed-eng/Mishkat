@@ -11,7 +11,13 @@
     "seed:quran": "tsx src/scripts/seed-quran.ts",
     "seed:surahs": "tsx src/scripts/seed-surah.ts",
     "separate:basmala": "tsx src/scripts/separate-basmala.ts",
-    "seed:tafsir": "tsx src/scripts/seed-tafsir.ts"
+    "seed:tafsir": "tsx src/scripts/seed-tafsir.ts",
+    "seed:asma": "tsx src/scripts/seed-asma.ts",
+    "seed:azkar": "tsx src/scripts/seed-azkar.ts",
+    "seed:duas": "tsx src/scripts/seed-duas.ts",
+    "seed:hadith": "tsx src/scripts/seed-hadith.ts",
+    "seed:seerah": "tsx src/scripts/seed-seerah.ts",
+    "seed:companions": "tsx src/scripts/seed-companions.ts"
   },
   "keywords": [],
   "type": "module",

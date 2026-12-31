@@ -1,0 +1,168 @@
+[
+  {
+    "slug": "actions-are-by-intentions",
+    "title": "إنما الأعمال بالنيات",
+    "textArabic": "إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا أَوْ إِلَى امْرَأَةٍ يَنْكِحُهَا فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ.",
+    "textEnglish": "The reward of deeds depends upon the intentions, and every person will get the reward according to what he has intended.",
+    "hadithType": "nabawi",
+    "categorySlug": "faith",
+    "primaryNarrator": "عمر بن الخطاب رضي الله عنه",
+    "primaryGrade": "sahih",
+    "narrations": [
+      {
+        "bookSlug": "sahih-al-bukhari",
+        "hadithNumber": "1",
+        "chapter": "بدء الوحي",
+        "narrator": "عمر بن الخطاب رضي الله عنه",
+        "grade": "sahih",
+        "gradingScholar": "صحيح البخاري",
+        "sourceUrl": "https://sunnah.com/bukhari:1"
+      }
+    ],
+    "explanation": "يبين الحديث أن قبول الأعمال وثوابها مرتبطان بالنية، وأن العبرة بما قصده الإنسان من عمله.",
+    "benefits": [
+      "النية أساس العمل.",
+      "يختلف ثواب العمل باختلاف المقصد.",
+      "ينبغي للمسلم إخلاص النية لله."
+    ],
+    "relatedTopics": ["النية", "الإخلاص", "الأعمال"],
+    "occasion": "يُذكر عند الحديث عن الإخلاص وتصحيح النية.",
+    "keywords": ["النية", "الأعمال", "الإخلاص", "الهجرة"],
+    "order": 1,
+    "reviewNotes": "النص والمرجع مطابقان لرواية صحيح البخاري رقم 1. الشرح والفوائد صياغة تحريرية تحتاج مراجعة.",
+    "status": "under_review"
+  },
+  {
+    "slug": "love-for-your-brother",
+    "title": "حب الخير للآخرين",
+    "textArabic": "لَا يُؤْمِنُ أَحَدُكُمْ حَتَّى يُحِبَّ لِأَخِيهِ مَا يُحِبُّ لِنَفْسِهِ.",
+    "textEnglish": "None of you will have faith till he wishes for his brother what he likes for himself.",
+    "hadithType": "nabawi",
+    "categorySlug": "faith",
+    "primaryNarrator": "أنس بن مالك رضي الله عنه",
+    "primaryGrade": "sahih",
+    "narrations": [
+      {
+        "bookSlug": "sahih-al-bukhari",
+        "hadithNumber": "13",
+        "chapter": "الإيمان",
+        "narrator": "أنس بن مالك رضي الله عنه",
+        "grade": "sahih",
+        "gradingScholar": "صحيح البخاري",
+        "sourceUrl": "https://sunnah.com/bukhari:13"
+      }
+    ],
+    "explanation": "يرشد الحديث إلى محبة الخير للمسلمين، وأن يحب الإنسان لأخيه ما يحب لنفسه.",
+    "benefits": [
+      "الحث على الإيثار ومحبة الخير.",
+      "تقوية روابط الأخوة بين المسلمين.",
+      "الابتعاد عن الحسد والأنانية."
+    ],
+    "relatedTopics": ["الأخوة", "المحبة", "حسن التعامل"],
+    "occasion": "يُذكر عند الحديث عن حقوق المسلمين والأخوة.",
+    "keywords": ["الأخوة", "المحبة", "الإيمان", "الخير"],
+    "order": 2,
+    "reviewNotes": "النص والمرجع مطابقان لصحيح البخاري رقم 13. الشرح والفوائد صياغة تحريرية.",
+    "status": "under_review"
+  },
+  {
+    "slug": "speak-good-or-remain-silent",
+    "title": "فليقل خيرًا أو ليصمت",
+    "textArabic": "مَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الآخِرِ فَلَا يُؤْذِ جَارَهُ، وَمَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الآخِرِ فَلْيُكْرِمْ ضَيْفَهُ، وَمَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الآخِرِ فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ.",
+    "textEnglish": "Whoever believes in Allah and the Last Day should not harm his neighbor, should honor his guest, and should speak good or remain silent.",
+    "hadithType": "nabawi",
+    "categorySlug": "manners",
+    "primaryNarrator": "أبو هريرة رضي الله عنه",
+    "primaryGrade": "sahih",
+    "narrations": [
+      {
+        "bookSlug": "sahih-al-bukhari",
+        "hadithNumber": "6018",
+        "chapter": "الأدب",
+        "narrator": "أبو هريرة رضي الله عنه",
+        "grade": "sahih",
+        "gradingScholar": "صحيح البخاري",
+        "sourceUrl": "https://sunnah.com/bukhari:6018"
+      }
+    ],
+    "explanation": "يجمع الحديث بين حفظ حقوق الجار وإكرام الضيف وضبط اللسان، ويجعل ذلك من مقتضيات الإيمان.",
+    "benefits": [
+      "تحريم إيذاء الجار.",
+      "الحث على إكرام الضيف.",
+      "حفظ اللسان من الكلام السيئ."
+    ],
+    "relatedTopics": ["حفظ اللسان", "حقوق الجار", "إكرام الضيف"],
+    "occasion": "يُذكر عند الحديث عن آداب الكلام والمعاملة.",
+    "keywords": ["الكلام", "الصمت", "الجار", "الضيف", "الأخلاق"],
+    "order": 3,
+    "reviewNotes": "النص والمرجع مطابقان لصحيح البخاري رقم 6018. الشرح والفوائد صياغة تحريرية.",
+    "status": "under_review"
+  },
+  {
+    "slug": "purification-is-half-of-faith",
+    "title": "الطهور شطر الإيمان",
+    "textArabic": "الطُّهُورُ شَطْرُ الْإِيمَانِ، وَالْحَمْدُ لِلَّهِ تَمْلَأُ الْمِيزَانَ، وَسُبْحَانَ اللَّهِ وَالْحَمْدُ لِلَّهِ تَمْلَآنِ مَا بَيْنَ السَّمَوَاتِ وَالْأَرْضِ، وَالصَّلَاةُ نُورٌ، وَالصَّدَقَةُ بُرْهَانٌ، وَالصَّبْرُ ضِيَاءٌ، وَالْقُرْآنُ حُجَّةٌ لَكَ أَوْ عَلَيْكَ.",
+    "textEnglish": "Purification is half of faith, praise fills the scale, prayer is light, charity is proof, patience is illumination, and the Quran is a proof for or against you.",
+    "hadithType": "nabawi",
+    "categorySlug": "worship",
+    "primaryNarrator": "أبو مالك الأشعري رضي الله عنه",
+    "primaryGrade": "sahih",
+    "narrations": [
+      {
+        "bookSlug": "sahih-muslim",
+        "hadithNumber": "223",
+        "chapter": "الطهارة",
+        "narrator": "أبو مالك الأشعري رضي الله عنه",
+        "grade": "sahih",
+        "gradingScholar": "صحيح مسلم",
+        "sourceUrl": "https://sunnah.com/muslim:223"
+      }
+    ],
+    "explanation": "يبين الحديث فضل الطهارة والذكر والصلاة والصدقة والصبر، ويذكر مكانة القرآن في حياة المسلم.",
+    "benefits": [
+      "بيان فضل الطهارة.",
+      "الحث على الذكر والصلاة والصدقة.",
+      "الصبر من أسباب النور والهداية.",
+      "القرآن حجة للإنسان أو عليه."
+    ],
+    "relatedTopics": ["الطهارة", "الذكر", "الصلاة", "الصبر"],
+    "occasion": "يُذكر عند الحديث عن الطهارة والعبادات.",
+    "keywords": ["الطهارة", "الإيمان", "الصلاة", "الصدقة", "الصبر"],
+    "order": 4,
+    "reviewNotes": "النص هنا مقتطف من رواية صحيح مسلم 223 وليس كامل الحديث. يجب عدم عرضه على أنه النص الكامل.",
+    "status": "under_review"
+  },
+  {
+    "slug": "whoever-shows-hostility-to-a-wali",
+    "title": "من عادى لي وليًا",
+    "textArabic": "مَنْ عَادَى لِي وَلِيًّا فَقَدْ آذَنْتُهُ بِالْحَرْبِ، وَمَا تَقَرَّبَ إِلَيَّ عَبْدِي بِشَيْءٍ أَحَبَّ إِلَيَّ مِمَّا افْتَرَضْتُ عَلَيْهِ، وَمَا يَزَالُ عَبْدِي يَتَقَرَّبُ إِلَيَّ بِالنَّوَافِلِ حَتَّى أُحِبَّهُ...",
+    "textEnglish": "Whoever shows hostility to a pious worshipper of Mine, I declare war against him. My servant does not draw near to Me with anything more beloved to Me than the religious duties I have enjoined upon him.",
+    "hadithType": "qudsi",
+    "categorySlug": "qudsi",
+    "primaryNarrator": "أبو هريرة رضي الله عنه",
+    "primaryGrade": "sahih",
+    "narrations": [
+      {
+        "bookSlug": "sahih-al-bukhari",
+        "hadithNumber": "6502",
+        "chapter": "الرقاق",
+        "narrator": "أبو هريرة رضي الله عنه",
+        "grade": "sahih",
+        "gradingScholar": "صحيح البخاري",
+        "sourceUrl": "https://sunnah.com/bukhari/81/91"
+      }
+    ],
+    "explanation": "يبين الحديث القدسي فضل المحافظة على الفرائض ثم التقرب إلى الله بالنوافل، ويحذر من معاداة أولياء الله.",
+    "benefits": [
+      "الفرائض مقدمة على النوافل.",
+      "التقرب إلى الله يكون بالطاعات.",
+      "التحذير من ظلم أولياء الله ومعاداتهم."
+    ],
+    "relatedTopics": ["الحديث القدسي", "الفرائض", "النوافل", "ولاية الله"],
+    "occasion": "يُذكر عند الحديث عن محبة الله والتقرب إليه.",
+    "keywords": ["حديث قدسي", "الفرائض", "النوافل", "أولياء الله"],
+    "order": 5,
+    "reviewNotes": "النص مقتطف وينتهي بعلامة حذف؛ لا تعرضيه على أنه الحديث كاملًا. المرجع صحيح البخاري 6502.",
+    "status": "under_review"
+  }
+]
