@@ -66,13 +66,19 @@ async function seedCompanions() {
      "../data/companions/companions-part-03.json",
    );
 
-   const [part01, part02, part03] = await Promise.all([
+   const companionsPart04Path = resolve(
+     currentDir,
+     "../data/companions/companions-part-04.json",
+   );
+
+   const [part01, part02, part03, part04] = await Promise.all([
      readJson<CompanionInput[]>(companionsPart01Path),
      readJson<CompanionInput[]>(companionsPart02Path),
      readJson<CompanionInput[]>(companionsPart03Path),
+     readJson<CompanionInput[]>(companionsPart04Path),
    ]);
 
-   const companions = [...part01, ...part02, ...part03];
+   const companions = [...part01, ...part02, ...part03, ...part04];
 
    const uniqueSlugs = new Set(companions.map((item) => item.slug));
 
