@@ -177,11 +177,19 @@ export const updateDuaController = async (
     const params = getDuaParamsSchema.safeParse(req.params);
     const validation = updateDuaSchema.safeParse(req.body);
 
-    if (!params.success || !validation.success) {
+    if (!params.success) {
+      return res.status(400).json({
+        success: false,
+        message: "Invalid dua ID",
+        errors: params.error.issues,
+      });
+    }
+
+    if (!validation.success) {
       return res.status(400).json({
         success: false,
         message: "Invalid dua update data",
-        errors: !params.success ? params.error.issues : validation.error.issues,
+        errors: validation.error.issues,
       });
     }
 
