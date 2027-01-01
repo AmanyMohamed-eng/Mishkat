@@ -20,6 +20,7 @@ const protectedEndpoints = [
   "/api/v1/prophets/admin",
   "/api/v1/asma/admin",
   "/api/v1/quran/admin/tafsir",
+  "/api/v1/admin/Tafsir/507f1f77bcf86cd799439011/status",
 ];
 
 test("all admin resource routes reject unauthenticated requests", async () => {
