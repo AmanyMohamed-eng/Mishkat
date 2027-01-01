@@ -106,7 +106,21 @@ const assertTransition = (current: string, next: ContentStatus) => {
   }
 };
 
-const escapeRegex = (value: string) => value.replace(/[.*+?^${}()|[\\]\\]/g, "\\$&");
+const escapeRegex = (value: string) =>
+  value.replaceAll("\\\\", "\\\\\\\\")
+    .replaceAll(".", "\\\\.")
+    .replaceAll("*", "\\\\*")
+    .replaceAll("+", "\\\\+")
+    .replaceAll("?", "\\\\?")
+    .replaceAll("^", "\\\\^")
+    .replaceAll("$", "\\\\$")
+    .replaceAll("{", "\\\\{")
+    .replaceAll("}", "\\\\}")
+    .replaceAll("(", "\\\\(")
+    .replaceAll(")", "\\\\)")
+    .replaceAll("|", "\\\\|")
+    .replaceAll("[", "\\\\[")
+    .replaceAll("]", "\\\\]");
 
 const updateResource = async (
   Model: any,
