@@ -1,6 +1,7 @@
 import type { NextFunction, Request, Response } from "express";
 import { ZodError } from "zod";
 import * as service from "./azkar.service.js";
+import { InvalidContentStatusTransitionError } from "./azkar.service.js";
 import {
   createAzkarSchema,
   idParamSchema,
@@ -23,6 +24,12 @@ const handle =
             field: i.path.join("."),
             message: i.message,
           })),
+        });
+      }
+      if (error instanceof InvalidContentStatusTransitionError) {
+        return res.status(409).json({
+          message: "انتقال حالة المحتوى غير مسموح",
+          details: error.message,
         });
       }
       if ((error as { code?: number }).code === 11000) {
