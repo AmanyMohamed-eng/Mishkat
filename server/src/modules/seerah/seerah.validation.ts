@@ -1,7 +1,7 @@
 import { z } from "zod";
 import { CONTENT_STATUSES } from "../../shared/content-status.js";
 
-const objectIdSchema = z.string().regex(/^[a-f\\d]{24}$/i, "Invalid MongoDB ID");
+const objectIdSchema = z.string().regex(/^[a-f0-9]{24}$/i, "Invalid MongoDB ID");
 const statusSchema = z.enum(CONTENT_STATUSES);
 const slugSchema = z.string().trim().min(1).max(150).regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/);
 
