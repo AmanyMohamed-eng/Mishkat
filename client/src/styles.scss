@@ -1,1 +1,6 @@
-/* You can add global styles to this file, and also import other style files */
+@import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;500;600;700;800&display=swap');
+* { box-sizing: border-box; }
+html { direction: rtl; scroll-behavior: smooth; }
+body { margin: 0; font-family: 'Cairo', sans-serif; background: #f8f5f8; }
+button, input, textarea, select { font: inherit; }
+a { -webkit-tap-highlight-color: transparent; }
