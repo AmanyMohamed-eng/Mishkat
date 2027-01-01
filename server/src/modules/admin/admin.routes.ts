@@ -52,7 +52,9 @@ router.patch("/:model/:id/status", async (req, res) => {
     return;
   }
 
-  const parsedCurrentStatus = statusSchema.safeParse(current.status);
+  const parsedCurrentStatus = statusSchema.safeParse(
+    (current as unknown as { status?: unknown }).status,
+  );
 
   if (!parsedCurrentStatus.success) {
     res.status(409).json({
