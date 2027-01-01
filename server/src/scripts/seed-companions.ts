@@ -6,6 +6,7 @@ import { dirname, resolve } from "node:path";
 
 import Companion from "../modules/companions/models/companion.model.js";
 import CompanionCategory from "../modules/companions/models/companion-category.model.js";
+import type { ContentStatus } from "../shared/content-status.js";
 
 const currentDir = dirname(fileURLToPath(import.meta.url));
 
@@ -15,7 +16,7 @@ type CategoryInput = {
   slug: string;
   description: string;
   order: number;
-  status: "draft" | "published" | "archived";
+  status: ContentStatus;
 };
 
 type CompanionInput = {

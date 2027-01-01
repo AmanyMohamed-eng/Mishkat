@@ -1,4 +1,8 @@
 import mongoose, { Schema } from "mongoose";
+import {
+  CONTENT_STATUSES,
+  type ContentStatus,
+} from "../../../shared/content-status.js";
 
 export interface ICompanionEvent extends mongoose.Document {
   titleArabic: string;
@@ -20,7 +24,7 @@ export interface ICompanionEvent extends mongoose.Document {
   }[];
 
   order: number;
-  status: "draft" | "under_review" | "approved" | "published";
+  status: ContentStatus;
 }
 
 const companionEventSchema = new Schema<ICompanionEvent>(
@@ -85,8 +89,8 @@ const companionEventSchema = new Schema<ICompanionEvent>(
 
     status: {
       type: String,
-      enum: ["draft", "under_review", "approved", "published"],
-      default: "under_review",
+      enum: [...CONTENT_STATUSES],
+      default: "under_review" satisfies ContentStatus,
     },
   },
   {

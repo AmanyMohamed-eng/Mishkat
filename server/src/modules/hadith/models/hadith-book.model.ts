@@ -1,4 +1,8 @@
 import mongoose, { Schema, type InferSchemaType } from "mongoose";
+import {
+  CONTENT_STATUSES,
+  type ContentStatus,
+} from "../../../shared/content-status.js";
 
 const hadithBookSchema = new Schema(
   {
@@ -47,8 +51,8 @@ const hadithBookSchema = new Schema(
 
     status: {
       type: String,
-      enum: ["draft", "published", "archived"],
-      default: "published",
+      enum: [...CONTENT_STATUSES],
+      default: "published" satisfies ContentStatus,
       index: true,
     },
   },

@@ -1,4 +1,8 @@
 import mongoose, { Schema, type InferSchemaType } from "mongoose";
+import {
+  CONTENT_STATUSES,
+  type ContentStatus,
+} from "../../../shared/content-status.js";
 
 const duaSchema = new Schema(
   {
@@ -7,39 +11,33 @@ const duaSchema = new Schema(
       required: true,
       trim: true,
     },
-
     category: {
       type: Schema.Types.ObjectId,
       ref: "DuaCategory",
       required: true,
       index: true,
     },
-
     textArabic: {
       type: String,
       required: true,
       trim: true,
     },
-
     translation: {
       type: String,
       default: "",
       trim: true,
     },
-
     transliteration: {
       type: String,
       default: "",
       trim: true,
     },
-
     sourceType: {
       type: String,
       enum: ["quran", "hadith"],
       required: true,
       index: true,
     },
-
     source: {
       book: {
         type: String,
@@ -63,32 +61,27 @@ const duaSchema = new Schema(
         default: "",
       },
     },
-
     repeatCount: {
       type: Number,
       default: 1,
       min: 1,
     },
-
     occasion: {
       type: String,
       default: "",
     },
-
     notes: {
       type: String,
       default: "",
     },
-
     order: {
       type: Number,
       required: true,
     },
-
     status: {
       type: String,
-      enum: ["draft", "published", "archived"],
-      default: "draft",
+      enum: [...CONTENT_STATUSES],
+      default: "draft" satisfies ContentStatus,
       index: true,
     },
   },

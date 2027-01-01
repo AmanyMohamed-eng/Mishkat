@@ -1,1 +1,33 @@
-**/node_modules/echo **/dist/echo **/.angular/echo **/.envecho **/.env.*echo !**/.env.exampleecho **/*.logecho **/.DS_Storeecho **/.git_backup/echo .vscode/.git_backup/
+# Dependencies
+**/node_modules/
+
+# Build outputs
+**/dist/
+**/build/
+**/coverage/
+**/.angular/
+
+# Environment variables and secrets
+**/.env
+**/.env.*
+!**/.env.example
+
+# Logs
+**/*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Temporary files
+*.tmp
+*.temp

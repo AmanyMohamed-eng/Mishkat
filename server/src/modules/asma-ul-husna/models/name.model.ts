@@ -1,4 +1,8 @@
 import { Schema, model, type InferSchemaType } from "mongoose";
+import {
+  CONTENT_STATUSES,
+  type ContentStatus,
+} from "../../../shared/content-status.js";
 
 const referenceSchema = new Schema(
   {
@@ -68,46 +72,39 @@ const asmaNameSchema = new Schema(
       min: 1,
       max: 99,
     },
-
     nameArabic: {
       type: String,
       required: true,
       trim: true,
     },
-
     transliteration: {
       type: String,
       required: true,
       trim: true,
     },
-
     meaning: {
       type: String,
       required: true,
       trim: true,
     },
-
     explanation: {
       type: String,
       required: true,
       trim: true,
     },
-
     references: {
       type: [referenceSchema],
       required: true,
       default: [],
     },
-
     video: {
       type: videoSchema,
       default: null,
     },
-
     status: {
       type: String,
-      enum: ["draft", "published", "archived"],
-      default: "draft",
+      enum: [...CONTENT_STATUSES],
+      default: "draft" satisfies ContentStatus,
       required: true,
     },
   },

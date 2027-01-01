@@ -1,11 +1,10 @@
 import mongoose, { Schema, Types } from "mongoose";
+import {
+  CONTENT_STATUSES,
+  type ContentStatus,
+} from "../../../shared/content-status.js";
 
-export type CompanionStatus =
-  | "draft"
-  | "under_review"
-  | "approved"
-  | "published"
-  | "archived";
+export type CompanionStatus = ContentStatus;
 
 export interface ICompanionSource {
   title: string;
@@ -212,8 +211,8 @@ const companionSchema = new Schema<ICompanion>(
 
     status: {
       type: String,
-      enum: ["draft", "under_review", "approved", "published", "archived"],
-      default: "under_review",
+      enum: [...CONTENT_STATUSES],
+      default: "under_review" satisfies ContentStatus,
       index: true,
     },
   },

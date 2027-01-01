@@ -5,6 +5,7 @@ import { join } from "node:path";
 
 import Dua from "../modules/duas/models/dua.model.js";
 import DuaCategory from "../modules/duas/models/dua-category.model.js";
+import type { ContentStatus } from "../shared/content-status.js";
 
 type SeedCategory = {
   nameArabic: string;
@@ -12,7 +13,7 @@ type SeedCategory = {
   slug: string;
   description?: string;
   order: number;
-  status: "draft" | "published" | "archived";
+  status: ContentStatus;
 };
 
 type SeedDua = {

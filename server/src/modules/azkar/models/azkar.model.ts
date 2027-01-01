@@ -1,4 +1,8 @@
 import mongoose, { Schema, type Document } from "mongoose";
+import {
+  CONTENT_STATUSES,
+  type ContentStatus,
+} from "../../../shared/content-status.js";
 
 export const AZKAR_CATEGORIES = [
   "morning",
@@ -10,7 +14,6 @@ export const AZKAR_CATEGORIES = [
 ] as const;
 
 export type AzkarCategory = (typeof AZKAR_CATEGORIES)[number];
-export type ContentStatus = "draft" | "published" | "archived";
 
 export interface IAzkarReference {
   title: string;
@@ -88,7 +91,7 @@ const azkarSchema = new Schema<IAzkar>(
     },
     status: {
       type: String,
-      enum: ["draft", "published", "archived"],
+      enum: [...CONTENT_STATUSES],
       default: "draft",
       required: true,
     },

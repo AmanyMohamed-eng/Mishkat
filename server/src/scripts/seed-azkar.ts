@@ -2,6 +2,7 @@ import "dotenv/config";
 import mongoose from "mongoose";
 import Azkar from "../modules/azkar/models/azkar.model.js";
 import azkarData from "../data/azkar-source.json" with { type: "json" };
+import type { ContentStatus } from "../shared/content-status.js";
 import {
   seedSourceSchema,
   type AzkarCategory,

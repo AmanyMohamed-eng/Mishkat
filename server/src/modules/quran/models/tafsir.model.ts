@@ -1,6 +1,8 @@
 import { Schema, model } from "mongoose";
-
-export type ContentStatus = "draft" | "review" | "published";
+import {
+  CONTENT_STATUSES,
+  type ContentStatus,
+} from "../../../shared/content-status.js";
 
 export interface ITafsir {
   sourceKey: string;
@@ -52,7 +54,7 @@ const tafsirSchema = new Schema<ITafsir>(
     },
     status: {
       type: String,
-      enum: ["draft", "review", "published"],
+      enum: [...CONTENT_STATUSES],
       default: "draft",
     },
   },

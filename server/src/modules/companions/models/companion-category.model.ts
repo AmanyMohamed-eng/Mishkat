@@ -1,4 +1,8 @@
 import mongoose, { Schema } from "mongoose";
+import {
+  CONTENT_STATUSES,
+  type ContentStatus,
+} from "../../../shared/content-status.js";
 
 export interface ICompanionCategory extends mongoose.Document {
   nameArabic: string;
@@ -6,7 +10,7 @@ export interface ICompanionCategory extends mongoose.Document {
   slug: string;
   description: string;
   order: number;
-  status: "draft" | "published" | "archived";
+  status: ContentStatus;
 }
 
 const companionCategorySchema = new Schema<ICompanionCategory>(
@@ -44,8 +48,8 @@ const companionCategorySchema = new Schema<ICompanionCategory>(
 
     status: {
       type: String,
-      enum: ["draft", "published", "archived"],
-      default: "draft",
+      enum: [...CONTENT_STATUSES],
+      default: "draft" satisfies ContentStatus,
     },
   },
   {

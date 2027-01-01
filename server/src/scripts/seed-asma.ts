@@ -113,14 +113,16 @@ const seedAsma = async (): Promise<void> => {
             explanation: item.explanation,
             references: item.references,
             video: item.video ?? null,
-            status: item.status,
+          },
+
+          $setOnInsert: {
+            status: item.status ?? "draft",
           },
         },
 
         upsert: true,
       },
     }));
-
     const result = await AsmaName.bulkWrite(operations, { ordered: true });
 
     const videosCount = names.filter(

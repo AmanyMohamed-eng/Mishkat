@@ -1,4 +1,8 @@
 import mongoose, { Schema, InferSchemaType } from "mongoose";
+import {
+  CONTENT_STATUSES,
+  type ContentStatus,
+} from "../../../shared/content-status.js";
 
 const sourceSchema = new Schema(
   {
@@ -138,8 +142,8 @@ const seerahEventSchema = new Schema(
     },
     status: {
       type: String,
-      enum: ["draft", "under_review", "approved", "published", "archived"],
-      default: "draft",
+      enum: [...CONTENT_STATUSES],
+      default: "draft" satisfies ContentStatus,
       index: true,
     },
     reviewedBy: {
