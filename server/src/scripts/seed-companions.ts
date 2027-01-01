@@ -27,6 +27,7 @@ type CompanionInput = {
   categorySlugs?: string[];
   relatedCharacterSlugs?: string[];
   sources?: Array<Record<string, unknown>>;
+  status?: ContentStatus;
   [key: string]: unknown;
 };
 
@@ -104,16 +105,21 @@ async function seedCompanions() {
         slug: category.slug,
       }).select("_id");
 
-      const savedCategory = await CompanionCategory.findOneAndUpdate(
-        { slug: category.slug },
-        { $set: category },
-        {
-          upsert: true,
-          new: true,
-          runValidators: true,
-          setDefaultsOnInsert: true,
-        },
-      );
+     const { status, ...categoryData } = category;
+
+     const savedCategory = await CompanionCategory.findOneAndUpdate(
+       { slug: category.slug },
+       {
+         $set: categoryData,
+         $setOnInsert: { status },
+       },
+       {
+         upsert: true,
+         new: true,
+         runValidators: true,
+         setDefaultsOnInsert: true,
+       },
+     );
 
       if (!savedCategory) {
         throw new Error(`Could not save category: ${category.slug}`);
@@ -151,12 +157,16 @@ async function seedCompanions() {
         categoryObjectIds.push(categoryId);
       }
 
-      const {
-        categorySlugs: _categorySlugs,
-        relatedCharacterSlugs: _relatedCharacterSlugs,
-        father: _f, mother: _m, spouses: _s, children: _c,
-        ...companionData
-      } = companion;
+     const {
+       categorySlugs: _categorySlugs,
+       relatedCharacterSlugs: _relatedCharacterSlugs,
+       father: _f,
+       mother: _m,
+       spouses: _s,
+       children: _c,
+       status,
+       ...companionData
+     } = companion;
 
       const existing = await Companion.findOne({
         slug: companion.slug,
@@ -168,6 +178,9 @@ async function seedCompanions() {
           $set: {
             ...companionData,
             categories: categoryObjectIds,
+          },
+          $setOnInsert: {
+            status: status ?? "under_review",
           },
         },
         {
