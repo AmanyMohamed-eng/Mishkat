@@ -203,7 +203,7 @@ export class QuranPage {
   private searchTimer?: ReturnType<typeof setTimeout>;
 
   constructor() {
-    if (!this.isBrowser) { this.loading.set(false); return; }
+    if (!this.isBrowser) return;
     this.api.getSurahs().subscribe({
       next: (response) => {
         this.surahs.set(response.data ?? []);
