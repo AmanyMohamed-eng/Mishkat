@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { CONTENT_STATUSES } from "../../shared/content-status.js";
 
 export const AZKAR_CATEGORIES = [
   "morning",
@@ -8,8 +9,6 @@ export const AZKAR_CATEGORIES = [
   "waking-up",
   "general",
 ] as const;
-
-export const AZKAR_STATUSES = ["draft", "published"] as const;
 
 export type AzkarCategory = (typeof AZKAR_CATEGORIES)[number];
 
@@ -21,14 +20,14 @@ const fields = z.object({
   repeatCount: z.number().int().positive(),
   audioUrl: z.string().trim().min(1).nullable(),
   reference: z.object({ title: z.string().trim().min(1) }),
-  status: z.enum(AZKAR_STATUSES),
+  status: z.enum(CONTENT_STATUSES),
 });
 
 export const createAzkarSchema = fields
+  .omit({ status: true })
   .extend({
     repeatCount: fields.shape.repeatCount.default(1),
     audioUrl: fields.shape.audioUrl.default(null),
-    status: fields.shape.status.default("draft"),
   })
   .strict();
 
@@ -41,13 +40,13 @@ export const updateAzkarSchema = fields
 
 export const listQuerySchema = z.object({
   category: z.enum(AZKAR_CATEGORIES).optional(),
-  status: z.enum(AZKAR_STATUSES).optional(),
+  status: z.enum(CONTENT_STATUSES).optional(),
   page: z.coerce.number().int().positive().default(1),
   limit: z.coerce.number().int().positive().max(100).default(50),
 });
 
 export const idParamSchema = z.object({
-  id: z.string().regex(/^[a-f\d]{24}$/i, "id غير صالح"),
+  id: z.string().regex(/^[a-f\\d]{24}$/i, "id غير صالح"),
 });
 
 // شكل ملف azkar-source.json
