@@ -40,14 +40,8 @@ const duaFieldsSchema = z.object({
 export const createDuaSchema = duaFieldsSchema.strict();
 
 export const updateDuaSchema = duaFieldsSchema
-  .omit({ translation: true, transliteration: true, source: true, repeatCount: true, occasion: true, notes: true })
+  .partial()
   .extend({
-    translation: z.string().trim().max(10000).optional(),
-    transliteration: z.string().trim().max(10000).optional(),
-    source: duaFieldsSchema.shape.source.partial().optional(),
-    repeatCount: z.number().int().min(1).max(1000).optional(),
-    occasion: z.string().trim().max(500).optional(),
-    notes: z.string().trim().max(5000).optional(),
     status: z.enum(CONTENT_STATUSES).optional(),
   })
   .strict()
