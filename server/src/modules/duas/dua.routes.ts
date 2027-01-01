@@ -9,12 +9,22 @@ import {
   adminGetDuaController,
   createDuaController,
   updateDuaController,
-  deleteDuaController,\n  adminListDuaCategoriesController,\n  adminGetDuaCategoryController,\n  createDuaCategoryController,\n  updateDuaCategoryController,\n  deleteDuaCategoryController,
+  deleteDuaController,
+  adminListDuaCategoriesController,
+  adminGetDuaCategoryController,
+  createDuaCategoryController,
+  updateDuaCategoryController,
+  deleteDuaCategoryController,
 } from "./dua.controller.js";
 
 const router = Router();
 
-// Admin routes must be registered before the public /:id route.\nrouter.get("/admin/categories", authenticate, requireAdmin, adminListDuaCategoriesController);\nrouter.get("/admin/categories/:id", authenticate, requireAdmin, adminGetDuaCategoryController);\nrouter.post("/admin/categories", authenticate, requireAdmin, createDuaCategoryController);\nrouter.patch("/admin/categories/:id", authenticate, requireAdmin, updateDuaCategoryController);\nrouter.delete("/admin/categories/:id", authenticate, requireAdmin, deleteDuaCategoryController);
+// Admin routes must be registered before the public /:id route.
+router.get("/admin/categories", authenticate, requireAdmin, adminListDuaCategoriesController);
+router.get("/admin/categories/:id", authenticate, requireAdmin, adminGetDuaCategoryController);
+router.post("/admin/categories", authenticate, requireAdmin, createDuaCategoryController);
+router.patch("/admin/categories/:id", authenticate, requireAdmin, updateDuaCategoryController);
+router.delete("/admin/categories/:id", authenticate, requireAdmin, deleteDuaCategoryController);
 router.get("/admin", authenticate, requireAdmin, adminListDuasController);
 router.get("/admin/:id", authenticate, requireAdmin, adminGetDuaController);
 router.post("/admin", authenticate, requireAdmin, createDuaController);
