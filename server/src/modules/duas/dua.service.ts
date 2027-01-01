@@ -9,6 +9,9 @@ import type {
   AdminDuasQuery,
   CreateDuaInput,
   UpdateDuaInput,
+  AdminDuaCategoriesQuery,
+  CreateDuaCategoryInput,
+  UpdateDuaCategoryInput,
 } from "./dua.validation.js";
 
 interface DuaFilters {
@@ -151,3 +154,87 @@ export const updateDua = async (id: string, data: UpdateDuaInput) => {
 };
 
 export const deleteDua = (id: string) => Dua.findByIdAndDelete(id).lean();
+
+
+export class DuaCategoryInUseError extends Error {
+  constructor() {
+    super("Cannot delete a dua category while duas are assigned to it.");
+    this.name = "DuaCategoryInUseError";
+  }
+}
+
+export class InvalidDuaCategoryStatusTransitionError extends Error {
+  constructor(current: string, next: string) {
+    super(`Cannot change dua category status from "${current}" to "${next}".`);
+    this.name = "InvalidDuaCategoryStatusTransitionError";
+  }
+}
+
+export const adminListDuaCategories = async (filters: AdminDuaCategoriesQuery) => {
+  const { page, limit, status, search } = filters;
+  const query: Record<string, unknown> = {};
+  if (status) query.status = status;
+  if (search) {
+    query.$or = [
+      { nameArabic: { $regex: search, $options: "i" } },
+      { nameEnglish: { $regex: search, $options: "i" } },
+      { slug: { $regex: search, $options: "i" } },
+    ];
+  }
+
+  const [items, total] = await Promise.all([
+    DuaCategory.find(query)
+      .sort({ order: 1, createdAt: -1 })
+      .skip((page - 1) * limit)
+      .limit(limit)
+      .lean(),
+    DuaCategory.countDocuments(query),
+  ]);
+
+  return { items, total, page, limit, totalPages: Math.ceil(total / limit) };
+};
+
+export const adminGetDuaCategory = (id: string) => DuaCategory.findById(id).lean();
+
+export const createDuaCategory = (data: CreateDuaCategoryInput) =>
+  DuaCategory.create({ ...data, status: "draft" });
+
+export const updateDuaCategory = async (
+  id: string,
+  data: UpdateDuaCategoryInput,
+) => {
+  if (!data.status) {
+    return DuaCategory.findByIdAndUpdate(
+      id,
+      { $set: data },
+      { new: true, runValidators: true },
+    ).lean();
+  }
+
+  const current = await DuaCategory.findById(id).select("status").lean();
+  if (!current) return null;
+
+  const currentStatus = current.status as ContentStatus;
+  if (
+    !CONTENT_STATUSES.includes(currentStatus) ||
+    !canTransitionContentStatus(currentStatus, data.status)
+  ) {
+    throw new InvalidDuaCategoryStatusTransitionError(current.status, data.status);
+  }
+
+  return DuaCategory.findOneAndUpdate(
+    { _id: id, status: currentStatus },
+    { $set: data },
+    { new: true, runValidators: true },
+  ).lean();
+};
+
+export const deleteDuaCategory = async (id: string) => {
+  const categoryExists = await DuaCategory.exists({ _id: id });
+  if (!categoryExists) return null;
+
+  const hasDuas = await Dua.exists({ category: id });
+  if (hasDuas) throw new DuaCategoryInUseError();
+
+  return DuaCategory.findByIdAndDelete(id).lean();
+};
