@@ -12,6 +12,9 @@ const handleError = (error: unknown, res: Response, next: NextFunction) => {
   if (error instanceof InvalidTafsirStatusTransitionError) {
     return res.status(409).json({ success: false, message: error.message });
   }
+  if (error instanceof Error && error.message === "INVALID_TAFSIR_AYAH_REFERENCES") {
+    return res.status(400).json({ success: false, message: "Tafsir ayah references do not match existing Quran ayahs." });
+  }
   if ((error as { code?: number })?.code === 11000) {
     return res.status(409).json({ success: false, message: "A tafsir record with this sourceKey already exists." });
   }
