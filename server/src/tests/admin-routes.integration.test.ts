@@ -43,7 +43,7 @@ test("all admin resource routes reject unauthenticated requests", async () => {
 test("all admin resource routes reject authenticated non-admin users", async () => {
   const { default: app } = await import("../app.js");
   const originalFindById = User.findById;
-  User.findById = (async () => ({ isActive: true, role: "user" })) as typeof User.findById;
+  User.findById = (async () => ({ isActive: true, role: "user" })) as unknown as typeof User.findById;
   const token = jwt.sign(
     { sub: "507f1f77bcf86cd799439011" },
     process.env.JWT_ACCESS_SECRET!,
