@@ -4,12 +4,18 @@ import {
   getAllHadith,
   getAllHadithBooks,
   getAllHadithCategories,
-  getHadithById,\n  adminListHadith, adminGetHadith, createHadith, updateHadith, deleteHadith,\n  adminListHadithCategories, adminGetHadithCategory, createHadithCategory, updateHadithCategory, deleteHadithCategory,\n  adminListHadithBooks, adminGetHadithBook, createHadithBook, updateHadithBook, deleteHadithBook,\n  HadithResourceNotFoundError, HadithResourceInUseError, InvalidHadithStatusTransitionError,
+  getHadithById,
+  adminListHadith, adminGetHadith, createHadith, updateHadith, deleteHadith,
+  adminListHadithCategories, adminGetHadithCategory, createHadithCategory, updateHadithCategory, deleteHadithCategory,
+  adminListHadithBooks, adminGetHadithBook, createHadithBook, updateHadithBook, deleteHadithBook,
+  HadithResourceNotFoundError, HadithResourceInUseError, InvalidHadithStatusTransitionError,
 } from "./hadith.service.js";
 
 import {
   getHadithQuerySchema,
-  getHadithParamsSchema, adminHadithQuerySchema, createHadithSchema, updateHadithSchema,\n  adminHadithResourcesQuerySchema, createHadithCategorySchema, updateHadithCategorySchema,\n  createHadithBookSchema, updateHadithBookSchema,
+  getHadithParamsSchema, adminHadithQuerySchema, createHadithSchema, updateHadithSchema,
+  adminHadithResourcesQuerySchema, createHadithCategorySchema, updateHadithCategorySchema,
+  createHadithBookSchema, updateHadithBookSchema,
 } from "./hadith.validation.js";
 
 export const getCategories = async (
