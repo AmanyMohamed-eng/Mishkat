@@ -1,4 +1,5 @@
 import Tafsir from "./models/tafsir.model.js";
+import Ayah from "./models/ayah.model.js";
 import {
   CONTENT_STATUSES,
   canTransitionContentStatus,
@@ -51,10 +52,36 @@ export const adminListTafsir = async (filters: AdminTafsirListQuery) => {
 
 export const adminGetTafsir = (id: string) => Tafsir.findById(id).lean();
 
-export const createTafsir = (data: CreateTafsirInput) =>
-  Tafsir.create({ ...data, status: "draft" });
+const validateAyahReferences = async (surahNumber: number, ayahNumber: number, ayahNumbers: number[]) => {
+  const uniqueAyahs = [...new Set(ayahNumbers)];
+  if (uniqueAyahs.length !== ayahNumbers.length || !uniqueAyahs.includes(ayahNumber)) {
+    throw new Error("INVALID_TAFSIR_AYAH_REFERENCES");
+  }
+  const count = await Ayah.countDocuments({
+    surahNumber,
+    ayahNumber: { $in: uniqueAyahs },
+  });
+  if (count !== uniqueAyahs.length) {
+    throw new Error("INVALID_TAFSIR_AYAH_REFERENCES");
+  }
+};
+
+export const createTafsir = async (data: CreateTafsirInput) => {
+  await validateAyahReferences(data.surahNumber, data.ayahNumber, data.ayahNumbers);
+  return Tafsir.create({ ...data, status: "draft" });
+};
 
 export const updateTafsir = async (id: string, data: UpdateTafsirInput) => {
+  const current = await Tafsir.findById(id).lean();
+  if (!current) return null;
+
+  const nextSurahNumber = data.surahNumber ?? current.surahNumber;
+  const nextAyahNumber = data.ayahNumber ?? current.ayahNumber;
+  const nextAyahNumbers = data.ayahNumbers ?? current.ayahNumbers;
+  if (data.surahNumber !== undefined || data.ayahNumber !== undefined || data.ayahNumbers !== undefined) {
+    await validateAyahReferences(nextSurahNumber, nextAyahNumber, nextAyahNumbers);
+  }
+
   if (!data.status) {
     return Tafsir.findByIdAndUpdate(
       id,
@@ -62,8 +89,7 @@ export const updateTafsir = async (id: string, data: UpdateTafsirInput) => {
       { new: true, runValidators: true },
     ).lean();
   }
-  const current = await Tafsir.findById(id).select("status").lean();
-  if (!current) return null;
+
   assertTransition(current.status, data.status);
   return Tafsir.findOneAndUpdate(
     { _id: id, status: current.status },
