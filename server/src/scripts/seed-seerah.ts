@@ -5,6 +5,7 @@ import path from "node:path";
 
 import SeerahPeriod from "../modules/seerah/models/seerah-period.model.js";
 import SeerahEvent from "../modules/seerah/models/seerah-event.model.js";
+import type { ContentStatus } from "../shared/content-status.js";
 
 const dataDirectory = path.resolve(process.cwd(), "src/data");
 
@@ -21,7 +22,7 @@ type PeriodSeed = {
   videoTitle?: string;
   videoChannel?: string;
   videoStartSeconds?: number;
-  status: string;
+  status: ContentStatus;
 };
 
 type EventSeed = {
@@ -55,7 +56,7 @@ type EventSeed = {
   }>;
   lessons?: string[];
   keywords?: string[];
-  status: string;
+  status: ContentStatus;
   reviewedBy?: string;
   reviewNotes?: string;
 };
@@ -127,9 +128,14 @@ async function seedSeerah() {
   for (const period of periods) {
     validateYouTubeUrl(period.videoUrl || "");
 
+    const { status, ...periodData } = period;
+
     const savedPeriod = await SeerahPeriod.findOneAndUpdate(
       { slug: period.slug },
-      { $set: period },
+      {
+        $set: periodData,
+        $setOnInsert: { status },
+      },
       {
         upsert: true,
         new: true,
@@ -140,8 +146,6 @@ async function seedSeerah() {
 
     periodMap.set(period.slug, savedPeriod._id as mongoose.Types.ObjectId);
   }
-
-  console.log(`Seerah periods seeded: ${periods.length}`);
 
   // 2. Seed events
   for (const event of events) {
@@ -157,7 +161,7 @@ async function seedSeerah() {
       throw new Error(`Event "${event.slug}" must have at least one source.`);
     }
 
-    const { periodSlug, ...eventData } = event;
+    const { periodSlug, status, ...eventData } = event;
 
     await SeerahEvent.findOneAndUpdate(
       { slug: event.slug },
@@ -165,6 +169,9 @@ async function seedSeerah() {
         $set: {
           ...eventData,
           period: periodId,
+        },
+        $setOnInsert: {
+          status,
         },
       },
       {
