@@ -116,3 +116,12 @@ export const adminHadithResourcesQuerySchema = z.object({
   status: statusSchema.optional(),
   search: z.string().trim().max(200).optional(),
 });
+
+export type AdminHadithQuery = z.infer<typeof adminHadithQuerySchema>;
+export type CreateHadithInput = z.infer<typeof createHadithSchema>;
+export type UpdateHadithInput = z.infer<typeof updateHadithSchema>;
+export type CreateHadithCategoryInput = z.infer<typeof createHadithCategorySchema>;
+export type UpdateHadithCategoryInput = z.infer<typeof updateHadithCategorySchema>;
+export type CreateHadithBookInput = z.infer<typeof createHadithBookSchema>;
+export type UpdateHadithBookInput = z.infer<typeof updateHadithBookSchema>;
+export type AdminHadithResourcesQuery = z.infer<typeof adminHadithResourcesQuerySchema>;
