@@ -38,7 +38,15 @@ const handleError = (error: unknown, res: Response, next: NextFunction) => {
     });
   }
 
-  if (error instanceof DuaCategoryInUseError) {\n    return res.status(409).json({ success: false, message: error.message });\n  }\n\n  if (error instanceof InvalidDuaCategoryStatusTransitionError) {\n    return res.status(409).json({ success: false, message: error.message });\n  }\n\n  if (error instanceof DuaCategoryNotFoundError) {
+  if (error instanceof DuaCategoryInUseError) {
+    return res.status(409).json({ success: false, message: error.message });
+  }
+
+  if (error instanceof InvalidDuaCategoryStatusTransitionError) {
+    return res.status(409).json({ success: false, message: error.message });
+  }
+
+  if (error instanceof DuaCategoryNotFoundError) {
     return res.status(404).json({
       success: false,
       message: "Dua category not found.",
