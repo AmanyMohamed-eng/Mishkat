@@ -66,27 +66,23 @@ export const adminGetCompanion = (id: string) => Companion.findById(id)
   .populate("relatedCharacters", "nameArabic nameEnglish slug").lean();
 
 const validateCompanionReferences = async (data: Partial<CreateCompanionInput>, currentId?: string) => {
-  const ids = [
-    ...(data.categories ?? []),
+  const categoryIds = [...new Set(data.categories ?? [])];
+  const companionIds = [...new Set([
     ...(data.spouses ?? []),
     ...(data.children ?? []),
     ...(data.relatedCharacters ?? []),
     ...(data.father ? [data.father] : []),
     ...(data.mother ? [data.mother] : []),
-  ];
-  if (currentId && ids.includes(currentId)) {
+  ])];
+  if (currentId && companionIds.includes(currentId)) {
     throw new CompanionResourceInUseError("A companion cannot reference itself.");
   }
-  const unique = [...new Set(ids)];
-  if (unique.length) {
-    const [companions, categories] = await Promise.all([
-      Companion.countDocuments({ _id: { $in: unique } }),
-      CompanionCategory.countDocuments({ _id: { $in: data.categories ?? [] } }),
-    ]);
-    const companionIds = unique.filter((id) => !(data.categories ?? []).includes(id));
-    if (companions !== companionIds.length || categories !== (data.categories ?? []).length) {
-      throw new CompanionNotFoundError("One or more related companions or categories were not found.");
-    }
+  const [companionsCount, categoriesCount] = await Promise.all([
+    companionIds.length ? Companion.countDocuments({ _id: { $in: companionIds } }) : 0,
+    categoryIds.length ? CompanionCategory.countDocuments({ _id: { $in: categoryIds } }) : 0,
+  ]);
+  if (companionsCount !== companionIds.length || categoriesCount !== categoryIds.length) {
+    throw new CompanionNotFoundError("One or more related companions or categories were not found.");
   }
 };
 export const createCompanion = async (data: CreateCompanionInput) => {
