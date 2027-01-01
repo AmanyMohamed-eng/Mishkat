@@ -1,9 +1,9 @@
 import { Routes } from '@angular/router';
-import { HomePage, SectionPage } from './pages';
+import { HomePage, QuranPage, SectionPage } from './pages';
 
 export const routes: Routes = [
   { path: '', component: HomePage, title: 'مشكاة | الرئيسية' },
-  { path: 'quran', component: SectionPage, data: { title: 'القرآن الكريم', description: 'تصفّح سور القرآن الكريم، واقرأ الآيات مع التفسير.' }, title: 'القرآن الكريم | مشكاة' },
+  { path: 'quran', component: QuranPage, title: 'القرآن الكريم | مشكاة' },
   { path: 'asma', component: SectionPage, data: { title: 'أسماء الله الحسنى', description: 'تعرّف إلى أسماء الله الحسنى ومعانيها وشروحها.' }, title: 'أسماء الله الحسنى | مشكاة' },
   { path: 'azkar', component: SectionPage, data: { title: 'الأذكار والأدعية', description: 'أذكار الصباح والمساء والأدعية المأثورة.' }, title: 'الأذكار والأدعية | مشكاة' },
   { path: 'hadith', component: SectionPage, data: { title: 'الحديث النبوي', description: 'تصفّح الأحاديث النبوية والقدسية مع درجاتها ومصادرها.' }, title: 'الحديث النبوي | مشكاة' },
