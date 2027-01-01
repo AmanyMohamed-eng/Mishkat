@@ -76,7 +76,8 @@ export class SectionPage {
 }
 
 
-import { ChangeDetectionStrategy, Component, inject, signal } from '@angular/core';
+import { ChangeDetectionStrategy, Component, inject, signal, PLATFORM_ID } from '@angular/core';
+import { isPlatformBrowser } from '@angular/common';
 import { FormsModule } from '@angular/forms';
 import { QuranApiService, type Ayah, type Surah, type Tafsir } from './quran-api.service';
 
@@ -183,6 +184,7 @@ import { QuranApiService, type Ayah, type Surah, type Tafsir } from './quran-api
 })
 export class QuranPage {
   private readonly api = inject(QuranApiService);
+  private readonly isBrowser = isPlatformBrowser(inject(PLATFORM_ID));
   protected readonly surahs = signal<Surah[]>([]);
   protected readonly selectedSurah = signal<Surah | null>(null);
   protected readonly surahData = signal<(Surah & { basmala: string | null; ayahs: Ayah[] }) | null>(null);
@@ -201,6 +203,7 @@ export class QuranPage {
   private searchTimer?: ReturnType<typeof setTimeout>;
 
   constructor() {
+    if (!this.isBrowser) { this.loading.set(false); return; }
     this.api.getSurahs().subscribe({
       next: (response) => {
         this.surahs.set(response.data ?? []);
