@@ -34,7 +34,7 @@ type SeedDua = {
   occasion?: string;
   notes?: string;
   order: number;
-  status: "draft" | "published" | "archived";
+  status: ContentStatus;
 };
 
 type SeedData = {
@@ -123,16 +123,21 @@ const seedDuas = async () => {
 
   try {
     // 1. Insert or update categories.
-    for (const category of seedData.categories) {
-      await DuaCategory.updateOne(
-        { slug: category.slug },
-        { $set: category },
-        {
-          upsert: true,
-          runValidators: true,
-        },
-      );
-    }
+   for (const category of seedData.categories) {
+     const { status, ...categoryData } = category;
+
+     await DuaCategory.updateOne(
+       { slug: category.slug },
+       {
+         $set: categoryData,
+         $setOnInsert: { status },
+       },
+       {
+         upsert: true,
+         runValidators: true,
+       },
+     );
+   }
 
     console.log(`${seedData.categories.length} categories processed.`);
 
@@ -157,7 +162,7 @@ const seedDuas = async () => {
         throw new Error(`Category not found: ${dua.categorySlug}`);
       }
 
-      const { categorySlug, ...duaData } = dua;
+      const { categorySlug, status, ...duaData } = dua;
 
       return {
         updateOne: {
@@ -169,6 +174,9 @@ const seedDuas = async () => {
             $set: {
               ...duaData,
               category: categoryId,
+            },
+            $setOnInsert: {
+              status,
             },
           },
           upsert: true,
