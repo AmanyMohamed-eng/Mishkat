@@ -75,7 +75,7 @@ async function seedHadith() {
     );
   }
 
-  await mongoose.connect(mongoUri);
+  await mongoose.connect(mongoUri, { dbName: "mishkat" });
   console.log("MongoDB connected.");
 
   const categories = await readJson<CategorySeed[]>("hadith-categories.json");

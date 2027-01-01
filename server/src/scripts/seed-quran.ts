@@ -1,6 +1,7 @@
 import { readFile } from "node:fs/promises";
 import { resolve } from "node:path";
 
+import { searchableArabic } from "../utils/arabic.js";
 import mongoose from "mongoose";
 import { connectDatabase } from "../config/database.js";
 import Ayah from "../modules/quran/models/ayah.model.js";
@@ -35,7 +36,10 @@ const parseQuranFile = (content: string): QuranAyah[] => {
 
     const surahNumber = Number(parts[0]);
     const ayahNumber = Number(parts[1]);
-    const textUthmani = parts[2];
+    let textUthmani = parts[2] ?? "";
+    if (ayahNumber === 1 && surahNumber !== 1 && surahNumber !== 9) {
+      textUthmani = textUthmani.replace(/^(\S+\s+){4}/, "");
+    }
 
     if (
       !Number.isInteger(surahNumber) ||
@@ -122,7 +126,8 @@ const seedQuran = async (): Promise<void> => {
             ayahNumber: ayah.ayahNumber,
           },
           update: {
-            $setOnInsert: ayah,
+            $set: { textUthmani: ayah.textUthmani, textSimple: searchableArabic(ayah.textUthmani) },
+            $setOnInsert: { sajda: false },
           },
           upsert: true,
         },

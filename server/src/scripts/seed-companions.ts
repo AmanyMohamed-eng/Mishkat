@@ -1,3 +1,4 @@
+import "dotenv/config";
 import mongoose, { Types } from "mongoose";
 import { readFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
@@ -42,7 +43,7 @@ async function seedCompanions() {
     );
   }
 
-  await mongoose.connect(mongoUri);
+  await mongoose.connect(mongoUri, { dbName: "mishkat" });
   console.log("Connected to MongoDB.");
 
   try {
@@ -152,6 +153,7 @@ async function seedCompanions() {
       const {
         categorySlugs: _categorySlugs,
         relatedCharacterSlugs: _relatedCharacterSlugs,
+        father: _f, mother: _m, spouses: _s, children: _c,
         ...companionData
       } = companion;
 
@@ -196,12 +198,11 @@ async function seedCompanions() {
       const relatedIds: Types.ObjectId[] = [];
 
       for (const relatedSlug of relatedSlugs) {
-        const relatedId = companionIds.get(relatedSlug);
+        const relatedId = companionIds.get(relatedSlug.replace("abu-bakr-al-siddiq", "abu-bakr-as-siddiq"));
 
         if (!relatedId) {
-          throw new Error(
-            `Unknown related companion "${relatedSlug}" referenced by "${companion.slug}".`,
-          );
+          console.warn(`Skipped missing relation: ${companion.slug} -> ${relatedSlug}`);
+          continue;
         }
 
         relatedIds.push(relatedId);

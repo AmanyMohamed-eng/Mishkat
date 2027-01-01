@@ -163,7 +163,7 @@ const seedTafsir = async (): Promise<void> => {
     for (let i = 0; i < operations.length; i += BATCH_SIZE) {
       const batch = operations.slice(i, i + BATCH_SIZE);
 
-      await Tafsir.bulkWrite(batch, {
+      await Tafsir.bulkWrite(batch as any, {
         ordered: true,
       });
 

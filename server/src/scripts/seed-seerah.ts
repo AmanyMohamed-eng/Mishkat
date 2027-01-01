@@ -111,7 +111,7 @@ async function seedSeerah() {
     );
   }
 
-  await mongoose.connect(mongoUri);
+  await mongoose.connect(mongoUri, { dbName: "mishkat" });
   console.log("MongoDB connected.");
 
   const periods = await readJson<PeriodSeed[]>("seerah-periods.json");

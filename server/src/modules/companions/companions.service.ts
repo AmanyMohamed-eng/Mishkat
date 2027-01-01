@@ -1,3 +1,4 @@
+import { escapeRegex } from "../../utils/arabic.js";
 import Companion from "./models/companion.model.js";
 import CompanionCategory from "./models/companion-category.model.js";
 import CompanionEvent from "./models/companion-event.model.js";
@@ -44,10 +45,10 @@ export const getAllCompanions = async (options: ListOptions) => {
 
   if (q) {
     filter.$or = [
-      { nameArabic: { $regex: q, $options: "i" } },
-      { nameEnglish: { $regex: q, $options: "i" } },
-      { fullName: { $regex: q, $options: "i" } },
-      { keywords: { $regex: q, $options: "i" } },
+      { nameArabic: { $regex: escapeRegex(q), $options: "i" } },
+      { nameEnglish: { $regex: escapeRegex(q), $options: "i" } },
+      { fullName: { $regex: escapeRegex(q), $options: "i" } },
+      { keywords: { $regex: escapeRegex(q), $options: "i" } },
     ];
   }
 
@@ -91,7 +92,7 @@ export const getCompanionBySlug = async (slug: string) => {
 };
 
 export const getAllCategories = async (page = 1, limit = 50) => {
-  const filter = { status: "published" };
+  const filter = { status: "published" as const };
 
   const [data, total] = await Promise.all([
     CompanionCategory.find(filter)
@@ -137,7 +138,7 @@ export const getCompanionsByCategory = async (
 
   const filter = {
     categories: category._id,
-    status: "published",
+    status: "published" as const,
   };
 
   const [data, total] = await Promise.all([

@@ -33,7 +33,10 @@
       "mothers-of-the-believers",
       "early-muslims"
     ],
-    "relatedCharacterSlugs": ["abu-bakr-as-siddiq", "ali-ibn-abi-talib"],
+    "relatedCharacterSlugs": [
+      "abu-bakr-as-siddiq",
+      "ali-ibn-abi-talib"
+    ],
     "hadithReferences": [
       "صحيح البخاري وصحيح مسلم: حديث بدء الوحي وموقف خديجة رضي الله عنها",
       "صحيح البخاري وصحيح مسلم: أحاديث فضائل خديجة رضي الله عنها"
@@ -85,7 +88,11 @@
       "زواجها من النبي ﷺ",
       "حياتها في بيت النبوة"
     ],
-    "virtues": ["من السابقات إلى الإسلام", "من أمهات المؤمنين", "من المهاجرات"],
+    "virtues": [
+      "من السابقات إلى الإسلام",
+      "من أمهات المؤمنين",
+      "من المهاجرات"
+    ],
     "achievements": [
       "الهجرة حفاظًا على دينها",
       "المشاركة في بيت النبوة ونقل أخبار حياة النبي ﷺ"
@@ -130,7 +137,8 @@
       "زوجات النبي",
       "بيت النبوة"
     ],
-    "status": "under_review"
+    "status": "under_review",
+    "slug": "sawda-bint-zama"
   },
   {
     "nameArabic": "عائشة بنت أبي بكر",
@@ -162,13 +170,18 @@
       "تعليم الصحابة والتابعين",
       "نقل تفاصيل مهمة عن السيرة والحياة النبوية"
     ],
-    "categorySlugs": ["women-companions", "mothers-of-the-believers"],
+    "categorySlugs": [
+      "women-companions",
+      "mothers-of-the-believers"
+    ],
     "relatedCharacterSlugs": [
       "abu-bakr-as-siddiq",
       "hafsa-bint-umar",
       "umm-salama-bint-abi-umayya"
     ],
-    "quranReferences": ["سورة النور، الآيات 11-20: آيات حادثة الإفك"],
+    "quranReferences": [
+      "سورة النور، الآيات 11-20: آيات حادثة الإفك"
+    ],
     "hadithReferences": [
       "صحيح البخاري وصحيح مسلم: أحاديث فضائل عائشة رضي الله عنها",
       "صحيح البخاري وصحيح مسلم: روايات حادثة الإفك"
@@ -201,7 +214,8 @@
       "حادثة الإفك",
       "النور"
     ],
-    "status": "under_review"
+    "status": "under_review",
+    "slug": "aisha-bint-abi-bakr"
   },
   {
     "nameArabic": "حفصة بنت عمر",
@@ -273,7 +287,8 @@
       "جمع القرآن",
       "نسخ المصاحف"
     ],
-    "status": "under_review"
+    "status": "under_review",
+    "slug": "hafsa-bint-umar"
   },
   {
     "nameArabic": "زينب بنت خزيمة",
@@ -290,10 +305,21 @@
       "زواجها من النبي ﷺ",
       "وفاتها في المدينة بعد مدة قصيرة من زواجها"
     ],
-    "virtues": ["من أمهات المؤمنين", "اشتهرت بالرحمة والإحسان إلى الفقراء"],
-    "achievements": ["رعاية المحتاجين والإحسان إليهم"],
-    "categorySlugs": ["women-companions", "mothers-of-the-believers"],
-    "relatedCharacterSlugs": ["umm-salama-bint-abi-umayya", "sawda-bint-zama"],
+    "virtues": [
+      "من أمهات المؤمنين",
+      "اشتهرت بالرحمة والإحسان إلى الفقراء"
+    ],
+    "achievements": [
+      "رعاية المحتاجين والإحسان إليهم"
+    ],
+    "categorySlugs": [
+      "women-companions",
+      "mothers-of-the-believers"
+    ],
+    "relatedCharacterSlugs": [
+      "umm-salama-bint-abi-umayya",
+      "sawda-bint-zama"
+    ],
     "sources": [
       {
         "title": "الطبقات الكبرى",
@@ -321,7 +347,8 @@
       "الإحسان",
       "الفقراء"
     ],
-    "status": "under_review"
+    "status": "under_review",
+    "slug": "zaynab-bint-khuzayma"
   },
   {
     "nameArabic": "أم سلمة هند بنت أبي أمية",
@@ -395,7 +422,8 @@
       "الحكمة",
       "رواية الحديث"
     ],
-    "status": "under_review"
+    "status": "under_review",
+    "slug": "umm-salama-bint-abi-umayya"
   },
   {
     "nameArabic": "زينب بنت جحش",
@@ -424,13 +452,19 @@
       "نقل العلم المتعلق بأحكام الأسرة والتبني",
       "الإحسان والصدقة"
     ],
-    "categorySlugs": ["women-companions", "mothers-of-the-believers"],
+    "categorySlugs": [
+      "women-companions",
+      "mothers-of-the-believers"
+    ],
     "relatedCharacterSlugs": [
       "zayd-ibn-harithah",
       "usama-ibn-zayd",
       "aisha-bint-abi-bakr"
     ],
-    "quranReferences": ["سورة الأحزاب، الآية 37", "سورة الأحزاب، الآية 40"],
+    "quranReferences": [
+      "سورة الأحزاب، الآية 37",
+      "سورة الأحزاب، الآية 40"
+    ],
     "hadithReferences": [
       "صحيح البخاري وصحيح مسلم: أحاديث زينب بنت جحش وفضائلها"
     ],
@@ -460,7 +494,8 @@
       "التبني",
       "الصدقة"
     ],
-    "status": "under_review"
+    "status": "under_review",
+    "slug": "zaynab-bint-jahsh"
   },
   {
     "nameArabic": "جويرية بنت الحارث",
@@ -479,12 +514,18 @@
       "زواجها من النبي ﷺ",
       "عتق عدد من قومها بعد زواجها"
     ],
-    "virtues": ["من أمهات المؤمنين", "وردت أحاديث في فضل الذكر من روايتها"],
+    "virtues": [
+      "من أمهات المؤمنين",
+      "وردت أحاديث في فضل الذكر من روايتها"
+    ],
     "achievements": [
       "كان زواجها سببًا في عتق عدد من قومها",
       "نقلت أحاديث عن النبي ﷺ"
     ],
-    "categorySlugs": ["women-companions", "mothers-of-the-believers"],
+    "categorySlugs": [
+      "women-companions",
+      "mothers-of-the-believers"
+    ],
     "relatedCharacterSlugs": [
       "umm-salama-bint-abi-umayya",
       "aisha-bint-abi-bakr",
@@ -513,8 +554,15 @@
         "notes": "حديث التسبيح وأخبار جويرية."
       }
     ],
-    "keywords": ["جويرية", "أم المؤمنين", "بنو المصطلق", "عتق الأسرى", "الذكر"],
-    "status": "under_review"
+    "keywords": [
+      "جويرية",
+      "أم المؤمنين",
+      "بنو المصطلق",
+      "عتق الأسرى",
+      "الذكر"
+    ],
+    "status": "under_review",
+    "slug": "juwayriya-bint-al-harith"
   },
   {
     "nameArabic": "أم حبيبة رملة بنت أبي سفيان",
@@ -540,7 +588,10 @@
       "من المهاجرات إلى الحبشة",
       "ثبتت على الإسلام رغم ابتعادها عن أهلها"
     ],
-    "achievements": ["الثبات على الإسلام في الغربة", "رواية الحديث عن النبي ﷺ"],
+    "achievements": [
+      "الثبات على الإسلام في الغربة",
+      "رواية الحديث عن النبي ﷺ"
+    ],
     "categorySlugs": [
       "women-companions",
       "mothers-of-the-believers",
@@ -583,7 +634,8 @@
       "الهجرة",
       "أم المؤمنين"
     ],
-    "status": "under_review"
+    "status": "under_review",
+    "slug": "umm-habiba-ramlah-bint-abi-sufyan"
   },
   {
     "nameArabic": "صفية بنت حيي",
@@ -606,8 +658,14 @@
       "من أمهات المؤمنين",
       "وردت أحاديث صحيحة في أخبارها ومواقف النبي ﷺ معها"
     ],
-    "achievements": ["رواية الحديث عن النبي ﷺ", "نقل أخبار من حياة بيت النبوة"],
-    "categorySlugs": ["women-companions", "mothers-of-the-believers"],
+    "achievements": [
+      "رواية الحديث عن النبي ﷺ",
+      "نقل أخبار من حياة بيت النبوة"
+    ],
+    "categorySlugs": [
+      "women-companions",
+      "mothers-of-the-believers"
+    ],
     "relatedCharacterSlugs": [
       "juwayriya-bint-al-harith",
       "umm-salama-bint-abi-umayya",
@@ -635,8 +693,15 @@
         "notes": "الأحاديث المتعلقة بصفية بنت حيي."
       }
     ],
-    "keywords": ["صفية", "صفية بنت حيي", "خيبر", "أم المؤمنين", "بنو النضير"],
-    "status": "under_review"
+    "keywords": [
+      "صفية",
+      "صفية بنت حيي",
+      "خيبر",
+      "أم المؤمنين",
+      "بنو النضير"
+    ],
+    "status": "under_review",
+    "slug": "safiyya-bint-huyayy"
   },
   {
     "nameArabic": "ميمونة بنت الحارث",
@@ -655,12 +720,18 @@
       "روايتها للحديث",
       "وفاتها في سرف"
     ],
-    "virtues": ["من أمهات المؤمنين", "من راويات الحديث"],
+    "virtues": [
+      "من أمهات المؤمنين",
+      "من راويات الحديث"
+    ],
     "achievements": [
       "نقل أحاديث في الطهارة والعبادة",
       "نقل أخبار من حياة النبي ﷺ"
     ],
-    "categorySlugs": ["women-companions", "mothers-of-the-believers"],
+    "categorySlugs": [
+      "women-companions",
+      "mothers-of-the-believers"
+    ],
     "relatedCharacterSlugs": [
       "umm-salama-bint-abi-umayya",
       "sawda-bint-zama",
@@ -689,7 +760,14 @@
         "notes": "روايات ميمونة في الطهارة والغسل."
       }
     ],
-    "keywords": ["ميمونة", "أم المؤمنين", "عمرة القضاء", "سرف", "الطهارة"],
-    "status": "under_review"
+    "keywords": [
+      "ميمونة",
+      "أم المؤمنين",
+      "عمرة القضاء",
+      "سرف",
+      "الطهارة"
+    ],
+    "status": "under_review",
+    "slug": "maymunah-bint-al-harith"
   }
 ]

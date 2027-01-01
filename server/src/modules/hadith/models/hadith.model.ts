@@ -45,14 +45,6 @@ const narrationSchema = new Schema(
       type: String,
       default: "",
     },
-    slug: {
-      type: String,
-      required: true,
-      unique: true,
-      lowercase: true,
-      trim: true,
-      index: true,
-    },
   },
   {
     _id: false,
@@ -61,6 +53,7 @@ const narrationSchema = new Schema(
 
 const hadithSchema = new Schema(
   {
+    slug: { type: String, required: true, unique: true, lowercase: true, trim: true },
     title: {
       type: String,
       required: true,

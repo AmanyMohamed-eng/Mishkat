@@ -1,3 +1,4 @@
+import { normalizeArabic, escapeRegex } from "../../utils/arabic.js";
 import Surah from "./models/surah.model.js";
 import Ayah from "./models/ayah.model.js";
 import Tafsir from "./models/tafsir.model.js";
@@ -81,7 +82,7 @@ export const getTafsirSources = async () => {
     },
     {
       $group: {
-        _id: "$sourceKey",
+        _id: "$sourceName",
         sourceName: { $first: "$sourceName" },
         author: { $first: "$author" },
       },
@@ -89,7 +90,6 @@ export const getTafsirSources = async () => {
     {
       $project: {
         _id: 0,
-        sourceKey: "$_id",
         sourceName: 1,
         author: 1,
       },
@@ -103,12 +103,12 @@ export const getTafsirSources = async () => {
 };
 
 export const searchAyahs = async (query: string, page = 1, limit = 20) => {
-  const escapedQuery = query.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  const escapedQuery = escapeRegex(normalizeArabic(query));
 
   const skip = (page - 1) * limit;
 
   const filter = {
-    textUthmani: {
+    textSimple: {
       $regex: escapedQuery,
       $options: "i",
     },

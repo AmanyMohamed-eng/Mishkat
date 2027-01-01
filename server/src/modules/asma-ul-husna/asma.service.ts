@@ -1,8 +1,16 @@
-import type { FilterQuery } from "mongoose";
-import AsmaName, { type IAsmaName } from "./models/name.model.js";
+import AsmaName from "./models/name.model.js";
+
+type AsmaFilter = {
+  status: "published";
+  $or?: Array<{
+    nameArabic?: { $regex: string; $options: string };
+    transliteration?: { $regex: string; $options: string };
+    meaning?: { $regex: string; $options: string };
+  }>;
+};
 
 export const getAllNames = async (page = 1, limit = 99) => {
-  const filter: FilterQuery<IAsmaName> = {
+  const filter: AsmaFilter = {
     status: "published",
   };
 
@@ -37,14 +45,10 @@ export const getNameByOrder = async (order: number) => {
     .lean();
 };
 
-export const searchNames = async (
-  query: string,
-  page = 1,
-  limit = 20,
-) => {
+export const searchNames = async (query: string, page = 1, limit = 20) => {
   const escapedQuery = query.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 
-  const filter: FilterQuery<IAsmaName> = {
+  const filter: AsmaFilter = {
     status: "published",
     $or: [
       { nameArabic: { $regex: escapedQuery, $options: "i" } },

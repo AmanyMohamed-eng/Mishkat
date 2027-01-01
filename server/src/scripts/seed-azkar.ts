@@ -1,3 +1,4 @@
+import "dotenv/config";
 import mongoose from "mongoose";
 import Azkar from "../modules/azkar/models/azkar.model.js";
 import azkarData from "../data/azkar-source.json" with { type: "json" };
@@ -22,19 +23,18 @@ const categoryLabels: Record<AzkarCategory, string> = {
   general: "عامة",
 };
 
+let generalOrder = 0;
+
 const buildDocuments = () =>
   seedSourceSchema.parse(azkarData).flatMap((section) => {
-    const categories = categoryMap[section.category];
-
-    if (!categories) {
-      throw new Error(`Unknown azkar category: ${section.category}`);
-    }
+    const categories = categoryMap[section.category] ?? (["general"] as AzkarCategory[]);
 
     return categories.flatMap((category) =>
       section.array.map((zekr) => ({
-        order: zekr.id,
+        order: category === "general" ? ++generalOrder : zekr.id,
+        section: section.category,
         category,
-        title: `ذكر ${categoryLabels[category]} رقم ${zekr.id}`,
+        title: category === "general" ? section.category : `ذكر ${categoryLabels[category]} رقم ${zekr.id}`,
         text: zekr.text,
         repeatCount: zekr.count,
         audioUrl: zekr.audio || null,
@@ -52,7 +52,7 @@ const seedAzkar = async () => {
     // التحقق من البيانات قبل الاتصال بالداتابيز
     const documents = buildDocuments();
 
-    await mongoose.connect(uri);
+    await mongoose.connect(uri, { dbName: "mishkat" });
     console.log("MongoDB connected");
 
     const result = await Azkar.bulkWrite(

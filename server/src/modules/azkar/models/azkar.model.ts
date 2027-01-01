@@ -22,6 +22,7 @@ export interface IAzkarReference {
 export interface IAzkar extends Document {
   order: number;
   category: AzkarCategory;
+  section?: string;
   title: string;
   text: string;
   repeatCount: number;
@@ -50,6 +51,7 @@ const azkarSchema = new Schema<IAzkar>(
       required: true,
       min: 1,
     },
+    section: { type: String, trim: true, index: true },
     category: {
       type: String,
       enum: AZKAR_CATEGORIES,
@@ -96,7 +98,6 @@ const azkarSchema = new Schema<IAzkar>(
   },
 );
 
-azkarSchema.index({ category: 1, order: 1 });
 azkarSchema.index({ status: 1, category: 1 });
 azkarSchema.index({ title: "text", text: "text" });
 azkarSchema.index({ category: 1, order: 1 }, { unique: true });

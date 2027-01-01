@@ -1,3 +1,4 @@
+import { ZodError } from "zod";
 import type { Request, Response, NextFunction } from "express";
 
 import mongoose from "mongoose";
@@ -9,6 +10,11 @@ export const errorHandler = (
   _next: NextFunction,
 ): void => {
   console.error(error);
+
+  if (error instanceof ZodError) {
+    res.status(400).json({ success: false, message: "Validation failed", errors: error.issues });
+    return;
+  }
 
   if (error instanceof Error && error.message === "EMAIL_ALREADY_EXISTS") {
     res.status(409).json({
@@ -50,7 +56,7 @@ export const errorHandler = (
   ) {
     res.status(409).json({
       success: false,
-      message: "Email is already registered",
+      message: "Duplicate record",
     });
     return;
   }

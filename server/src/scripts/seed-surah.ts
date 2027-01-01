@@ -3,7 +3,7 @@ import Surah from "../modules/quran/models/surah.model.js";
 import { env } from "../config/env.js";
 import quranData from "../data/quran-data.json" with { type: "json" };
 
-const surahs = quranData;
+const surahs = quranData as any[];
 
 const seedSurahs = async (): Promise<void> => {
   try {

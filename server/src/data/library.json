@@ -1,0 +1,612 @@
+[
+ {
+  "type": "prophet",
+  "slug": "adam",
+  "nameArabic": "آدم",
+  "summary": "أبو البشر، خلقه الله وعلمه الأسماء وتاب عليه",
+  "ayahRefs": [
+   "2:31",
+   "2:37",
+   "3:59"
+  ],
+  "sources": [
+   "القرآن الكريم"
+  ],
+  "order": 1,
+  "status": "draft"
+ },
+ {
+  "type": "prophet",
+  "slug": "idris",
+  "nameArabic": "إدريس",
+  "summary": "وصفه القرآن بأنه صديق نبي ورفعه الله مكانا عليا",
+  "ayahRefs": [
+   "19:56",
+   "19:57",
+   "21:85"
+  ],
+  "sources": [
+   "القرآن الكريم"
+  ],
+  "order": 2,
+  "status": "draft"
+ },
+ {
+  "type": "prophet",
+  "slug": "nuh",
+  "nameArabic": "نوح",
+  "summary": "دعا قومه طويلا وصنع السفينة ونجا المؤمنون من الطوفان",
+  "ayahRefs": [
+   "11:25",
+   "11:37",
+   "29:14",
+   "71:1"
+  ],
+  "sources": [
+   "القرآن الكريم"
+  ],
+  "order": 3,
+  "status": "draft"
+ },
+ {
+  "type": "prophet",
+  "slug": "hud",
+  "nameArabic": "هود",
+  "summary": "أرسل إلى عاد فكذبوه فأهلكوا بالريح",
+  "ayahRefs": [
+   "7:65",
+   "11:50",
+   "11:58"
+  ],
+  "sources": [
+   "القرآن الكريم"
+  ],
+  "order": 4,
+  "status": "draft"
+ },
+ {
+  "type": "prophet",
+  "slug": "salih",
+  "nameArabic": "صالح",
+  "summary": "أرسل إلى ثمود وكانت الناقة آية لهم",
+  "ayahRefs": [
+   "7:73",
+   "11:61",
+   "91:13"
+  ],
+  "sources": [
+   "القرآن الكريم"
+  ],
+  "order": 5,
+  "status": "draft"
+ },
+ {
+  "type": "prophet",
+  "slug": "ibrahim",
+  "nameArabic": "إبراهيم",
+  "summary": "خليل الله، دعا إلى التوحيد ورفع قواعد البيت",
+  "ayahRefs": [
+   "2:127",
+   "4:125",
+   "21:69"
+  ],
+  "sources": [
+   "القرآن الكريم"
+  ],
+  "order": 6,
+  "status": "draft"
+ },
+ {
+  "type": "prophet",
+  "slug": "lut",
+  "nameArabic": "لوط",
+  "summary": "نهى قومه عن الفاحشة ونجاه الله",
+  "ayahRefs": [
+   "7:80",
+   "11:81"
+  ],
+  "sources": [
+   "القرآن الكريم"
+  ],
+  "order": 7,
+  "status": "draft"
+ },
+ {
+  "type": "prophet",
+  "slug": "ismail",
+  "nameArabic": "إسماعيل",
+  "summary": "ابن إبراهيم، شارك أباه في بناء البيت ووصف بصدق الوعد",
+  "ayahRefs": [
+   "2:127",
+   "19:54"
+  ],
+  "sources": [
+   "القرآن الكريم"
+  ],
+  "order": 8,
+  "status": "draft"
+ },
+ {
+  "type": "prophet",
+  "slug": "ishaq",
+  "nameArabic": "إسحاق",
+  "summary": "ابن إبراهيم، بشر الله به",
+  "ayahRefs": [
+   "11:71",
+   "37:112"
+  ],
+  "sources": [
+   "القرآن الكريم"
+  ],
+  "order": 9,
+  "status": "draft"
+ },
+ {
+  "type": "prophet",
+  "slug": "yaqub",
+  "nameArabic": "يعقوب",
+  "summary": "ابن إسحاق، ضرب المثل في الصبر الجميل",
+  "ayahRefs": [
+   "2:133",
+   "12:18"
+  ],
+  "sources": [
+   "القرآن الكريم"
+  ],
+  "order": 10,
+  "status": "draft"
+ },
+ {
+  "type": "prophet",
+  "slug": "yusuf",
+  "nameArabic": "يوسف",
+  "summary": "من إلقائه في الجب إلى التمكين في مصر وعفوه عن إخوته",
+  "ayahRefs": [
+   "12:4",
+   "12:56",
+   "12:92"
+  ],
+  "sources": [
+   "القرآن الكريم"
+  ],
+  "order": 11,
+  "status": "draft"
+ },
+ {
+  "type": "prophet",
+  "slug": "ayyub",
+  "nameArabic": "أيوب",
+  "summary": "صبر على البلاء فكشف الله ضره",
+  "ayahRefs": [
+   "21:83",
+   "38:44"
+  ],
+  "sources": [
+   "القرآن الكريم"
+  ],
+  "order": 12,
+  "status": "draft"
+ },
+ {
+  "type": "prophet",
+  "slug": "shuayb",
+  "nameArabic": "شعيب",
+  "summary": "أرسل إلى مدين ونهاهم عن بخس الكيل والميزان",
+  "ayahRefs": [
+   "7:85",
+   "11:84"
+  ],
+  "sources": [
+   "القرآن الكريم"
+  ],
+  "order": 13,
+  "status": "draft"
+ },
+ {
+  "type": "prophet",
+  "slug": "musa",
+  "nameArabic": "موسى",
+  "summary": "كليم الله، أرسل إلى فرعون ونجى الله به بني إسرائيل",
+  "ayahRefs": [
+   "4:164",
+   "20:9",
+   "26:63"
+  ],
+  "sources": [
+   "القرآن الكريم"
+  ],
+  "order": 14,
+  "status": "draft"
+ },
+ {
+  "type": "prophet",
+  "slug": "harun",
+  "nameArabic": "هارون",
+  "summary": "أخو موسى ووزيره",
+  "ayahRefs": [
+   "20:30",
+   "19:53"
+  ],
+  "sources": [
+   "القرآن الكريم"
+  ],
+  "order": 15,
+  "status": "draft"
+ },
+ {
+  "type": "prophet",
+  "slug": "dhulkifl",
+  "nameArabic": "ذو الكفل",
+  "summary": "ذكره القرآن في الصابرين والأخيار",
+  "ayahRefs": [
+   "21:85",
+   "38:48"
+  ],
+  "sources": [
+   "القرآن الكريم"
+  ],
+  "order": 16,
+  "status": "draft"
+ },
+ {
+  "type": "prophet",
+  "slug": "dawud",
+  "nameArabic": "داود",
+  "summary": "آتاه الله الزبور والملك",
+  "ayahRefs": [
+   "4:163",
+   "38:26"
+  ],
+  "sources": [
+   "القرآن الكريم"
+  ],
+  "order": 17,
+  "status": "draft"
+ },
+ {
+  "type": "prophet",
+  "slug": "sulayman",
+  "nameArabic": "سليمان",
+  "summary": "ورث داود وعلم منطق الطير",
+  "ayahRefs": [
+   "27:16",
+   "38:30"
+  ],
+  "sources": [
+   "القرآن الكريم"
+  ],
+  "order": 18,
+  "status": "draft"
+ },
+ {
+  "type": "prophet",
+  "slug": "ilyas",
+  "nameArabic": "إلياس",
+  "summary": "دعا قومه إلى ترك عبادة بعل",
+  "ayahRefs": [
+   "37:123",
+   "37:125"
+  ],
+  "sources": [
+   "القرآن الكريم"
+  ],
+  "order": 19,
+  "status": "draft"
+ },
+ {
+  "type": "prophet",
+  "slug": "alyasa",
+  "nameArabic": "اليسع",
+  "summary": "ذكره القرآن في المصطفين الأخيار",
+  "ayahRefs": [
+   "6:86",
+   "38:48"
+  ],
+  "sources": [
+   "القرآن الكريم"
+  ],
+  "order": 20,
+  "status": "draft"
+ },
+ {
+  "type": "prophet",
+  "slug": "yunus",
+  "nameArabic": "يونس",
+  "summary": "التقمه الحوت فسبح فنجاه الله",
+  "ayahRefs": [
+   "21:87",
+   "37:139",
+   "37:143"
+  ],
+  "sources": [
+   "القرآن الكريم"
+  ],
+  "order": 21,
+  "status": "draft"
+ },
+ {
+  "type": "prophet",
+  "slug": "zakariyya",
+  "nameArabic": "زكريا",
+  "summary": "كفل مريم ودعا ربه فرزقه يحيى",
+  "ayahRefs": [
+   "3:37",
+   "19:7"
+  ],
+  "sources": [
+   "القرآن الكريم"
+  ],
+  "order": 22,
+  "status": "draft"
+ },
+ {
+  "type": "prophet",
+  "slug": "yahya",
+  "nameArabic": "يحيى",
+  "summary": "آتاه الله الحكم صبيا",
+  "ayahRefs": [
+   "19:12",
+   "3:39"
+  ],
+  "sources": [
+   "القرآن الكريم"
+  ],
+  "order": 23,
+  "status": "draft"
+ },
+ {
+  "type": "prophet",
+  "slug": "isa",
+  "nameArabic": "عيسى",
+  "summary": "ابن مريم، رسول أيده الله بالبينات ورفعه إليه",
+  "ayahRefs": [
+   "3:45",
+   "3:49",
+   "4:158"
+  ],
+  "sources": [
+   "القرآن الكريم"
+  ],
+  "order": 24,
+  "status": "draft"
+ },
+ {
+  "type": "prophet",
+  "slug": "muhammad",
+  "nameArabic": "محمد ﷺ",
+  "summary": "خاتم النبيين، أرسل رحمة للعالمين",
+  "ayahRefs": [
+   "3:144",
+   "21:107",
+   "33:40",
+   "48:29"
+  ],
+  "sources": [
+   "القرآن الكريم"
+  ],
+  "order": 25,
+  "status": "draft"
+ },
+ {
+  "type": "tabii",
+  "slug": "said-ibn-al-musayyib",
+  "nameArabic": "سعيد بن المسيب",
+  "summary": "من كبار فقهاء المدينة",
+  "ayahRefs": [],
+  "sources": [
+   "سير أعلام النبلاء للذهبي"
+  ],
+  "order": 1,
+  "status": "draft"
+ },
+ {
+  "type": "tabii",
+  "slug": "urwah-ibn-al-zubayr",
+  "nameArabic": "عروة بن الزبير",
+  "summary": "من فقهاء المدينة ورواة السيرة",
+  "ayahRefs": [],
+  "sources": [
+   "سير أعلام النبلاء للذهبي"
+  ],
+  "order": 2,
+  "status": "draft"
+ },
+ {
+  "type": "tabii",
+  "slug": "al-qasim-ibn-muhammad",
+  "nameArabic": "القاسم بن محمد",
+  "summary": "حفيد أبي بكر ومن فقهاء المدينة",
+  "ayahRefs": [],
+  "sources": [
+   "سير أعلام النبلاء للذهبي"
+  ],
+  "order": 3,
+  "status": "draft"
+ },
+ {
+  "type": "tabii",
+  "slug": "salim-ibn-abdullah",
+  "nameArabic": "سالم بن عبد الله بن عمر",
+  "summary": "من فقهاء المدينة",
+  "ayahRefs": [],
+  "sources": [
+   "سير أعلام النبلاء للذهبي"
+  ],
+  "order": 4,
+  "status": "draft"
+ },
+ {
+  "type": "tabii",
+  "slug": "ata-ibn-abi-rabah",
+  "nameArabic": "عطاء بن أبي رباح",
+  "summary": "فقيه مكة ومفتيها",
+  "ayahRefs": [],
+  "sources": [
+   "سير أعلام النبلاء للذهبي"
+  ],
+  "order": 5,
+  "status": "draft"
+ },
+ {
+  "type": "tabii",
+  "slug": "mujahid",
+  "nameArabic": "مجاهد بن جبر",
+  "summary": "من أئمة التفسير وتلميذ ابن عباس",
+  "ayahRefs": [],
+  "sources": [
+   "سير أعلام النبلاء للذهبي"
+  ],
+  "order": 6,
+  "status": "draft"
+ },
+ {
+  "type": "tabii",
+  "slug": "said-ibn-jubayr",
+  "nameArabic": "سعيد بن جبير",
+  "summary": "من أئمة التفسير",
+  "ayahRefs": [],
+  "sources": [
+   "سير أعلام النبلاء للذهبي"
+  ],
+  "order": 7,
+  "status": "draft"
+ },
+ {
+  "type": "tabii",
+  "slug": "al-hasan-al-basri",
+  "nameArabic": "الحسن البصري",
+  "summary": "عالم البصرة وواعظها",
+  "ayahRefs": [],
+  "sources": [
+   "سير أعلام النبلاء للذهبي"
+  ],
+  "order": 8,
+  "status": "draft"
+ },
+ {
+  "type": "tabii",
+  "slug": "ibn-sirin",
+  "nameArabic": "محمد بن سيرين",
+  "summary": "من علماء البصرة",
+  "ayahRefs": [],
+  "sources": [
+   "سير أعلام النبلاء للذهبي"
+  ],
+  "order": 9,
+  "status": "draft"
+ },
+ {
+  "type": "tabii",
+  "slug": "al-shabi",
+  "nameArabic": "عامر الشعبي",
+  "summary": "من علماء الكوفة",
+  "ayahRefs": [],
+  "sources": [
+   "سير أعلام النبلاء للذهبي"
+  ],
+  "order": 10,
+  "status": "draft"
+ },
+ {
+  "type": "tabii",
+  "slug": "al-zuhri",
+  "nameArabic": "ابن شهاب الزهري",
+  "summary": "من أئمة الحديث",
+  "ayahRefs": [],
+  "sources": [
+   "سير أعلام النبلاء للذهبي"
+  ],
+  "order": 11,
+  "status": "draft"
+ },
+ {
+  "type": "tabii",
+  "slug": "umar-ibn-abd-al-aziz",
+  "nameArabic": "عمر بن عبد العزيز",
+  "summary": "الخليفة الأموي العادل",
+  "ayahRefs": [],
+  "sources": [
+   "سير أعلام النبلاء للذهبي"
+  ],
+  "order": 12,
+  "status": "draft"
+ },
+ {
+  "type": "tabii",
+  "slug": "amrah-bint-abd-al-rahman",
+  "nameArabic": "عمرة بنت عبد الرحمن",
+  "summary": "من التابعيات العالمات، روت عن عائشة",
+  "ayahRefs": [],
+  "sources": [
+   "سير أعلام النبلاء للذهبي"
+  ],
+  "order": 13,
+  "status": "draft"
+ },
+ {
+  "type": "tabii",
+  "slug": "hafsah-bint-sirin",
+  "nameArabic": "حفصة بنت سيرين",
+  "summary": "من التابعيات العابدات العالمات",
+  "ayahRefs": [],
+  "sources": [
+   "سير أعلام النبلاء للذهبي"
+  ],
+  "order": 14,
+  "status": "draft"
+ },
+ {
+  "type": "place",
+  "slug": "kaaba",
+  "nameArabic": "الكعبة المشرفة",
+  "summary": "قبلة المسلمين، رفع إبراهيم وإسماعيل قواعدها",
+  "ayahRefs": [
+   "2:127",
+   "2:144",
+   "5:97"
+  ],
+  "sources": [
+   "القرآن الكريم"
+  ],
+  "order": 1,
+  "status": "draft"
+ },
+ {
+  "type": "place",
+  "slug": "al-aqsa",
+  "nameArabic": "المسجد الأقصى",
+  "summary": "إليه كان الإسراء، وهو من المساجد الثلاثة التي تشد إليها الرحال",
+  "ayahRefs": [
+   "17:1"
+  ],
+  "sources": [
+   "القرآن وصحيح البخاري"
+  ],
+  "order": 2,
+  "status": "draft"
+ },
+ {
+  "type": "place",
+  "slug": "prophets-mosque",
+  "nameArabic": "المسجد النبوي",
+  "summary": "بناه النبي ﷺ بعد الهجرة، ثم وُسّع على مر العصور",
+  "ayahRefs": [],
+  "sources": [
+   "سيرة ابن هشام"
+  ],
+  "order": 3,
+  "status": "draft"
+ },
+ {
+  "type": "place",
+  "slug": "quba",
+  "nameArabic": "مسجد قباء",
+  "summary": "أول مسجد بني عند الهجرة",
+  "ayahRefs": [],
+  "sources": [
+   "سيرة ابن هشام"
+  ],
+  "order": 4,
+  "status": "draft"
+ }
+]

@@ -46,7 +46,9 @@
       "talha-ibn-ubaydullah",
       "al-zubayr-ibn-al-awwam"
     ],
-    "quranReferences": ["سورة التوبة، الآية 40"],
+    "quranReferences": [
+      "سورة التوبة، الآية 40"
+    ],
     "hadithReferences": [
       "صحيح البخاري: حديث الهجرة وقول النبي ﷺ لأبي بكر: ما ظنك باثنين الله ثالثهما",
       "صحيح البخاري وصحيح مسلم: أحاديث فضائل أبي بكر الصديق"
@@ -238,7 +240,8 @@
       "جيش العسرة",
       "بئر رومة"
     ],
-    "status": "under_review"
+    "status": "under_review",
+    "slug": "uthman-ibn-affan"
   },
   {
     "nameArabic": "علي بن أبي طالب",
@@ -318,7 +321,8 @@
       "الحسين",
       "خيبر"
     ],
-    "status": "under_review"
+    "status": "under_review",
+    "slug": "ali-ibn-abi-talib"
   },
   {
     "nameArabic": "طلحة بن عبيد الله",
@@ -342,7 +346,10 @@
       "من السابقين إلى الإسلام",
       "اشتهر بالتضحية والدفاع عن النبي ﷺ"
     ],
-    "achievements": ["الثبات في غزوة أحد", "البذل والإنفاق في سبيل الله"],
+    "achievements": [
+      "الثبات في غزوة أحد",
+      "البذل والإنفاق في سبيل الله"
+    ],
     "categorySlugs": [
       "ten-promised-paradise",
       "early-muslims",
@@ -379,8 +386,14 @@
         "notes": "يراجع حديث العشرة المبشرين بالجنة."
       }
     ],
-    "keywords": ["طلحة", "العشرة المبشرون", "غزوة أحد", "الدفاع عن النبي"],
-    "status": "under_review"
+    "keywords": [
+      "طلحة",
+      "العشرة المبشرون",
+      "غزوة أحد",
+      "الدفاع عن النبي"
+    ],
+    "status": "under_review",
+    "slug": "talha-ibn-ubaydullah"
   },
   {
     "nameArabic": "الزبير بن العوام",
@@ -446,8 +459,15 @@
         "notes": "حديث حواري رسول الله ﷺ."
       }
     ],
-    "keywords": ["الزبير", "حواري الرسول", "العشرة المبشرون", "بدر", "أحد"],
-    "status": "under_review"
+    "keywords": [
+      "الزبير",
+      "حواري الرسول",
+      "العشرة المبشرون",
+      "بدر",
+      "أحد"
+    ],
+    "status": "under_review",
+    "slug": "al-zubayr-ibn-al-awwam"
   },
   {
     "nameArabic": "عبد الرحمن بن عوف",
@@ -522,7 +542,8 @@
       "الإنفاق",
       "الشورى"
     ],
-    "status": "under_review"
+    "status": "under_review",
+    "slug": "abd-al-rahman-ibn-awf"
   },
   {
     "nameArabic": "سعد بن أبي وقاص",
@@ -594,7 +615,8 @@
       "الرمي",
       "الفتوحات"
     ],
-    "status": "under_review"
+    "status": "under_review",
+    "slug": "saad-ibn-abi-waqqas"
   },
   {
     "nameArabic": "سعيد بن زيد",
@@ -613,12 +635,19 @@
       "مشاركته في المشاهد مع النبي ﷺ",
       "مشاركته في أحداث عصر الخلفاء الراشدين"
     ],
-    "virtues": ["من العشرة المبشرين بالجنة", "من السابقين إلى الإسلام"],
+    "virtues": [
+      "من العشرة المبشرين بالجنة",
+      "من السابقين إلى الإسلام"
+    ],
     "achievements": [
       "نصرة الإسلام في مراحله الأولى",
       "المشاركة في المشاهد مع النبي ﷺ"
     ],
-    "categorySlugs": ["ten-promised-paradise", "early-muslims", "al-muhajirun"],
+    "categorySlugs": [
+      "ten-promised-paradise",
+      "early-muslims",
+      "al-muhajirun"
+    ],
     "relatedCharacterSlugs": [
       "umar-ibn-al-khattab",
       "abu-bakr-as-siddiq",
@@ -655,7 +684,8 @@
       "فاطمة بنت الخطاب",
       "زيد بن عمرو بن نفيل"
     ],
-    "status": "under_review"
+    "status": "under_review",
+    "slug": "saeed-ibn-zayd"
   },
   {
     "nameArabic": "أبو عبيدة بن الجراح",
@@ -728,6 +758,7 @@
       "الشام",
       "الفتوحات"
     ],
-    "status": "under_review"
+    "status": "under_review",
+    "slug": "abu-ubaydah-ibn-al-jarrah"
   }
 ]

@@ -26,7 +26,7 @@ export const getAllEvents = async (filters: GetEventsQuery) => {
       status: "published",
     })
       .select("_id")
-      .lean();
+      .lean<{ _id: unknown }>();
 
     if (!periodDocument) {
       return {
@@ -95,7 +95,7 @@ export const getEventsByPeriod = async (slug: string, page = 1, limit = 20) => {
     status: "published",
   })
     .select("_id")
-    .lean();
+    .lean<{ _id: unknown }>();
 
   if (!period) return null;
 

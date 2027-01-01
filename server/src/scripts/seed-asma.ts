@@ -1,3 +1,4 @@
+import "dotenv/config";
 import mongoose from "mongoose";
 import { readFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
@@ -94,7 +95,7 @@ const seedAsma = async (): Promise<void> => {
 
     validateNames(names);
 
-    await mongoose.connect(env.MONGODB_URI);
+    await mongoose.connect(env.MONGODB_URI, { dbName: "mishkat" });
 
     console.log("MongoDB connected");
 

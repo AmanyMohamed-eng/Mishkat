@@ -116,7 +116,7 @@ const seedDuas = async () => {
 
   validateSeedData(seedData);
 
-  await mongoose.connect(mongoUri);
+  await mongoose.connect(mongoUri, { dbName: "mishkat" });
 
   console.log("MongoDB connected successfully.");
 
@@ -177,7 +177,7 @@ const seedDuas = async () => {
 
     // 4. Insert or update duas.
     if (operations.length > 0) {
-      const result = await Dua.bulkWrite(operations, { ordered: true });
+      const result = await Dua.bulkWrite(operations as any, { ordered: true });
 
       console.log("Duas seed completed.");
       console.log("Matched:", result.matchedCount);

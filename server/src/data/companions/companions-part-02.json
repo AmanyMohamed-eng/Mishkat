@@ -64,7 +64,14 @@
         "notes": "أحداث غزوة أحد واستشهاد حمزة."
       }
     ],
-    "keywords": ["حمزة", "أسد الله", "عم النبي", "بدر", "أحد", "الشجاعة"],
+    "keywords": [
+      "حمزة",
+      "أسد الله",
+      "عم النبي",
+      "بدر",
+      "أحد",
+      "الشجاعة"
+    ],
     "status": "under_review"
   },
   {
@@ -97,7 +104,11 @@
       "المساهمة في انتشار الإسلام في المدينة قبل الهجرة",
       "حمل لواء المسلمين في غزوة أحد"
     ],
-    "categorySlugs": ["early-muslims", "al-muhajirun", "people-of-badr"],
+    "categorySlugs": [
+      "early-muslims",
+      "al-muhajirun",
+      "people-of-badr"
+    ],
     "relatedCharacterSlugs": [
       "hamza-ibn-abd-al-muttalib",
       "abu-bakr-as-siddiq",
@@ -136,7 +147,8 @@
       "تعليم القرآن",
       "أحد"
     ],
-    "status": "under_review"
+    "status": "under_review",
+    "slug": "musab-ibn-umayr"
   },
   {
     "nameArabic": "بلال بن رباح",
@@ -167,7 +179,11 @@
       "المشاركة في المشاهد مع النبي ﷺ",
       "تمثيل الثبات على العقيدة أمام التعذيب"
     ],
-    "categorySlugs": ["early-muslims", "al-muhajirun", "people-of-badr"],
+    "categorySlugs": [
+      "early-muslims",
+      "al-muhajirun",
+      "people-of-badr"
+    ],
     "relatedCharacterSlugs": [
       "abu-bakr-as-siddiq",
       "umar-ibn-al-khattab",
@@ -205,7 +221,8 @@
       "الثبات",
       "أبو بكر"
     ],
-    "status": "under_review"
+    "status": "under_review",
+    "slug": "bilal-ibn-rabah"
   },
   {
     "nameArabic": "سلمان الفارسي",
@@ -234,7 +251,9 @@
       "المساهمة بالرأي في خطة الخندق",
       "المشاركة في المجتمع الإسلامي بالمدينة"
     ],
-    "categorySlugs": ["military-leaders"],
+    "categorySlugs": [
+      "military-leaders"
+    ],
     "relatedCharacterSlugs": [
       "abu-bakr-as-siddiq",
       "umar-ibn-al-khattab",
@@ -272,7 +291,8 @@
       "البحث عن الحق",
       "بلاد فارس"
     ],
-    "status": "under_review"
+    "status": "under_review",
+    "slug": "salman-al-farisi"
   },
   {
     "nameArabic": "صهيب الرومي",
@@ -301,7 +321,11 @@
       "الثبات على الإسلام رغم الأذى",
       "التضحية بماله لإتمام الهجرة"
     ],
-    "categorySlugs": ["early-muslims", "al-muhajirun", "people-of-badr"],
+    "categorySlugs": [
+      "early-muslims",
+      "al-muhajirun",
+      "people-of-badr"
+    ],
     "relatedCharacterSlugs": [
       "bilal-ibn-rabah",
       "ammar-ibn-yasir",
@@ -335,8 +359,15 @@
         "notes": "تفسير سورة البقرة، الآية 207، وأقوال السلف في سبب نزولها."
       }
     ],
-    "keywords": ["صهيب", "الرومي", "الهجرة", "التضحية", "البقرة 207"],
-    "status": "under_review"
+    "keywords": [
+      "صهيب",
+      "الرومي",
+      "الهجرة",
+      "التضحية",
+      "البقرة 207"
+    ],
+    "status": "under_review",
+    "slug": "suhayb-al-rumi"
   },
   {
     "nameArabic": "عمار بن ياسر",
@@ -368,7 +399,11 @@
       "المشاركة في المشاهد مع النبي ﷺ",
       "خدمة المسلمين بعد وفاة النبي ﷺ"
     ],
-    "categorySlugs": ["early-muslims", "al-muhajirun", "people-of-badr"],
+    "categorySlugs": [
+      "early-muslims",
+      "al-muhajirun",
+      "people-of-badr"
+    ],
     "relatedCharacterSlugs": [
       "yasir-ibn-amir",
       "bilal-ibn-rabah",
@@ -399,8 +434,16 @@
         "notes": "حديث عمار تقتله الفئة الباغية."
       }
     ],
-    "keywords": ["عمار بن ياسر", "ياسر", "سمية", "التعذيب", "بدر", "صفين"],
-    "status": "under_review"
+    "keywords": [
+      "عمار بن ياسر",
+      "ياسر",
+      "سمية",
+      "التعذيب",
+      "بدر",
+      "صفين"
+    ],
+    "status": "under_review",
+    "slug": "ammar-ibn-yasir"
   },
   {
     "nameArabic": "ياسر بن عامر",
@@ -423,9 +466,15 @@
       "من أوائل المسلمين",
       "من أسرة عُرفت بالثبات على الإسلام في بداية الدعوة"
     ],
-    "achievements": ["الثبات على الإسلام رغم التعذيب"],
-    "categorySlugs": ["early-muslims"],
-    "relatedCharacterSlugs": ["ammar-ibn-yasir"],
+    "achievements": [
+      "الثبات على الإسلام رغم التعذيب"
+    ],
+    "categorySlugs": [
+      "early-muslims"
+    ],
+    "relatedCharacterSlugs": [
+      "ammar-ibn-yasir"
+    ],
     "sources": [
       {
         "title": "سيرة ابن هشام",
@@ -454,7 +503,8 @@
       "سمية",
       "التعذيب في مكة"
     ],
-    "status": "under_review"
+    "status": "under_review",
+    "slug": "yasir-ibn-amir"
   },
   {
     "nameArabic": "خباب بن الأرت",
@@ -484,7 +534,11 @@
       "المشاركة في المشاهد مع النبي ﷺ",
       "نقل العلم ورواية الحديث"
     ],
-    "categorySlugs": ["early-muslims", "al-muhajirun", "people-of-badr"],
+    "categorySlugs": [
+      "early-muslims",
+      "al-muhajirun",
+      "people-of-badr"
+    ],
     "relatedCharacterSlugs": [
       "bilal-ibn-rabah",
       "ammar-ibn-yasir",
@@ -514,8 +568,16 @@
         "notes": "أحاديث خباب في الصبر على الأذى."
       }
     ],
-    "keywords": ["خباب", "خباب بن الأرت", "التعذيب", "الصبر", "بدر", "الكوفة"],
-    "status": "under_review"
+    "keywords": [
+      "خباب",
+      "خباب بن الأرت",
+      "التعذيب",
+      "الصبر",
+      "بدر",
+      "الكوفة"
+    ],
+    "status": "under_review",
+    "slug": "khabbab-ibn-al-aratt"
   },
   {
     "nameArabic": "زيد بن حارثة",
@@ -555,7 +617,9 @@
       "abu-bakr-as-siddiq",
       "umar-ibn-al-khattab"
     ],
-    "quranReferences": ["سورة الأحزاب، الآية 37"],
+    "quranReferences": [
+      "سورة الأحزاب، الآية 37"
+    ],
     "hadithReferences": [
       "صحيح البخاري وصحيح مسلم: أحاديث فضائل زيد بن حارثة وأسامة بن زيد",
       "كتب السيرة: خبر قيادة زيد بن حارثة لجيش مؤتة"
@@ -587,7 +651,8 @@
       "التبني",
       "أسامة بن زيد"
     ],
-    "status": "under_review"
+    "status": "under_review",
+    "slug": "zayd-ibn-harithah"
   },
   {
     "nameArabic": "أسامة بن زيد",
@@ -617,7 +682,9 @@
       "قيادة بعث أسامة بن زيد",
       "المشاركة في خدمة الدولة الإسلامية في العهد النبوي والراشدي"
     ],
-    "categorySlugs": ["military-leaders"],
+    "categorySlugs": [
+      "military-leaders"
+    ],
     "relatedCharacterSlugs": [
       "zayd-ibn-harithah",
       "abu-bakr-as-siddiq",
@@ -653,6 +720,7 @@
       "زيد بن حارثة",
       "قيادة الجيش"
     ],
-    "status": "under_review"
+    "status": "under_review",
+    "slug": "usama-ibn-zayd"
   }
 ]
