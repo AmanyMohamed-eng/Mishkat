@@ -6,6 +6,7 @@ import path from "node:path";
 import Hadith from "../modules/hadith/models/hadith.model.js";
 import HadithCategory from "../modules/hadith/models/hadith-category.model.js";
 import HadithBook from "../modules/hadith/models/hadith-book.model.js";
+import type { ContentStatus } from "../shared/content-status.js";
 
 const dataDirectory = path.resolve(process.cwd(), "src/data");
 
@@ -22,7 +23,7 @@ type CategorySeed = {
   slug: string;
   description: string;
   order: number;
-  status: string;
+  status: ContentStatus;
 };
 
 type BookSeed = {
@@ -33,7 +34,7 @@ type BookSeed = {
   description: string;
   sourceUrl: string;
   order: number;
-  status: string;
+  status: ContentStatus;
 };
 
 type HadithSeed = {
@@ -63,7 +64,7 @@ type HadithSeed = {
   order: number;
   reviewedBy?: string;
   reviewNotes?: string;
-  status: string;
+  status: ContentStatus;
 };
 
 async function seedHadith() {
@@ -89,9 +90,14 @@ async function seedHadith() {
 
   // Seed categories
   for (const category of categories) {
+    const { status, ...categoryData } = category;
+
     const savedCategory = await HadithCategory.findOneAndUpdate(
       { slug: category.slug },
-      { $set: category },
+      {
+        $set: categoryData,
+        $setOnInsert: { status },
+      },
       {
         upsert: true,
         new: true,
@@ -105,13 +111,16 @@ async function seedHadith() {
     );
   }
 
-  console.log(`Categories seeded: ${categories.length}`);
-
   // Seed books
   for (const book of books) {
+    const { status, ...bookData } = book;
+
     const savedBook = await HadithBook.findOneAndUpdate(
       { slug: book.slug },
-      { $set: book },
+      {
+        $set: bookData,
+        $setOnInsert: { status },
+      },
       {
         upsert: true,
         new: true,
@@ -121,8 +130,6 @@ async function seedHadith() {
 
     bookMap.set(book.slug, savedBook._id as mongoose.Types.ObjectId);
   }
-
-  console.log(`Hadith books seeded: ${books.length}`);
 
   // Seed hadith records
   for (const hadith of hadiths) {
@@ -156,25 +163,29 @@ async function seedHadith() {
     const {
       categorySlug,
       narrations: originalNarrations,
+      status,
       ...hadithData
     } = hadith;
 
-    await Hadith.findOneAndUpdate(
-      { slug: hadith.slug },
-      {
-        $set: {
-          ...hadithData,
-          category: categoryId,
-          narrations,
-        },
-      },
-      {
-        upsert: true,
-        new: true,
-        runValidators: true,
-        setDefaultsOnInsert: true,
-      },
-    );
+   await Hadith.findOneAndUpdate(
+     { slug: hadith.slug },
+     {
+       $set: {
+         ...hadithData,
+         category: categoryId,
+         narrations,
+       },
+       $setOnInsert: {
+         status,
+       },
+     },
+     {
+       upsert: true,
+       new: true,
+       runValidators: true,
+       setDefaultsOnInsert: true,
+     },
+   );
   }
 
   console.log(`Hadith records seeded: ${hadiths.length}`);
