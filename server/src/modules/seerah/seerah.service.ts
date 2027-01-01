@@ -106,21 +106,15 @@ const assertTransition = (current: string, next: ContentStatus) => {
   }
 };
 
-const escapeRegex = (value: string) =>
-  value.replaceAll("\\\\", "\\\\\\\\")
-    .replaceAll(".", "\\\\.")
-    .replaceAll("*", "\\\\*")
-    .replaceAll("+", "\\\\+")
-    .replaceAll("?", "\\\\?")
-    .replaceAll("^", "\\\\^")
-    .replaceAll("$", "\\\\$")
-    .replaceAll("{", "\\\\{")
-    .replaceAll("}", "\\\\}")
-    .replaceAll("(", "\\\\(")
-    .replaceAll(")", "\\\\)")
-    .replaceAll("|", "\\\\|")
-    .replaceAll("[", "\\\\[")
-    .replaceAll("]", "\\\\]");
+const escapeRegex = (value: string) => {
+  const slash = String.fromCharCode(92);
+  const specialCharacters = new Set([
+    ".", "*", "+", "?", "^", "$", "{", "}", "(", ")", "|", "[", "]", slash,
+  ]);
+  return Array.from(value, (character) =>
+    specialCharacters.has(character) ? slash + character : character,
+  ).join("");
+};
 
 const updateResource = async (
   Model: any,
