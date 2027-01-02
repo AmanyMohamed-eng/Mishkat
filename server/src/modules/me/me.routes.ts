@@ -8,7 +8,7 @@ import {
 } from "../auth/auth.middleware.js";
 import User from "../users/user.model.js";
 
-// favorites, bookmarks, reading position, progress, tasbeeh sessions, settings
+// favorites, bookmarks, reading position, personal notes, progress, tasbeeh sessions, settings
 const Item = model(
   "UserItem",
   new Schema(
@@ -26,6 +26,7 @@ const kind = z.enum([
   "favorite",
   "bookmark",
   "last-read",
+  "notes",
   "adhkar-progress",
   "tasbeeh",
   "settings",
