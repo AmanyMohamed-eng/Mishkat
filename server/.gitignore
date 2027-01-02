@@ -31,3 +31,5 @@ desktop.ini
 # Temporary files
 *.tmp
 *.temp
+# Atlas reference exports used only for local hadith import preparation
+import-reference/
