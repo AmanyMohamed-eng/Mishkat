@@ -1,30 +1,38 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <defs>
-    <linearGradient id="violet" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#8b5cf6"/>
-      <stop offset=".52" stop-color="#54218f"/>
-      <stop offset="1" stop-color="#1b0b36"/>
-    </linearGradient>
-    <linearGradient id="gold" x1="0" y1="0" x2=".9" y2="1">
-      <stop offset="0" stop-color="#fff2c4"/>
-      <stop offset=".48" stop-color="#f3c66b"/>
-      <stop offset="1" stop-color="#b87935"/>
-    </linearGradient>
-  </defs>
-  <rect width="512" height="512" rx="112" fill="#170827"/>
-  <rect x="17" y="17" width="478" height="478" rx="100" fill="url(#violet)" stroke="url(#gold)" stroke-width="7"/>
-  <path d="M92 350V218C92 124 157 65 256 65s164 59 164 153v132" fill="none" stroke="#d8b6ff" stroke-width="3" opacity=".32"/>
-  <path d="M256 83c-38 0-69 31-69 69 0 30 19 56 46 65-10-12-16-27-16-44 0-36 29-65 65-65 9 0 17 2 25 5-13-18-31-30-51-30z" fill="url(#gold)"/>
-  <path d="M256 142l-7 13h14z" fill="url(#gold)"/>
-  <path d="M111 170l7 14 14 7-14 7-7 14-7-14-14-7 14-7zM401 170l7 14 14 7-14 7-7 14-7-14-14-7 14-7z" fill="url(#gold)" opacity=".8"/>
-  <path d="M143 249c0-34 26-61 59-61 24 0 42 13 54 36 12-23 30-36 54-36 33 0 59 27 59 61v58H143z" fill="#a879e8" opacity=".22"/>
-  <path d="M256 212c-20-31-45-43-72-43M256 212c20-31 45-43 72-43" fill="none" stroke="url(#gold)" stroke-width="5" stroke-linecap="round"/>
-  <text x="256" y="315" text-anchor="middle" direction="rtl" unicode-bidi="plaintext"
-    font-family="Noto Naskh Arabic, Amiri, serif" font-size="91" font-weight="700"
-    fill="url(#gold)" stroke="#8c5b24" stroke-width="1.5" paint-order="stroke">مشكاة</text>
-  <path d="M105 359c54-12 104 0 151 38 47-38 97-50 151-38l-151 91z" fill="url(#gold)"/>
-  <path d="M148 361c38-1 73 11 108 35 35-24 70-36 108-35l-108 66z" fill="#32134f"/>
-  <path d="M176 365c27 4 54 15 80 34 26-19 53-30 80-34" fill="none" stroke="#f5d998" stroke-width="7" stroke-linecap="round"/>
-  <path d="M256 399v35" stroke="#f5d998" stroke-width="4" stroke-linecap="round"/>
-  <circle cx="155" cy="119" r="4" fill="#fff0c5"/><circle cx="357" cy="119" r="4" fill="#fff0c5"/>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#35105f"/><stop offset=".55" stop-color="#21083f"/><stop offset="1" stop-color="#10051f"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2=".9" y2="1"><stop stop-color="#fff1bd"/><stop offset=".45" stop-color="#f3c66d"/><stop offset="1" stop-color="#b8752d"/></linearGradient>
+ <linearGradient id="violet" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#c78cff"/><stop offset="1" stop-color="#6e2ab0"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#b75cff" stop-opacity=".48"/><stop offset="1" stop-color="#7b2cbf" stop-opacity="0"/></radialGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="7"/></filter>
+</defs>
+<rect x="8" y="8" width="496" height="496" rx="108" fill="url(#bg)" stroke="url(#gold)" stroke-width="7"/>
+<circle cx="256" cy="245" r="190" fill="url(#glow)"/>
+<path d="M55 432V211C55 108 133 45 256 45s201 63 201 166v221" fill="none" stroke="url(#gold)" stroke-width="7" opacity=".95"/>
+<path d="M75 428V214C75 125 143 66 256 66s181 59 181 148v214" fill="none" stroke="url(#violet)" stroke-width="2" opacity=".65"/>
+<path d="M256 88c-31 0-56 25-56 56 0 22 13 42 32 51-7-10-11-22-11-35 0-31 25-56 56-56 7 0 14 1 20 4-10-13-24-20-41-20z" fill="url(#gold)"/>
+<path d="M256 135l-7 13h14z" fill="#fff0bd"/>
+<g fill="#f9d98c"><circle cx="133" cy="120" r="3"/><circle cx="379" cy="120" r="3"/><path d="M164 158l5 10 10 5-10 5-5 10-5-10-10-5 10-5z"/><path d="M349 170l4 8 8 4-8 4-4 8-4-8-8-4 8-4z"/></g>
+<!-- lantern -->
+<g transform="translate(118 158)" stroke="url(#gold)" stroke-width="4" fill="none" stroke-linejoin="round">
+ <path d="M0-40v18M-12-22h24l-4 10H-8z"/>
+ <path d="M-20-12Q-30 0-24 27l12 21h24l12-21Q30 0 20-12z" fill="#6d3192" fill-opacity=".45"/>
+ <path d="M-20 0h40M-24 26h48M-12-12v60M12-12v60"/>
+ <path d="M0-5c-12 13-9 28 0 36 9-8 12-23 0-36z" fill="url(#gold)" stroke="none"/>
+ <path d="M-12 48h24l-5 10H-7zM0 58v9"/>
+</g>
+<!-- distant mosque skyline -->
+<path d="M155 268v-35l10-12 10 12v35h12v-53l12-14 12 14v53h14v-76l13-15 13 15v76h14v-55l11-13 11 13v55h15v-68l12-14 12 14v68h13v-48l11-12 11 12v48" fill="#10051f" opacity=".68"/>
+<path d="M218 248q38-42 76 0v27h-76z" fill="#34104f" stroke="#9a63ca" stroke-width="2" opacity=".8"/>
+<!-- Arabic wordmark -->
+<text x="256" y="326" text-anchor="middle" direction="rtl" unicode-bidi="plaintext"
+ font-family="Amiri, 'Noto Naskh Arabic', 'Traditional Arabic', serif" font-size="76" font-weight="700"
+ fill="url(#gold)" stroke="#7f4b20" stroke-width="1.4" paint-order="stroke" letter-spacing="1">مشكاة</text>
+<path d="M113 355Q186 329 256 377Q326 329 399 355" fill="none" stroke="url(#violet)" stroke-width="13" stroke-linecap="round"/>
+<path d="M113 355Q186 329 256 377Q326 329 399 355" fill="none" stroke="url(#gold)" stroke-width="2.5" stroke-linecap="round"/>
+<!-- open book -->
+<path d="M112 391Q183 365 256 405Q329 365 400 391L380 440Q318 423 256 454Q194 423 132 440z" fill="#35104f" stroke="url(#gold)" stroke-width="5" stroke-linejoin="round"/>
+<path d="M132 391Q194 378 256 414Q318 378 380 391L365 425Q310 414 256 443Q202 414 147 425z" fill="url(#gold)" stroke="#fff0bd" stroke-width="2"/>
+<path d="M256 414v29M157 398q50-3 91 21M355 398q-50-3-91 21" fill="none" stroke="#8a5428" stroke-width="3" stroke-linecap="round"/>
+<path d="M135 452Q194 440 256 469Q318 440 377 452" fill="none" stroke="#9d62d2" stroke-width="4" stroke-linecap="round"/>
 </svg>
