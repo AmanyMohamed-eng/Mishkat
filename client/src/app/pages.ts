@@ -2,6 +2,7 @@ import { Component, inject, signal, PLATFORM_ID } from '@angular/core';
 import { ActivatedRoute } from '@angular/router';
 import { HttpClient } from '@angular/common/http';
 import { isPlatformBrowser } from '@angular/common';
+import { JourneyStorageService, type SavedAyah } from './journey-storage.service';
 
 @Component({
   standalone: true,
@@ -100,7 +101,13 @@ export class HomePage {
           } @else if (kind === 'library') {
             <div class="journey-links"><a href="/prophets">قصص الأنبياء</a><a href="/tabiun">التابعون</a><a href="/places">الكعبة والأقصى والمسجد النبوي</a><a href="/sunnah">السنة النبوية</a></div>
           } @else if (kind === 'favorites') {
-            <strong>مساحتك الشخصية</strong><p>يمكنك حفظ مواضع القراءة والمحتوى المفضل بعد تسجيل الدخول وتفعيل المزامنة.</p><a href="/login">تسجيل الدخول</a>
+            @if (savedAyahs().length) {
+              <div class="saved-list">
+                @for (saved of savedAyahs(); track saved.surahNumber + '-' + saved.ayahNumber) {
+                  <article class="record"><span class="record-kicker">سورة {{ saved.surahNumber }} · الآية {{ saved.ayahNumber }}</span><p class="arabic">{{ saved.textUthmani }}</p><div class="saved-actions"><a [href]="'/quran?surah=' + saved.surahNumber">العودة للقرآن</a><button type="button" (click)="removeSaved(saved)">إزالة من المحفوظات</button></div></article>
+                }
+              </div>
+            } @else { <strong>لم تحفظ آيات بعد</strong><p>استخدمي زر «حفظ الآية» أثناء القراءة لتجديها هنا.</p><a href="/quran">ابدئي القراءة</a> }
           } @else {
             <strong>مرحبًا بك في مِشكاة</strong><p>سجّل الدخول للوصول إلى مساحتك الشخصية ومتابعة ما تحفظه.</p>
           }
@@ -120,6 +127,8 @@ export class HomePage {
 export class SectionPage {
   private readonly route = inject(ActivatedRoute);
   private readonly http = inject(HttpClient);
+  private readonly journey = inject(JourneyStorageService);
+  protected readonly savedAyahs = signal<SavedAyah[]>([]);
   private readonly browser = isPlatformBrowser(inject(PLATFORM_ID));
   protected readonly title = String(this.route.snapshot.data['title'] ?? 'القسم');
   protected readonly description = String(this.route.snapshot.data['description'] ?? '');
@@ -135,7 +144,12 @@ export class SectionPage {
   private recognition: any = null;
 
   constructor() {
-    if (!this.browser || !this.endpoint) return;
+    if (!this.browser) return;
+    if (this.kind === 'favorites') {
+      this.savedAyahs.set(this.journey.getSavedAyahs());
+      return;
+    }
+    if (!this.endpoint) return;
     this.loading.set(true);
     this.http.get<any>('http://localhost:5000/api/v1' + this.endpoint).subscribe({
       next: (response) => {
@@ -154,6 +168,7 @@ export class SectionPage {
   protected recordBody(item: any): string { return item.text || item.textArabic || item.contentArabic || item.explanation || item.summary || item.description || item.meaning || 'تفاصيل هذا المحتوى ستظهر عند فتحه.'; }
   protected isLong(value: string): boolean { return value.length > 420; }
   protected increment(): void { this.count.update(value => value + 1); }
+  protected removeSaved(item: SavedAyah): void { this.journey.removeSavedAyah(item.surahNumber, item.ayahNumber); this.savedAyahs.set(this.journey.getSavedAyahs()); }
   protected toggleVoice(): void {
     if (this.voiceListening()) {
       this.recognition?.stop();
@@ -253,6 +268,7 @@ import { QuranApiService, type Ayah, type Surah, type Tafsir } from './quran-api
                   <div class="ayah-actions">
                     @if (ayah.sajda) { <span class="sajda-tag">موضع سجدة</span> }
                     <button class="tafsir-button" type="button" (click)="openTafsir(ayah)">التفسير</button>
+                    <button class="tafsir-button" type="button" (click)="toggleAyah(ayah)">{{ isAyahSaved(ayah) ? 'إزالة الحفظ' : 'حفظ الآية' }}</button>
                   </div>
                 </article>
               }
@@ -294,6 +310,7 @@ import { QuranApiService, type Ayah, type Surah, type Tafsir } from './quran-api
 })
 export class QuranPage {
   private readonly api = inject(QuranApiService);
+  private readonly journey = inject(JourneyStorageService);
   private readonly isBrowser = isPlatformBrowser(inject(PLATFORM_ID));
   protected readonly surahs = signal<Surah[]>([]);
   protected readonly selectedSurah = signal<Surah | null>(null);
@@ -318,8 +335,9 @@ export class QuranPage {
       next: (response) => {
         this.surahs.set(response.data ?? []);
         this.loading.set(false);
-        const first = response.data?.[0];
-        if (first) this.selectSurah(first);
+        const lastRead = this.journey.getLastRead();
+        const initial = response.data?.find((item) => item.surahNumber === lastRead?.surahNumber) ?? response.data?.[0];
+        if (initial) this.selectSurah(initial);
       },
       error: () => {
         this.loading.set(false);
@@ -341,6 +359,7 @@ export class QuranPage {
   }
 
   protected selectSurah(surah: Surah): void {
+    this.journey.saveLastRead(surah.surahNumber, 1);
     this.selectedSurah.set(surah);
     this.surahData.set(null);
     this.ayahs.set([]);
@@ -377,7 +396,14 @@ export class QuranPage {
     this.error.set('');
   }
 
+  protected isAyahSaved(ayah: Ayah): boolean { return this.journey.isAyahSaved(ayah.surahNumber, ayah.ayahNumber); }
+
+  protected toggleAyah(ayah: Ayah): void {
+    this.journey.toggleAyah({ surahNumber: ayah.surahNumber, ayahNumber: ayah.ayahNumber, textUthmani: ayah.textUthmani });
+  }
+
   protected openTafsir(ayah: Ayah): void {
+    this.journey.saveLastRead(ayah.surahNumber, ayah.ayahNumber);
     this.activeAyah.set(ayah);
     this.tafsirOpen.set(true);
     this.tafsirLoading.set(true);
