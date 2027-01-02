@@ -39,6 +39,16 @@ export class JourneyStorageService {
     this.write(state);
   }
   getLastRead(): { surahNumber: number; ayahNumber: number } | null { return this.read().lastRead ?? null; }
+  getNote(surahNumber: number, ayahNumber: number): string {
+    return this.read().notes?.find((x: any) => x.surahNumber === surahNumber && x.ayahNumber === ayahNumber)?.text ?? "";
+  }
+  saveNote(surahNumber: number, ayahNumber: number, text: string): void {
+    const state = this.read();
+    state.notes = state.notes ?? [];
+    state.notes = state.notes.filter((x: any) => x.surahNumber !== surahNumber || x.ayahNumber !== ayahNumber);
+    if (text.trim()) state.notes.unshift({ surahNumber, ayahNumber, text: text.trim(), updatedAt: new Date().toISOString() });
+    this.write(state);
+  }
   removeSavedAyah(surahNumber: number, ayahNumber: number): void {
     const state = this.read();
     state.savedAyahs = state.savedAyahs.filter((x: SavedAyah) => x.surahNumber !== surahNumber || x.ayahNumber !== ayahNumber);
