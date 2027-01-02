@@ -5,7 +5,10 @@
     "slug": "rightly-guided-caliphs",
     "description": "الصحابة الذين تولوا الخلافة بعد وفاة النبي ﷺ.",
     "order": 1,
-    "status": "published"
+    "status": "published",
+    "_id": {
+      "$oid": "00e4132b78795f19bc1ced73"
+    }
   },
   {
     "nameArabic": "العشرة المبشرون بالجنة",
@@ -13,7 +16,10 @@
     "slug": "ten-promised-paradise",
     "description": "الصحابة العشرة الذين وردت أسماؤهم مجتمعين في حديث العشرة المبشرين بالجنة.",
     "order": 2,
-    "status": "published"
+    "status": "published",
+    "_id": {
+      "$oid": "7af052dbf1892d13986946dd"
+    }
   },
   {
     "nameArabic": "السابقون الأولون",
@@ -21,7 +27,10 @@
     "slug": "early-muslims",
     "description": "من سبقوا إلى الإسلام وكان لهم دور بارز في بدايات الدعوة.",
     "order": 3,
-    "status": "published"
+    "status": "published",
+    "_id": {
+      "$oid": "39a5e58407a72174dac1f478"
+    }
   },
   {
     "nameArabic": "المهاجرون",
@@ -29,7 +38,10 @@
     "slug": "al-muhajirun",
     "description": "الصحابة الذين هاجروا من مكة إلى المدينة نصرةً للدين.",
     "order": 4,
-    "status": "published"
+    "status": "published",
+    "_id": {
+      "$oid": "62830a675a3b7b5eb3dff210"
+    }
   },
   {
     "nameArabic": "أهل بدر",
@@ -37,7 +49,10 @@
     "slug": "people-of-badr",
     "description": "الصحابة الذين شهدوا غزوة بدر.",
     "order": 5,
-    "status": "published"
+    "status": "published",
+    "_id": {
+      "$oid": "13020ecf2de1905d3d5a25cb"
+    }
   },
   {
     "nameArabic": "قادة الفتوحات",
@@ -45,7 +60,10 @@
     "slug": "military-leaders",
     "description": "الصحابة الذين كان لهم دور قيادي في الأحداث العسكرية والفتوحات الإسلامية.",
     "order": 6,
-    "status": "published"
+    "status": "published",
+    "_id": {
+      "$oid": "5c02786edd26a4a185f5be91"
+    }
   },
   {
     "nameArabic": "كتبة الوحي وجمع القرآن",
@@ -53,7 +71,10 @@
     "slug": "quran-scribes",
     "description": "الصحابة الذين ارتبطت أدوارهم بكتابة الوحي أو جمع القرآن الكريم.",
     "order": 7,
-    "status": "published"
+    "status": "published",
+    "_id": {
+      "$oid": "70aa97f318ed958f0f05a91d"
+    }
   },
   {
     "nameArabic": "الصحابيات",
@@ -61,7 +82,10 @@
     "slug": "women-companions",
     "description": "النساء اللاتي لقين النبي ﷺ مؤمنات به ومتن على الإسلام.",
     "order": 8,
-    "status": "published"
+    "status": "published",
+    "_id": {
+      "$oid": "4fe50288402760b728c24e2b"
+    }
   },
   {
     "nameArabic": "أمهات المؤمنين",
@@ -69,7 +93,10 @@
     "slug": "mothers-of-the-believers",
     "description": "زوجات النبي ﷺ اللاتي لهن مكانة خاصة في الإسلام.",
     "order": 9,
-    "status": "published"
+    "status": "published",
+    "_id": {
+      "$oid": "b31c6808d695a1b3ed92a683"
+    }
   },
   {
     "nameArabic": "المهاجرات",
@@ -77,7 +104,10 @@
     "slug": "women-emigrants",
     "description": "الصحابيات اللاتي هاجرن في سبيل الله.",
     "order": 10,
-    "status": "published"
+    "status": "published",
+    "_id": {
+      "$oid": "767f6ceb08e989223e786938"
+    }
   },
   {
     "nameArabic": "الأنصاريات",
@@ -85,6 +115,9 @@
     "slug": "women-of-the-ansar",
     "description": "الصحابيات من أهل المدينة اللاتي نصرن الإسلام ورسوله ﷺ.",
     "order": 11,
-    "status": "published"
+    "status": "published",
+    "_id": {
+      "$oid": "e14d3762e2c7e2ba9c9e4676"
+    }
   }
 ]
