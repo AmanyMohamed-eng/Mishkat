@@ -2,7 +2,7 @@
   <header class="topbar">
     <a class="brand" routerLink="/" aria-label="مشكاة - الرئيسية">
       <span class="brand-mark">م</span>
-      <span class="brand-copy"><strong>مِشكاة</strong><small>نورٌ يهدي الطريق</small></span>
+      <span class="brand-copy"><strong>مِشكاة</strong><small>رحلة تبدأ بنور</small></span>
     </a>
 
     <nav class="top-links" aria-label="التنقل الرئيسي">
@@ -10,12 +10,13 @@
       <a routerLink="/quran" routerLinkActive="active">القرآن الكريم</a>
       <a routerLink="/azkar" routerLinkActive="active">الأذكار</a>
       <a routerLink="/hadith" routerLinkActive="active">الحديث</a>
+      <a routerLink="/seerah" routerLinkActive="active">الحكايات</a>
     </nav>
 
     <div class="top-actions">
       <a class="login-link" routerLink="/login">تسجيل الدخول</a>
       <button class="theme-toggle" type="button" (click)="toggleTheme()" [attr.aria-label]="darkMode() ? 'تفعيل الوضع الفاتح' : 'تفعيل الوضع الداكن'">
-        {{ darkMode() ? '☀' : '☾' }}
+        {{ darkMode() ? '☀' : '◐' }}
       </button>
     </div>
   </header>
@@ -42,5 +43,5 @@
     </section>
   </main>
 
-  <footer class="site-footer">مِشكاة · مساحة للقرآن والذكر والعلم النافع</footer>
+  <footer class="site-footer">مِشكاة · رحلة تبدأ بنور… وتستمر بأثر</footer>
 </div>
