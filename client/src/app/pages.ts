@@ -9,35 +9,33 @@ import { isPlatformBrowser } from '@angular/common';
     <section class="welcome">
       <div class="welcome-copy">
         <span class="eyebrow">مِشكاة · مساحة اليوم</span>
-        <h1>خُذ من يومك <em>لحظة نور</em></h1>
-        <p>قراءة تتدبرها، وذكر يطمئن قلبك، ومعرفة تقرّب لك المعنى. ابدأ من حيث أنت، وخطوة صغيرة تكفي.</p>
+        <h1>أهلًا بك في مِشكاة،<br><em>مساحة تجدّد فيها صلتك بالنور</em></h1>
+        <p>رحلة هادئة تجمع القرآن والذكر والمعرفة الموثوقة؛ لا سباق فيها ولا ضجيج، فقط خطوة صغيرة تقرّبك كل يوم.</p>
         <div class="welcome-actions"><a class="primary-link" href="/quran">ابدأ رحلتك <span>←</span></a><a class="secondary-link" href="/azkar">لحظة ذكر</a></div>
       </div>
-      <div class="welcome-art" aria-label="آية اليوم">
-        <div class="sun-disc"></div><div class="arch"><span>﴿</span><strong>أَلَا بِذِكْرِ اللَّهِ<br>تَطْمَئِنُّ الْقُلُوبُ</strong><small>الرعد · ٢٨</small></div>
+      <div class="welcome-art" aria-label="آية اليوم"><div class="sun-disc"></div><div class="arch"><span>﴿</span><strong>فَاذْكُرُونِي<br>أَذْكُرْكُمْ</strong><small>البقرة · ١٥٢</small></div></div>
+    </section>
+    <section class="daily-light">
+      <div class="daily-title"><span class="eyebrow">TODAY'S LIGHT · مساحة اليوم</span><h2>ابدأ يومك بمعنى يبقى معك</h2><p>وقفة يومية قصيرة تجمع الآية والقيمة والذكر والعمل.</p></div>
+      <div class="light-grid">
+        <article class="light-card ayah-light"><span class="light-label">آية اليوم · البقرة ١٥٢</span><p class="light-verse">فَاذْكُرُونِي أَذْكُرْكُمْ وَاشْكُرُوا لِي وَلَا تَكْفُرُونِ</p><p>تذكير بأن الذكر والشكر صلة يومية بالله، لا يرتبطان بوقت واحد أو ظرف واحد.</p><a href="/quran">اقرأ الآية وتفسيرها ←</a></article>
+        <article class="light-card"><span class="light-label">قيمة اليوم</span><h3>الشكر</h3><p>لاحظ نعمة واحدة اعتدت وجودها، وسمّها بقلب حاضر، ثم استخدمها في خير.</p><span class="light-foot">خطوة عملية: اكتب نعمة واحدة تشكر الله عليها.</span></article>
+        <article class="light-card"><span class="light-label">ذكر اليوم</span><h3 class="dhikr-today">سُبْحَانَ اللَّهِ وَبِحَمْدِهِ</h3><p>ذكر ثابت في السنة؛ اجعله حاضرًا على لسانك مع استحضار معناه.</p><a href="/azkar">افتح الأذكار ومصادرها ←</a></article>
       </div>
     </section>
-    <section class="today-strip">
-      <div><span class="eyebrow">وقفة اليوم</span><h2>ليس المطلوب أن تنجز الكثير… بل أن تبدأ بشيء يدوم.</h2><p>اجعل لك وردًا ولو قليلًا، وامنح قلبك وقتًا للتدبر.</p></div>
-      <a href="/quran">اقرأ وتدبّر <span>←</span></a>
-    </section>
-    <div class="section-heading"><div><span class="eyebrow">اكتشف مِشكاة</span><h2>طريقك إلى المعرفة والطمأنينة</h2></div><p>كل باب يفتح لك رحلة جديدة</p></div>
+    <section class="continue-strip"><div><span class="eyebrow">أكمل رحلتك</span><h2>كل عودة تبدأ من خطوة</h2><p>تابع القراءة أو افتح جلسة ذكر قصيرة. سنضيف مزامنة موضعك وملاحظاتك إلى مساحتك الشخصية.</p></div><div class="continue-actions"><a href="/quran">القرآن والتدبر</a><a href="/tasbeeh">ابدأ التسبيح</a></div></section>
+    <div class="section-heading"><div><span class="eyebrow">اكتشف بالمعنى</span><h2>ماذا يحتاج قلبك اليوم؟</h2></div><p>مداخل مختلفة لموضوع واحد</p></div>
+    <section class="topic-grid"><a href="/quran"><strong>الصبر</strong><span>آيات ومعانٍ وتفسير</span></a><a href="/azkar"><strong>الطمأنينة</strong><span>أذكار وأدعية مأثورة</span></a><a href="/seerah"><strong>الثبات</strong><span>مواقف من السيرة النبوية</span></a><a href="/library"><strong>القدوة</strong><span>قصص الأنبياء والصالحين</span></a></section>
+    <div class="section-heading"><div><span class="eyebrow">أبواب مِشكاة</span><h2>رحلات تتجاوز التصفح المعتاد</h2></div><p>تعلّم، تدبّر، وارجع لما أثر فيك</p></div>
     <section class="feature-grid">
       @for (item of features; track item.title) {
-        <a class="feature-card" [href]="item.href">
-          <span class="feature-icon">{{ item.icon }}</span>
-          <span class="feature-title">{{ item.title }}</span>
-          <span class="feature-description">{{ item.description }}</span>
-          <span class="feature-arrow">←</span>
-        </a>
+        <a class="feature-card" [href]="item.href"><span class="feature-icon">{{ item.icon }}</span><span class="feature-title">{{ item.title }}</span><span class="feature-description">{{ item.description }}</span><span class="feature-arrow">←</span></a>
       }
     </section>
-    <section class="daily-note">
-      <span class="note-symbol">❞</span>
-      <div><span class="eyebrow">مساحة للتدبر</span><p>اجعل لنفسك وردًا من القرآن، ونصيبًا من الذكر، وخطوةً كل يوم في طلب العلم النافع.</p></div>
-    </section>
+    <section class="daily-note"><span class="note-symbol">❞</span><div><span class="eyebrow">مبدأ مِشكاة</span><p>لا محتوى ديني بلا مصدر واضح، ولا إشعار يضغط عليك، ولا عبادة تتحول إلى منافسة.</p></div></section>
   `,
-  styles: [`
+  styles: [`    .daily-light{margin-top:24px}.daily-title{margin:0 2px 13px}.daily-title h2{font:700 26px 'Amiri',serif;margin:5px 0}.daily-title p{font-size:11px;color:var(--muted);margin:0}.light-grid{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:12px}.light-card{padding:19px;border:1px solid var(--line);border-radius:16px;background:var(--surface);min-width:0}.light-label{font-size:10px;font-weight:800;color:var(--accent)}.light-card h3{font:700 23px 'Amiri',serif;margin:12px 0 6px}.light-card p{font-size:11px;line-height:2;color:var(--muted)}.light-card .light-verse{font:22px/2 'Amiri',serif;color:var(--text);margin:12px 0}.light-card a{font-size:10px;color:var(--accent);text-decoration:none;font-weight:700}.light-foot{display:block;margin-top:12px;padding-top:10px;border-top:1px solid var(--line);font-size:10px;color:var(--accent-strong)}.dhikr-today{font-size:20px!important}.continue-strip{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-top:15px;padding:20px;border-radius:16px;background:#f3e9ee;border:1px solid #e5d4dd;color:#57394b}.continue-strip h2{font:700 21px 'Amiri',serif;margin:5px 0}.continue-strip p{font-size:11px;line-height:1.9;margin:0;color:#806779}.continue-strip .eyebrow{color:#80536d}.continue-actions{display:flex;gap:8px;flex-wrap:wrap}.continue-actions a{padding:10px 13px;border-radius:9px;background:#75485f;color:white;text-decoration:none;font-size:10px;font-weight:700}.topic-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.topic-grid a{display:grid;gap:5px;padding:17px;border-radius:13px;border:1px solid var(--line);background:var(--surface);text-decoration:none;color:var(--text)}.topic-grid strong{font:700 19px 'Amiri',serif}.topic-grid span{font-size:10px;color:var(--muted)}@media(max-width:760px){.light-grid{grid-template-columns:1fr}.continue-strip{align-items:flex-start;flex-direction:column}.topic-grid{grid-template-columns:repeat(2,1fr)}}
+
     :host { display:block; color:var(--text); }
     .welcome { min-height:340px; display:grid; grid-template-columns:1.15fr .85fr; overflow:hidden; border-radius:25px; background:linear-gradient(118deg,#164E4A 0%,#23796F 58%,#36A69A 100%); color:#FFF8EC; position:relative; isolation:isolate; }
     .welcome:after { content:''; position:absolute; width:330px; height:330px; border:1px solid #ffffff22; border-radius:50%; left:-100px; bottom:-190px; box-shadow:0 0 0 28px #ffffff09,0 0 0 58px #ffffff07; z-index:-1; }
@@ -55,12 +53,14 @@ import { isPlatformBrowser } from '@angular/common';
 })
 export class HomePage {
   protected readonly features = [
-    { icon: '۞', title: 'القرآن الكريم', description: 'السور والآيات والتفسير والتدبر', href: '/quran' },
-    { icon: '✧', title: 'أسماء الله الحسنى', description: 'الأسماء ومعانيها وشروحها', href: '/asma' },
-    { icon: '◉', title: 'الأذكار والأدعية', description: 'أذكار اليوم والدعوات المأثورة', href: '/azkar' },
+    { icon: '۞', title: 'القرآن الكريم', description: 'قراءة عثمانية وتفسير وتدبر الآيات', href: '/quran' },
+    { icon: '✧', title: 'أسماء الله الحسنى', description: 'الأسماء ومعانيها وشروحها ومصادرها', href: '/asma' },
+    { icon: '◉', title: 'الأذكار والأدعية', description: 'أوراد اليوم والأدعية المأثورة', href: '/azkar' },
     { icon: '❞', title: 'الحديث النبوي', description: 'الأحاديث ومصادرها ودرجاتها', href: '/hadith' },
-    { icon: '☼', title: 'السيرة النبوية', description: 'أحداث السيرة بترتيبها الزمني', href: '/seerah' },
-    { icon: '◌', title: 'المسبحة الذكية', description: 'تسبيح بالصوت والإيماءات', href: '/tasbeeh' },
+    { icon: '☼', title: 'السيرة النبوية', description: 'خط زمني للأحداث والشخصيات', href: '/seerah' },
+    { icon: '♧', title: 'الصحابة', description: 'سير الصحابة والصحابيات', href: '/companions' },
+    { icon: '⌘', title: 'المكتبة الإسلامية', description: 'الأنبياء والتابعون والأماكن والسنة', href: '/library' },
+    { icon: '◌', title: 'المسبحة الذكية', description: 'جلسات ذكر وعداد تفاعلي', href: '/tasbeeh' },
   ];
 }
 
