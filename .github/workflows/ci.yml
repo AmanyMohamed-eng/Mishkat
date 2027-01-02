@@ -24,7 +24,9 @@ jobs:
         run: npm run typecheck
       - name: Generate manual database import files
         working-directory: server
-        run: npm run prepare:manual-imports
+        run: |
+          npm run prepare:manual-imports
+          npm run prepare:companion-events
       - name: Upload manual import files
         uses: actions/upload-artifact@v4
         with:
