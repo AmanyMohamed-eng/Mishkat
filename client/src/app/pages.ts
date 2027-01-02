@@ -356,6 +356,7 @@ import { QuranApiService, type Ayah, type Surah, type Tafsir } from './quran-api
           }
           @if (!tafsirLoading() && tafsirItems().length === 0) { <p class="state-message">لا يتوفر تفسير منشور لهذه الآية حاليًا.</p> }
           @if (tafsirError()) { <p class="state-message error">{{ tafsirError() }}</p> }
+          <section class="personal-note"><label for="ayah-note">ملاحظتك الخاصة على الآية</label><textarea id="ayah-note" rows="3" [value]="activeNote()" (input)="activeNote.set($any($event.target).value)" placeholder="اكتب تدبرًا أو فائدة تريد الرجوع إليها..."></textarea><button type="button" (click)="saveActiveNote()">حفظ الملاحظة</button><small>{{ noteMessage() }}</small></section>
         </section>
       </div>
     }
@@ -366,7 +367,7 @@ import { QuranApiService, type Ayah, type Surah, type Tafsir } from './quran-api
     .quran-tools { display:flex; gap:10px; }.search-box { display:flex; align-items:center; gap:10px; flex:1; padding:0 15px; min-height:46px; border:1px solid var(--line); border-radius:11px; background:var(--surface); color:var(--muted); }.search-box span { font-size:24px; }.search-box input,.surah-filter input { width:100%; border:0; outline:0; background:transparent; color:var(--text); font:inherit; font-size:12px; }.clear-button { border:1px solid var(--line); border-radius:10px; padding:0 15px; background:var(--surface); color:var(--accent); cursor:pointer; font-size:12px; }
     .quran-layout { display:grid; grid-template-columns:270px minmax(0,1fr); gap:16px; align-items:start; }.surah-panel,.reading-panel { border:1px solid var(--line); border-radius:15px; background:var(--surface); overflow:hidden; }.panel-heading { display:flex; justify-content:space-between; align-items:center; padding:17px 16px 10px; }.panel-heading h2,.results-heading h2 { margin:0; font:700 20px 'Amiri',serif; }.panel-heading span,.results-heading span { color:var(--muted); font-size:10px; }.surah-filter { display:block; margin:0 12px 10px; padding:10px; border-radius:8px; background:var(--surface-soft); }.surah-list { max-height:680px; overflow:auto; padding:0 8px 8px; }.surah-item { width:100%; display:flex; align-items:center; gap:10px; padding:10px 8px; border:0; border-radius:9px; background:transparent; color:var(--text); text-align:right; cursor:pointer; }.surah-item:hover,.surah-item.active { background:var(--surface-soft); }.surah-number { display:grid; place-items:center; width:30px; height:30px; flex:0 0 30px; border:1px solid var(--line); border-radius:9px; color:var(--accent); font-size:11px; }.surah-name { display:grid; gap:2px; flex:1; }.surah-name strong { font-size:12px; }.surah-name small,.surah-count { color:var(--muted); font-size:9px; }.surah-count { padding:4px 6px; border-radius:6px; background:var(--surface-soft); }
     .reading-panel { padding:18px; }.surah-header { text-align:center; padding:15px 10px 24px; border-bottom:1px solid var(--line); }.surah-header h2 { margin:7px 0 2px; font:700 30px 'Amiri',serif; color:var(--accent-strong); }.surah-header p { margin:0; color:var(--muted); font-size:10px; }.basmala { margin-top:22px; font:24px 'Amiri',serif; color:var(--text); }.ayah-card { padding:17px 5px; border-bottom:1px solid var(--line); }.ayah-card:last-child { border-bottom:0; }.ayah-meta { display:flex; justify-content:space-between; color:var(--muted); font-size:9px; }.ayah-text { margin:15px 0; font:26px/2.15 'Amiri',serif; text-align:justify; color:var(--text); }.ayah-actions { display:flex; justify-content:flex-end; align-items:center; gap:12px; }.tafsir-button { border:1px solid var(--line); border-radius:7px; padding:6px 11px; background:var(--surface-soft); color:var(--accent-strong); font-size:10px; cursor:pointer; }.sajda-tag { color:#98753c; font-size:10px; }.reading-empty { display:grid; justify-items:center; padding:100px 20px; text-align:center; }.reading-empty span { font-size:48px; color:var(--quran-gold); }.reading-empty h2 { font:700 25px 'Amiri',serif; }.reading-empty p { color:var(--muted); font-size:12px; }.state-message { padding:20px; text-align:center; color:var(--muted); font-size:12px; }.error { color:#b44e58; }.results-heading { display:flex; justify-content:space-between; align-items:center; }.search-result { padding:18px; margin-bottom:10px; border:1px solid var(--line); border-radius:12px; background:var(--surface); }.search-result .ayah-text { margin:12px 0; }.empty-filter { padding:12px; color:var(--muted); font-size:11px; text-align:center; }
-    .modal-backdrop { position:fixed; inset:0; z-index:20; display:grid; place-items:center; padding:18px; background:#17121dcc; }.tafsir-modal { position:relative; width:min(620px,100%); max-height:85vh; overflow:auto; padding:28px; border-radius:17px; background:var(--surface); color:var(--text); }.modal-close { position:absolute; left:18px; top:14px; border:0; background:transparent; color:var(--muted); font-size:27px; cursor:pointer; }.tafsir-modal h2 { margin:7px 0 15px; font:700 26px 'Amiri',serif; }.modal-ayah { padding:14px; border-radius:10px; background:var(--surface-soft); font:21px/2 'Amiri',serif; }.tafsir-entry { padding:15px 0; border-bottom:1px solid var(--line); }.tafsir-entry h3 { margin:0 0 3px; font-size:13px; }.tafsir-entry small { color:var(--muted); }.tafsir-entry p { font:17px/2 'Amiri',serif; white-space:pre-line; }
+    .modal-backdrop { position:fixed; inset:0; z-index:20; display:grid; place-items:center; padding:18px; background:#17121dcc; }.tafsir-modal { position:relative; width:min(620px,100%); max-height:85vh; overflow:auto; padding:28px; border-radius:17px; background:var(--surface); color:var(--text); }.modal-close { position:absolute; left:18px; top:14px; border:0; background:transparent; color:var(--muted); font-size:27px; cursor:pointer; }.tafsir-modal h2 { margin:7px 0 15px; font:700 26px 'Amiri',serif; }.modal-ayah { padding:14px; border-radius:10px; background:var(--surface-soft); font:21px/2 'Amiri',serif; }.tafsir-entry { padding:15px 0; border-bottom:1px solid var(--line); }.tafsir-entry h3 { margin:0 0 3px; font-size:13px; }.tafsir-entry small { color:var(--muted); }.tafsir-entry p { font:17px/2 'Amiri',serif; white-space:pre-line; } .personal-note{display:grid;gap:8px;margin-top:18px;padding-top:15px;border-top:1px solid var(--line)}.personal-note label{font-size:11px;font-weight:700}.personal-note textarea{width:100%;resize:vertical;padding:10px;border:1px solid var(--line);border-radius:9px;background:var(--surface-soft);color:var(--text);font:12px/1.8 'Cairo',sans-serif}.personal-note button{justify-self:start;border:0;border-radius:8px;padding:8px 13px;background:var(--accent);color:white;font-size:10px;cursor:pointer}.personal-note small{color:var(--muted);font-size:10px}
     @media(max-width:850px) { .quran-layout { grid-template-columns:220px minmax(0,1fr); gap:10px; }.reading-panel { padding:12px; }.ayah-text { font-size:23px; } }
     @media(max-width:650px) { .quran-heading { padding:22px; }.quran-heading h1 { font-size:29px; }.quran-seal { width:55px; height:55px; font-size:34px; }.quran-layout { grid-template-columns:1fr; }.surah-list { display:flex; gap:5px; max-height:none; overflow-x:auto; padding:0 8px 10px; }.surah-item { width:auto; min-width:125px; }.surah-filter { margin-bottom:8px; }.ayah-text { font-size:22px; }.tafsir-modal { padding:23px 18px; } }
   `]
@@ -390,6 +391,8 @@ export class QuranPage {
   protected readonly tafsirItems = signal<Tafsir[]>([]);
   protected readonly tafsirError = signal('');
   protected readonly activeAyah = signal<Ayah | null>(null);
+  protected readonly activeNote = signal('');
+  protected readonly noteMessage = signal('');
   private searchTimer?: ReturnType<typeof setTimeout>;
 
   constructor() {
@@ -473,6 +476,8 @@ export class QuranPage {
   protected openTafsir(ayah: Ayah): void {
     this.journey.saveLastRead(ayah.surahNumber, ayah.ayahNumber);
     this.activeAyah.set(ayah);
+    this.activeNote.set(this.journey.getNote(ayah.surahNumber, ayah.ayahNumber));
+    this.noteMessage.set('');
     this.tafsirOpen.set(true);
     this.tafsirLoading.set(true);
     this.tafsirItems.set([]);
@@ -481,6 +486,13 @@ export class QuranPage {
       next: (response) => { this.tafsirItems.set(response.data ?? []); this.tafsirLoading.set(false); },
       error: () => { this.tafsirLoading.set(false); this.tafsirError.set('تعذّر تحميل التفسير حاليًا.'); },
     });
+  }
+
+  protected saveActiveNote(): void {
+    const ayah = this.activeAyah();
+    if (!ayah) return;
+    this.journey.saveNote(ayah.surahNumber, ayah.ayahNumber, this.activeNote());
+    this.noteMessage.set('تم حفظ الملاحظة على هذا الجهاز.');
   }
 
   protected closeTafsir(): void { this.tafsirOpen.set(false); }
