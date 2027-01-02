@@ -10,7 +10,10 @@
     "videoUrl": "https://www.youtube.com/watch?v=Ke3S1LBu26Y",
     "videoTitle": "السيرة النبوية الحلقة 2 الشيخ نبيل العوضي ( عاام الفيل ) HD",
     "videoChannel": "الشيخ نبيل العوضي",
-    "status": "under_review"
+    "status": "under_review",
+    "_id": {
+      "$oid": "3c1453e8a04f223fbd265a9b"
+    }
   },
   {
     "titleArabic": "المولد والنشأة والطفولة",
@@ -23,7 +26,10 @@
     "videoUrl": "https://www.youtube.com/watch?v=LpCPuh4DmW4",
     "videoTitle": "السيرة النبوية – نبيل العوضي – الحلقة 3: ولادته وقصته مع حليمة ووفاة والدته وجده",
     "videoChannel": "",
-    "status": "under_review"
+    "status": "under_review",
+    "_id": {
+      "$oid": "a01fdf81cdc1eb7f92137939"
+    }
   },
   {
     "titleArabic": "الشباب قبل البعثة",
@@ -36,7 +42,10 @@
     "videoUrl": "https://www.youtube.com/watch?v=6pG8ks_8OT4",
     "videoTitle": "السيرة النبوية – نبيل العوضي – الحلقة 4: زواج النبي ﷺ بالسيدة خديجة",
     "videoChannel": "",
-    "status": "under_review"
+    "status": "under_review",
+    "_id": {
+      "$oid": "92352c6b9ba792e60df70694"
+    }
   },
   {
     "titleArabic": "نزول الوحي وبداية النبوة",
@@ -49,7 +58,10 @@
     "videoUrl": "https://www.youtube.com/watch?v=sZT_0zBoL4k",
     "videoTitle": "السيرة النبوية – نبيل العوضي – الحلقة 5: نزول الوحي",
     "videoChannel": "",
-    "status": "under_review"
+    "status": "under_review",
+    "_id": {
+      "$oid": "7f602c0ddd7334ece124fea6"
+    }
   },
   {
     "titleArabic": "الدعوة في مكة",
@@ -62,7 +74,10 @@
     "videoUrl": "https://www.youtube.com/watch?v=jEkLwNaGc_4",
     "videoTitle": "السيرة النبوية – نبيل العوضي – الحلقة 6: الدعوة إلى الله والجهر بها",
     "videoChannel": "",
-    "status": "under_review"
+    "status": "under_review",
+    "_id": {
+      "$oid": "60ab6cea794e61d60966d802"
+    }
   },
   {
     "titleArabic": "الهجرة إلى المدينة",
@@ -75,7 +90,10 @@
     "videoUrl": "https://www.youtube.com/watch?v=4FXuPEbgLHQ",
     "videoTitle": "السيرة النبوية – نبيل العوضي – الحلقة 12: الهجرة إلى المدينة",
     "videoChannel": "",
-    "status": "under_review"
+    "status": "under_review",
+    "_id": {
+      "$oid": "cb5efb74cbcc3ea7050405df"
+    }
   },
   {
     "titleArabic": "بناء المجتمع الإسلامي في المدينة",
@@ -88,7 +106,10 @@
     "videoUrl": "https://www.youtube.com/watch?v=JsqXccYTilI",
     "videoTitle": "السيرة النبوية – نبيل العوضي – الحلقة 13: بداية المرحلة المدنية",
     "videoChannel": "",
-    "status": "under_review"
+    "status": "under_review",
+    "_id": {
+      "$oid": "dc60cb69a3a8876c7de39566"
+    }
   },
   {
     "titleArabic": "الغزوات والصلح وفتح مكة والأحداث اللاحقة",
@@ -101,7 +122,10 @@
     "videoUrl": "https://www.youtube.com/watch?v=wJD3N7PwPbU",
     "videoTitle": "السيرة النبوية – نبيل العوضي – الحلقة 15: غزوة بدر الكبرى",
     "videoChannel": "",
-    "status": "under_review"
+    "status": "under_review",
+    "_id": {
+      "$oid": "202c4e0737dadc46d57c5ad0"
+    }
   },
   {
     "titleArabic": "حجة الوداع ووفاة النبي ﷺ",
@@ -114,6 +138,9 @@
     "videoUrl": "https://www.youtube.com/watch?v=n-oKg6l2Ca4",
     "videoTitle": "السيرة النبوية – نبيل العوضي – الحلقة 28: حجة الوداع",
     "videoChannel": "",
-    "status": "under_review"
+    "status": "under_review",
+    "_id": {
+      "$oid": "c669d499a539f57b61a2330d"
+    }
   }
 ]
