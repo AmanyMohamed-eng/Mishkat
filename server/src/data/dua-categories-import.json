@@ -5,7 +5,10 @@
     "slug": "quranic-duas",
     "description": "الأدعية الواردة في القرآن الكريم.",
     "order": 1,
-    "status": "published"
+    "status": "published",
+    "_id": {
+      "$oid": "47d48807b3244b712b604173"
+    }
   },
   {
     "nameArabic": "أدعية الأنبياء",
@@ -13,7 +16,10 @@
     "slug": "prophets-duas",
     "description": "أدعية الأنبياء والمرسلين الواردة في القرآن.",
     "order": 2,
-    "status": "published"
+    "status": "published",
+    "_id": {
+      "$oid": "a13719db099ef976e14120f8"
+    }
   },
   {
     "nameArabic": "أدعية نبوية",
@@ -21,7 +27,10 @@
     "slug": "prophetic-duas",
     "description": "الأدعية الثابتة عن النبي محمد ﷺ.",
     "order": 3,
-    "status": "published"
+    "status": "published",
+    "_id": {
+      "$oid": "3693b8a4fd4cf53f08a11acf"
+    }
   },
   {
     "nameArabic": "الاستغفار والتوبة",
@@ -29,7 +38,10 @@
     "slug": "repentance-forgiveness",
     "description": "أدعية التوبة والاستغفار وطلب المغفرة.",
     "order": 4,
-    "status": "published"
+    "status": "published",
+    "_id": {
+      "$oid": "1c11f595a077f9f01b6924ae"
+    }
   },
   {
     "nameArabic": "الهم والكرب",
@@ -37,7 +49,10 @@
     "slug": "distress-anxiety",
     "description": "أدعية الهم والحزن والكرب.",
     "order": 5,
-    "status": "published"
+    "status": "published",
+    "_id": {
+      "$oid": "de999798b50e7054bb38b430"
+    }
   },
   {
     "nameArabic": "الرزق والخير",
@@ -45,7 +60,10 @@
     "slug": "provision-goodness",
     "description": "أدعية سؤال الله الرزق والخير والبركة.",
     "order": 6,
-    "status": "published"
+    "status": "published",
+    "_id": {
+      "$oid": "d07aafba587dda1d33f68c49"
+    }
   },
   {
     "nameArabic": "الوالدان والأسرة",
@@ -53,7 +71,10 @@
     "slug": "parents-family",
     "description": "أدعية الوالدين والذرية والأسرة.",
     "order": 7,
-    "status": "published"
+    "status": "published",
+    "_id": {
+      "$oid": "69aea0fe84e27311a7e6cf55"
+    }
   },
   {
     "nameArabic": "الهداية والثبات",
@@ -61,6 +82,9 @@
     "slug": "guidance-steadfastness",
     "description": "أدعية الهداية والثبات وصلاح القلب.",
     "order": 8,
-    "status": "published"
+    "status": "published",
+    "_id": {
+      "$oid": "95d5cb27ec3a9662687bdf04"
+    }
   }
 ]
