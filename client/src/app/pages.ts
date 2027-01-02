@@ -212,8 +212,7 @@ export class SectionPage {
 }
 
 
-import { ChangeDetectionStrategy, signal, PLATFORM_ID } from '@angular/core';
-import { isPlatformBrowser } from '@angular/common';
+import { ChangeDetectionStrategy } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { QuranApiService, type Ayah, type Surah, type Tafsir } from './quran-api.service';
 
