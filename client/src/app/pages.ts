@@ -85,7 +85,7 @@ export class HomePage {
       AsmaName: { label: 'أسماء الله الحسنى', href: '/asma' }
     };
     return Object.entries(this.searchResults() ?? {}).filter(([, items]) => items?.length)
-      .map(([key, items]) => ({ key, ...labels[key], items }));
+      .map(([key, items]) => ({ key, ...(labels[key] ?? { label: key, href: '/' }), items }));
   }
   protected searchByMeaning(): void {
     const q = this.searchQuery().trim();
