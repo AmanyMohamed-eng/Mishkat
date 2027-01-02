@@ -1,4 +1,4 @@
-import { readFile, writeFile } from "node:fs/promises";
+import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
 
@@ -24,7 +24,8 @@ type SourceHadith = {
 const here = path.dirname(fileURLToPath(import.meta.url));
 const dataDir = path.resolve(here, "../data");
 const refsDir = path.resolve(here, "../../import-reference");
-const outputPath = path.resolve(here, "../../hadiths-ready.json");
+const outputDir = path.resolve(here, "../../imports");
+const outputPath = path.join(outputDir, "hadiths.json");
 const allowedGrades = new Set(["sahih", "hasan", "daif", "mawdu", "unknown"]);
 const validStatuses = new Set(["draft", "published", "archived"]);
 
@@ -95,6 +96,7 @@ async function main() {
   if (missing.length) {
     throw new Error("IDs/slugs missing from Atlas exports:\n" + missing.join("\n"));
   }
+  await mkdir(outputDir, { recursive: true });
   await writeFile(outputPath, JSON.stringify(output, null, 2), "utf8");
   console.log("Prepared hadiths-ready.json successfully.");
   console.log("Source hadiths: " + source.length);
