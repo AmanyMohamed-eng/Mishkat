@@ -1,0 +1,929 @@
+[
+  {
+    "title": "ربنا آتنا في الدنيا حسنة",
+    "categorySlug": "quranic-duas",
+    "textArabic": "رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ",
+    "translation": "Our Lord, give us good in this world and good in the Hereafter and protect us from the punishment of the Fire.",
+    "transliteration": "",
+    "sourceType": "quran",
+    "source": {
+      "book": "القرآن الكريم",
+      "reference": "سورة البقرة، الآية 201",
+      "narrator": "",
+      "hadithGrade": "not_applicable",
+      "sourceUrl": "https://tanzil.net/#2:201"
+    },
+    "repeatCount": 1,
+    "occasion": "دعاء جامع لخير الدنيا والآخرة",
+    "notes": "دعاء قرآني وارد في سورة البقرة.",
+    "order": 1,
+    "status": "published",
+    "_id": {
+      "$oid": "be0141e5f1afef985d41e526"
+    },
+    "category": {
+      "$oid": "47d48807b3244b712b604173"
+    }
+  },
+  {
+    "title": "ربنا لا تؤاخذنا إن نسينا أو أخطأنا",
+    "categorySlug": "quranic-duas",
+    "textArabic": "رَبَّنَا لَا تُؤَاخِذْنَا إِنْ نَسِينَا أَوْ أَخْطَأْنَا ۚ رَبَّنَا وَلَا تَحْمِلْ عَلَيْنَا إِصْرًا كَمَا حَمَلْتَهُ عَلَى الَّذِينَ مِنْ قَبْلِنَا ۚ رَبَّنَا وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهِ ۖ وَاعْفُ عَنَّا وَاغْفِرْ لَنَا وَارْحَمْنَا ۚ أَنْتَ مَوْلَانَا فَانْصُرْنَا عَلَى الْقَوْمِ الْكَافِرِينَ",
+    "translation": "Our Lord, do not impose blame upon us if we have forgotten or erred. Pardon us, forgive us, and have mercy upon us.",
+    "transliteration": "",
+    "sourceType": "quran",
+    "source": {
+      "book": "القرآن الكريم",
+      "reference": "سورة البقرة، الآية 286",
+      "narrator": "",
+      "hadithGrade": "not_applicable",
+      "sourceUrl": "https://tanzil.net/#2:286"
+    },
+    "repeatCount": 1,
+    "occasion": "طلب العفو والمغفرة والرحمة",
+    "notes": "نص الآية كاملًا.",
+    "order": 2,
+    "status": "published",
+    "_id": {
+      "$oid": "bb013d2c1984dac505ab9749"
+    },
+    "category": {
+      "$oid": "47d48807b3244b712b604173"
+    }
+  },
+  {
+    "title": "ربنا ظلمنا أنفسنا",
+    "categorySlug": "prophets-duas",
+    "textArabic": "رَبَّنَا ظَلَمْنَا أَنْفُسَنَا وَإِنْ لَمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ مِنَ الْخَاسِرِينَ",
+    "translation": "Our Lord, we have wronged ourselves. If You do not forgive us and have mercy upon us, we will surely be among the losers.",
+    "transliteration": "",
+    "sourceType": "quran",
+    "source": {
+      "book": "القرآن الكريم",
+      "reference": "سورة الأعراف، الآية 23",
+      "narrator": "آدم وحواء عليهما السلام",
+      "hadithGrade": "not_applicable",
+      "sourceUrl": "https://tanzil.net/#7:23"
+    },
+    "repeatCount": 1,
+    "occasion": "التوبة وطلب المغفرة",
+    "notes": "دعاء آدم وحواء عليهما السلام.",
+    "order": 1,
+    "status": "published",
+    "_id": {
+      "$oid": "c0f678cf93ea227e280de504"
+    },
+    "category": {
+      "$oid": "a13719db099ef976e14120f8"
+    }
+  },
+  {
+    "title": "دعاء يونس عليه السلام",
+    "categorySlug": "prophets-duas",
+    "textArabic": "لَا إِلَٰهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنِّي كُنْتُ مِنَ الظَّالِمِينَ",
+    "translation": "There is no deity except You; exalted are You. Indeed, I have been of the wrongdoers.",
+    "transliteration": "",
+    "sourceType": "quran",
+    "source": {
+      "book": "القرآن الكريم",
+      "reference": "سورة الأنبياء، الآية 87",
+      "narrator": "يونس عليه السلام",
+      "hadithGrade": "not_applicable",
+      "sourceUrl": "https://tanzil.net/#21:87"
+    },
+    "repeatCount": 1,
+    "occasion": "الاعتراف بالتقصير واللجوء إلى الله",
+    "notes": "دعاء يونس عليه السلام.",
+    "order": 2,
+    "status": "published",
+    "_id": {
+      "$oid": "c1f67a62ccc18a9d093142d5"
+    },
+    "category": {
+      "$oid": "a13719db099ef976e14120f8"
+    }
+  },
+  {
+    "title": "رب اشرح لي صدري",
+    "categorySlug": "prophets-duas",
+    "textArabic": "رَبِّ اشْرَحْ لِي صَدْرِي ۝ وَيَسِّرْ لِي أَمْرِي ۝ وَاحْلُلْ عُقْدَةً مِنْ لِسَانِي ۝ يَفْقَهُوا قَوْلِي",
+    "translation": "My Lord, expand for me my breast, ease for me my task, and untie the knot from my tongue that they may understand my speech.",
+    "transliteration": "",
+    "sourceType": "quran",
+    "source": {
+      "book": "القرآن الكريم",
+      "reference": "سورة طه، الآيات 25-28",
+      "narrator": "موسى عليه السلام",
+      "hadithGrade": "not_applicable",
+      "sourceUrl": "https://tanzil.net/#20:25"
+    },
+    "repeatCount": 1,
+    "occasion": "طلب التيسير وشرح الصدر",
+    "notes": "دعاء موسى عليه السلام.",
+    "order": 3,
+    "status": "published",
+    "_id": {
+      "$oid": "c2f67bf5a4ec9f70de47c45a"
+    },
+    "category": {
+      "$oid": "a13719db099ef976e14120f8"
+    }
+  },
+  {
+    "title": "رب زدني علمًا",
+    "categorySlug": "quranic-duas",
+    "textArabic": "رَبِّ زِدْنِي عِلْمًا",
+    "translation": "My Lord, increase me in knowledge.",
+    "transliteration": "",
+    "sourceType": "quran",
+    "source": {
+      "book": "القرآن الكريم",
+      "reference": "سورة طه، الآية 114",
+      "narrator": "",
+      "hadithGrade": "not_applicable",
+      "sourceUrl": "https://tanzil.net/#20:114"
+    },
+    "repeatCount": 1,
+    "occasion": "طلب العلم",
+    "notes": "دعاء قرآني.",
+    "order": 3,
+    "status": "published",
+    "_id": {
+      "$oid": "bc013ebfe0ad72a6ba2225b8"
+    },
+    "category": {
+      "$oid": "47d48807b3244b712b604173"
+    }
+  },
+  {
+    "title": "ربنا هب لنا من أزواجنا وذرياتنا قرة أعين",
+    "categorySlug": "parents-family",
+    "textArabic": "رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ وَاجْعَلْنَا لِلْمُتَّقِينَ إِمَامًا",
+    "translation": "Our Lord, grant us from among our spouses and offspring comfort to our eyes and make us an example for the righteous.",
+    "transliteration": "",
+    "sourceType": "quran",
+    "source": {
+      "book": "القرآن الكريم",
+      "reference": "سورة الفرقان، الآية 74",
+      "narrator": "",
+      "hadithGrade": "not_applicable",
+      "sourceUrl": "https://tanzil.net/#25:74"
+    },
+    "repeatCount": 1,
+    "occasion": "صلاح الأسرة والذرية",
+    "notes": "دعاء قرآني.",
+    "order": 1,
+    "status": "published",
+    "_id": {
+      "$oid": "58e6c2a4c16706fcf70455b8"
+    },
+    "category": {
+      "$oid": "69aea0fe84e27311a7e6cf55"
+    }
+  },
+  {
+    "title": "رب اغفر لي ولوالدي",
+    "categorySlug": "parents-family",
+    "textArabic": "رَبَّنَا اغْفِرْ لِي وَلِوَالِدَيَّ وَلِلْمُؤْمِنِينَ يَوْمَ يَقُومُ الْحِسَابُ",
+    "translation": "Our Lord, forgive me and my parents and the believers on the Day the account is established.",
+    "transliteration": "",
+    "sourceType": "quran",
+    "source": {
+      "book": "القرآن الكريم",
+      "reference": "سورة إبراهيم، الآية 41",
+      "narrator": "إبراهيم عليه السلام",
+      "hadithGrade": "not_applicable",
+      "sourceUrl": "https://tanzil.net/#14:41"
+    },
+    "repeatCount": 1,
+    "occasion": "الدعاء للوالدين والمؤمنين",
+    "notes": "دعاء إبراهيم عليه السلام.",
+    "order": 2,
+    "status": "published",
+    "_id": {
+      "$oid": "5be6c75de93bf2296f3a96ab"
+    },
+    "category": {
+      "$oid": "69aea0fe84e27311a7e6cf55"
+    }
+  },
+  {
+    "title": "ربنا تقبل منا",
+    "categorySlug": "quranic-duas",
+    "textArabic": "رَبَّنَا تَقَبَّلْ مِنَّا ۖ إِنَّكَ أَنْتَ السَّمِيعُ الْعَلِيمُ",
+    "translation": "Our Lord, accept this from us. Indeed, You are the Hearing, the Knowing.",
+    "transliteration": "",
+    "sourceType": "quran",
+    "source": {
+      "book": "القرآن الكريم",
+      "reference": "سورة البقرة، الآية 127",
+      "narrator": "إبراهيم وإسماعيل عليهما السلام",
+      "hadithGrade": "not_applicable",
+      "sourceUrl": "https://tanzil.net/#2:127"
+    },
+    "repeatCount": 1,
+    "occasion": "طلب قبول العمل",
+    "notes": "دعاء إبراهيم وإسماعيل عليهما السلام.",
+    "order": 4,
+    "status": "published",
+    "_id": {
+      "$oid": "b9013a0608825dd3c7f252eb"
+    },
+    "category": {
+      "$oid": "47d48807b3244b712b604173"
+    }
+  },
+  {
+    "title": "رب إني لما أنزلت إلي من خير فقير",
+    "categorySlug": "provision-goodness",
+    "textArabic": "رَبِّ إِنِّي لِمَا أَنْزَلْتَ إِلَيَّ مِنْ خَيْرٍ فَقِيرٌ",
+    "translation": "My Lord, indeed I am in need of whatever good You would send down to me.",
+    "transliteration": "",
+    "sourceType": "quran",
+    "source": {
+      "book": "القرآن الكريم",
+      "reference": "سورة القصص، الآية 24",
+      "narrator": "موسى عليه السلام",
+      "hadithGrade": "not_applicable",
+      "sourceUrl": "https://tanzil.net/#28:24"
+    },
+    "repeatCount": 1,
+    "occasion": "سؤال الله من فضله",
+    "notes": "دعاء موسى عليه السلام.",
+    "order": 1,
+    "status": "published",
+    "_id": {
+      "$oid": "562d0a98572d566cf0935a80"
+    },
+    "category": {
+      "$oid": "d07aafba587dda1d33f68c49"
+    }
+  },
+  {
+    "title": "سيد الاستغفار",
+    "categorySlug": "repentance-forgiveness",
+    "textArabic": "اللَّهُمَّ أَنْتَ رَبِّي لَا إِلَٰهَ إِلَّا أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَىٰ عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ، وَأَبُوءُ بِذَنْبِي، فَاغْفِرْ لِي، فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ",
+    "translation": "O Allah, You are my Lord; there is no deity except You. You created me and I am Your servant. I acknowledge Your favor upon me and my sin, so forgive me, for none forgives sins except You.",
+    "transliteration": "",
+    "sourceType": "hadith",
+    "source": {
+      "book": "صحيح البخاري",
+      "reference": "حديث 6306",
+      "narrator": "شداد بن أوس رضي الله عنه",
+      "hadithGrade": "sahih",
+      "sourceUrl": "https://sunnah.com/bukhari:6306"
+    },
+    "repeatCount": 1,
+    "occasion": "الاستغفار والتوبة",
+    "notes": "حديث سيد الاستغفار.",
+    "order": 1,
+    "status": "published",
+    "_id": {
+      "$oid": "37832edf5a46a75b4d70bbf5"
+    },
+    "category": {
+      "$oid": "1c11f595a077f9f01b6924ae"
+    }
+  },
+  {
+    "title": "اللهم إني أعوذ بك من الهم والحزن",
+    "categorySlug": "distress-anxiety",
+    "textArabic": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ، وَالْعَجْزِ وَالْكَسَلِ، وَالْجُبْنِ وَالْبُخْلِ، وَضَلَعِ الدَّيْنِ وَغَلَبَةِ الرِّجَالِ",
+    "translation": "O Allah, I seek refuge in You from anxiety and sorrow, incapacity and laziness, cowardice and miserliness, the burden of debt and being overpowered by people.",
+    "transliteration": "",
+    "sourceType": "hadith",
+    "source": {
+      "book": "صحيح البخاري",
+      "reference": "حديث 6369",
+      "narrator": "أنس بن مالك رضي الله عنه",
+      "hadithGrade": "sahih",
+      "sourceUrl": "https://sunnah.com/bukhari:6369"
+    },
+    "repeatCount": 1,
+    "occasion": "الهم والحزن والدين",
+    "notes": "دعاء ثابت في صحيح البخاري.",
+    "order": 1,
+    "status": "published",
+    "_id": {
+      "$oid": "61a9c432184e3dfb7c6ef377"
+    },
+    "category": {
+      "$oid": "de999798b50e7054bb38b430"
+    }
+  },
+  {
+    "title": "اللهم إني أسألك العفو والعافية",
+    "categorySlug": "guidance-steadfastness",
+    "textArabic": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي الدُّنْيَا وَالْآخِرَةِ، اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي دِينِي وَدُنْيَايَ وَأَهْلِي وَمَالِي",
+    "translation": "O Allah, I ask You for pardon and well-being in this world and the Hereafter, in my religion, worldly affairs, family and wealth.",
+    "transliteration": "",
+    "sourceType": "hadith",
+    "source": {
+      "book": "سنن أبي داود",
+      "reference": "حديث 5074",
+      "narrator": "عبد الله بن عمر رضي الله عنهما",
+      "hadithGrade": "sahih",
+      "sourceUrl": "https://sunnah.com/abudawud:5074"
+    },
+    "repeatCount": 1,
+    "occasion": "سؤال العفو والعافية",
+    "notes": "يُراجع ضبط اللفظ والتخريج على النسخة المعتمدة قبل النشر.",
+    "order": 1,
+    "status": "draft",
+    "_id": {
+      "$oid": "cd3fb66597ca7489556644f7"
+    },
+    "category": {
+      "$oid": "95d5cb27ec3a9662687bdf04"
+    }
+  },
+  {
+    "title": "دعاء قرآني - سورة البقرة، الآية 128",
+    "categorySlug": "quranic-duas",
+    "textArabic": "رَبَّنَا وَٱجْعَلْنَا مُسْلِمَيْنِ لَكَ وَمِن ذُرِّيَّتِنَآ أُمَّةًۭ مُّسْلِمَةًۭ لَّكَ وَأَرِنَا مَنَاسِكَنَا وَتُبْ عَلَيْنَآ ۖ إِنَّكَ أَنتَ ٱلتَّوَّابُ ٱلرَّحِيمُ",
+    "sourceType": "quran",
+    "source": {
+      "book": "القرآن الكريم",
+      "reference": "سورة البقرة، الآية 128",
+      "hadithGrade": "not_applicable"
+    },
+    "order": 5,
+    "status": "draft",
+    "_id": {
+      "$oid": "ba013b9991039c4c7c68e15a"
+    },
+    "category": {
+      "$oid": "47d48807b3244b712b604173"
+    }
+  },
+  {
+    "title": "دعاء قرآني - سورة البقرة، الآية 250",
+    "categorySlug": "quranic-duas",
+    "textArabic": "وَلَمَّا بَرَزُوا۟ لِجَالُوتَ وَجُنُودِهِۦ قَالُوا۟ رَبَّنَآ أَفْرِغْ عَلَيْنَا صَبْرًۭا وَثَبِّتْ أَقْدَامَنَا وَٱنصُرْنَا عَلَى ٱلْقَوْمِ ٱلْكَـٰفِرِينَ",
+    "sourceType": "quran",
+    "source": {
+      "book": "القرآن الكريم",
+      "reference": "سورة البقرة، الآية 250",
+      "hadithGrade": "not_applicable"
+    },
+    "order": 6,
+    "status": "draft",
+    "_id": {
+      "$oid": "b70136e0b8d887798a390e8d"
+    },
+    "category": {
+      "$oid": "47d48807b3244b712b604173"
+    }
+  },
+  {
+    "title": "دعاء قرآني - سورة آل عمران، الآية 8",
+    "categorySlug": "quranic-duas",
+    "textArabic": "رَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا وَهَبْ لَنَا مِن لَّدُنكَ رَحْمَةً ۚ إِنَّكَ أَنتَ ٱلْوَهَّابُ",
+    "sourceType": "quran",
+    "source": {
+      "book": "القرآن الكريم",
+      "reference": "سورة آل عمران، الآية 8",
+      "hadithGrade": "not_applicable"
+    },
+    "order": 7,
+    "status": "draft",
+    "_id": {
+      "$oid": "b801387302b26c8a3eaf9cfc"
+    },
+    "category": {
+      "$oid": "47d48807b3244b712b604173"
+    }
+  },
+  {
+    "title": "دعاء قرآني - سورة آل عمران، الآية 16",
+    "categorySlug": "quranic-duas",
+    "textArabic": "ٱلَّذِينَ يَقُولُونَ رَبَّنَآ إِنَّنَآ ءَامَنَّا فَٱغْفِرْ لَنَا ذُنُوبَنَا وَقِنَا عَذَابَ ٱلنَّارِ",
+    "sourceType": "quran",
+    "source": {
+      "book": "القرآن الكريم",
+      "reference": "سورة آل عمران، الآية 16",
+      "hadithGrade": "not_applicable"
+    },
+    "order": 8,
+    "status": "draft",
+    "_id": {
+      "$oid": "c5014cea2a8757b74c7fca2f"
+    },
+    "category": {
+      "$oid": "47d48807b3244b712b604173"
+    }
+  },
+  {
+    "title": "دعاء قرآني - سورة آل عمران، الآية 38",
+    "categorySlug": "quranic-duas",
+    "textArabic": "هُنَالِكَ دَعَا زَكَرِيَّا رَبَّهُۥ ۖ قَالَ رَبِّ هَبْ لِى مِن لَّدُنكَ ذُرِّيَّةًۭ طَيِّبَةً ۖ إِنَّكَ سَمِيعُ ٱلدُّعَآءِ",
+    "sourceType": "quran",
+    "source": {
+      "book": "القرآن الكريم",
+      "reference": "سورة آل عمران، الآية 38",
+      "hadithGrade": "not_applicable"
+    },
+    "order": 9,
+    "status": "draft",
+    "_id": {
+      "$oid": "c6014e7db308963000f6589e"
+    },
+    "category": {
+      "$oid": "47d48807b3244b712b604173"
+    }
+  },
+  {
+    "title": "دعاء قرآني - سورة آل عمران، الآية 53",
+    "categorySlug": "quranic-duas",
+    "textArabic": "رَبَّنَآ ءَامَنَّا بِمَآ أَنزَلْتَ وَٱتَّبَعْنَا ٱلرَّسُولَ فَٱكْتُبْنَا مَعَ ٱلشَّـٰهِدِينَ",
+    "sourceType": "quran",
+    "source": {
+      "book": "القرآن الكريم",
+      "reference": "سورة آل عمران، الآية 53",
+      "hadithGrade": "not_applicable"
+    },
+    "order": 10,
+    "status": "draft",
+    "_id": {
+      "$oid": "f0faa24fd3a2475255d34384"
+    },
+    "category": {
+      "$oid": "47d48807b3244b712b604173"
+    }
+  },
+  {
+    "title": "دعاء قرآني - سورة آل عمران، الآية 147",
+    "categorySlug": "quranic-duas",
+    "textArabic": "وَمَا كَانَ قَوْلَهُمْ إِلَّآ أَن قَالُوا۟ رَبَّنَا ٱغْفِرْ لَنَا ذُنُوبَنَا وَإِسْرَافَنَا فِىٓ أَمْرِنَا وَثَبِّتْ أَقْدَامَنَا وَٱنصُرْنَا عَلَى ٱلْقَوْمِ ٱلْكَـٰفِرِينَ",
+    "sourceType": "quran",
+    "source": {
+      "book": "القرآن الكريم",
+      "reference": "سورة آل عمران، الآية 147",
+      "hadithGrade": "not_applicable"
+    },
+    "order": 11,
+    "status": "draft",
+    "_id": {
+      "$oid": "effaa0bcfb77327fa60cbef7"
+    },
+    "category": {
+      "$oid": "47d48807b3244b712b604173"
+    }
+  },
+  {
+    "title": "دعاء قرآني - سورة آل عمران، الآية 193",
+    "categorySlug": "quranic-duas",
+    "textArabic": "رَّبَّنَآ إِنَّنَا سَمِعْنَا مُنَادِيًۭا يُنَادِى لِلْإِيمَـٰنِ أَنْ ءَامِنُوا۟ بِرَبِّكُمْ فَـَٔامَنَّا ۚ رَبَّنَا فَٱغْفِرْ لَنَا ذُنُوبَنَا وَكَفِّرْ عَنَّا سَيِّـَٔاتِنَا وَتَوَفَّنَا مَعَ ٱلْأَبْرَارِ",
+    "sourceType": "quran",
+    "source": {
+      "book": "القرآن الكريم",
+      "reference": "سورة آل عمران، الآية 193",
+      "hadithGrade": "not_applicable"
+    },
+    "order": 12,
+    "status": "draft",
+    "_id": {
+      "$oid": "f2faa575234c1dacc4e96126"
+    },
+    "category": {
+      "$oid": "47d48807b3244b712b604173"
+    }
+  },
+  {
+    "title": "دعاء قرآني - سورة آل عمران، الآية 194",
+    "categorySlug": "quranic-duas",
+    "textArabic": "رَبَّنَا وَءَاتِنَا مَا وَعَدتَّنَا عَلَىٰ رُسُلِكَ وَلَا تُخْزِنَا يَوْمَ ٱلْقِيَـٰمَةِ ۗ إِنَّكَ لَا تُخْلِفُ ٱلْمِيعَادَ",
+    "sourceType": "quran",
+    "source": {
+      "book": "القرآن الكريم",
+      "reference": "سورة آل عمران، الآية 194",
+      "hadithGrade": "not_applicable"
+    },
+    "order": 13,
+    "status": "draft",
+    "_id": {
+      "$oid": "f1faa3e24b2108d96d531349"
+    },
+    "category": {
+      "$oid": "47d48807b3244b712b604173"
+    }
+  },
+  {
+    "title": "دعاء قرآني - سورة الأعراف، الآية 47",
+    "categorySlug": "quranic-duas",
+    "textArabic": "۞ وَإِذَا صُرِفَتْ أَبْصَـٰرُهُمْ تِلْقَآءَ أَصْحَـٰبِ ٱلنَّارِ قَالُوا۟ رَبَّنَا لَا تَجْعَلْنَا مَعَ ٱلْقَوْمِ ٱلظَّـٰلِمِينَ",
+    "sourceType": "quran",
+    "source": {
+      "book": "القرآن الكريم",
+      "reference": "سورة الأعراف، الآية 47",
+      "hadithGrade": "not_applicable"
+    },
+    "order": 14,
+    "status": "draft",
+    "_id": {
+      "$oid": "ecfa9c0372f5f406b7638df8"
+    },
+    "category": {
+      "$oid": "47d48807b3244b712b604173"
+    }
+  },
+  {
+    "title": "دعاء قرآني - سورة يونس، الآية 85",
+    "categorySlug": "quranic-duas",
+    "textArabic": "فَقَالُوا۟ عَلَى ٱللَّهِ تَوَكَّلْنَا رَبَّنَا لَا تَجْعَلْنَا فِتْنَةًۭ لِّلْقَوْمِ ٱلظَّـٰلِمِينَ",
+    "sourceType": "quran",
+    "source": {
+      "book": "القرآن الكريم",
+      "reference": "سورة يونس، الآية 85",
+      "hadithGrade": "not_applicable"
+    },
+    "order": 15,
+    "status": "draft",
+    "_id": {
+      "$oid": "ebfa9a709acadf332f99ceeb"
+    },
+    "category": {
+      "$oid": "47d48807b3244b712b604173"
+    }
+  },
+  {
+    "title": "دعاء قرآني - سورة يونس، الآية 86",
+    "categorySlug": "quranic-duas",
+    "textArabic": "وَنَجِّنَا بِرَحْمَتِكَ مِنَ ٱلْقَوْمِ ٱلْكَـٰفِرِينَ",
+    "sourceType": "quran",
+    "source": {
+      "book": "القرآن الكريم",
+      "reference": "سورة يونس، الآية 86",
+      "hadithGrade": "not_applicable"
+    },
+    "order": 16,
+    "status": "draft",
+    "_id": {
+      "$oid": "eefa9f294551179079aa499a"
+    },
+    "category": {
+      "$oid": "47d48807b3244b712b604173"
+    }
+  },
+  {
+    "title": "دعاء قرآني - سورة إبراهيم، الآية 40",
+    "categorySlug": "quranic-duas",
+    "textArabic": "رَبِّ ٱجْعَلْنِى مُقِيمَ ٱلصَّلَوٰةِ وَمِن ذُرِّيَّتِى ۚ رَبَّنَا وَتَقَبَّلْ دُعَآءِ",
+    "sourceType": "quran",
+    "source": {
+      "book": "القرآن الكريم",
+      "reference": "سورة إبراهيم، الآية 40",
+      "hadithGrade": "not_applicable"
+    },
+    "order": 17,
+    "status": "draft",
+    "_id": {
+      "$oid": "edfa9d966d2602bdf1e08a8d"
+    },
+    "category": {
+      "$oid": "47d48807b3244b712b604173"
+    }
+  },
+  {
+    "title": "دعاء قرآني - سورة الإسراء، الآية 24",
+    "categorySlug": "quranic-duas",
+    "textArabic": "وَٱخْفِضْ لَهُمَا جَنَاحَ ٱلذُّلِّ مِنَ ٱلرَّحْمَةِ وَقُل رَّبِّ ٱرْحَمْهُمَا كَمَا رَبَّيَانِى صَغِيرًۭا",
+    "sourceType": "quran",
+    "source": {
+      "book": "القرآن الكريم",
+      "reference": "سورة الإسراء، الآية 24",
+      "hadithGrade": "not_applicable"
+    },
+    "order": 18,
+    "status": "draft",
+    "_id": {
+      "$oid": "f8faaee794faedea3bf1053c"
+    },
+    "category": {
+      "$oid": "47d48807b3244b712b604173"
+    }
+  },
+  {
+    "title": "دعاء قرآني - سورة الإسراء، الآية 80",
+    "categorySlug": "quranic-duas",
+    "textArabic": "وَقُل رَّبِّ أَدْخِلْنِى مُدْخَلَ صِدْقٍۢ وَأَخْرِجْنِى مُخْرَجَ صِدْقٍۢ وَٱجْعَل لِّى مِن لَّدُنكَ سُلْطَـٰنًۭا نَّصِيرًۭا",
+    "sourceType": "quran",
+    "source": {
+      "book": "القرآن الكريم",
+      "reference": "سورة الإسراء، الآية 80",
+      "hadithGrade": "not_applicable"
+    },
+    "order": 19,
+    "status": "draft",
+    "_id": {
+      "$oid": "f7faad54bccfd917b427462f"
+    },
+    "category": {
+      "$oid": "47d48807b3244b712b604173"
+    }
+  },
+  {
+    "title": "دعاء قرآني - سورة الكهف، الآية 10",
+    "categorySlug": "quranic-duas",
+    "textArabic": "إِذْ أَوَى ٱلْفِتْيَةُ إِلَى ٱلْكَهْفِ فَقَالُوا۟ رَبَّنَآ ءَاتِنَا مِن لَّدُنكَ رَحْمَةًۭ وَهَيِّئْ لَنَا مِنْ أَمْرِنَا رَشَدًۭا",
+    "sourceType": "quran",
+    "source": {
+      "book": "القرآن الكريم",
+      "reference": "سورة الكهف، الآية 10",
+      "hadithGrade": "not_applicable"
+    },
+    "order": 20,
+    "status": "draft",
+    "_id": {
+      "$oid": "7ef33314f9c056bbeb15353b"
+    },
+    "category": {
+      "$oid": "47d48807b3244b712b604173"
+    }
+  },
+  {
+    "title": "دعاء قرآني - سورة الأنبياء، الآية 83",
+    "categorySlug": "quranic-duas",
+    "textArabic": "۞ وَأَيُّوبَ إِذْ نَادَىٰ رَبَّهُۥٓ أَنِّى مَسَّنِىَ ٱلضُّرُّ وَأَنتَ أَرْحَمُ ٱلرَّٰحِمِينَ",
+    "sourceType": "quran",
+    "source": {
+      "book": "القرآن الكريم",
+      "reference": "سورة الأنبياء، الآية 83",
+      "hadithGrade": "not_applicable"
+    },
+    "order": 21,
+    "status": "draft",
+    "_id": {
+      "$oid": "7ff334a7d1eb6b8ef1436ac8"
+    },
+    "category": {
+      "$oid": "47d48807b3244b712b604173"
+    }
+  },
+  {
+    "title": "دعاء قرآني - سورة الأنبياء، الآية 89",
+    "categorySlug": "quranic-duas",
+    "textArabic": "وَزَكَرِيَّآ إِذْ نَادَىٰ رَبَّهُۥ رَبِّ لَا تَذَرْنِى فَرْدًۭا وَأَنتَ خَيْرُ ٱلْوَٰرِثِينَ",
+    "sourceType": "quran",
+    "source": {
+      "book": "القرآن الكريم",
+      "reference": "سورة الأنبياء، الآية 89",
+      "hadithGrade": "not_applicable"
+    },
+    "order": 22,
+    "status": "draft",
+    "_id": {
+      "$oid": "80f3363a0ac2d3add266c899"
+    },
+    "category": {
+      "$oid": "47d48807b3244b712b604173"
+    }
+  },
+  {
+    "title": "دعاء قرآني - سورة المؤمنون، الآية 29",
+    "categorySlug": "quranic-duas",
+    "textArabic": "وَقُل رَّبِّ أَنزِلْنِى مُنزَلًۭا مُّبَارَكًۭا وَأَنتَ خَيْرُ ٱلْمُنزِلِينَ",
+    "sourceType": "quran",
+    "source": {
+      "book": "القرآن الكريم",
+      "reference": "سورة المؤمنون، الآية 29",
+      "hadithGrade": "not_applicable"
+    },
+    "order": 23,
+    "status": "draft",
+    "_id": {
+      "$oid": "81f337cde2ede880f4ca0c96"
+    },
+    "category": {
+      "$oid": "47d48807b3244b712b604173"
+    }
+  },
+  {
+    "title": "دعاء قرآني - سورة المؤمنون، الآية 97",
+    "categorySlug": "quranic-duas",
+    "textArabic": "وَقُل رَّبِّ أَعُوذُ بِكَ مِنْ هَمَزَٰتِ ٱلشَّيَـٰطِينِ",
+    "sourceType": "quran",
+    "source": {
+      "book": "القرآن الكريم",
+      "reference": "سورة المؤمنون، الآية 97",
+      "hadithGrade": "not_applicable"
+    },
+    "order": 24,
+    "status": "draft",
+    "_id": {
+      "$oid": "7af32cc85a6caa07aab991e7"
+    },
+    "category": {
+      "$oid": "47d48807b3244b712b604173"
+    }
+  },
+  {
+    "title": "دعاء قرآني - سورة المؤمنون، الآية 109",
+    "categorySlug": "quranic-duas",
+    "textArabic": "إِنَّهُۥ كَانَ فَرِيقٌۭ مِّنْ عِبَادِى يَقُولُونَ رَبَّنَآ ءَامَنَّا فَٱغْفِرْ لَنَا وَٱرْحَمْنَا وَأَنتَ خَيْرُ ٱلرَّٰحِمِينَ",
+    "sourceType": "quran",
+    "source": {
+      "book": "القرآن الكريم",
+      "reference": "سورة المؤمنون، الآية 109",
+      "hadithGrade": "not_applicable"
+    },
+    "order": 25,
+    "status": "draft",
+    "_id": {
+      "$oid": "7bf32e5b3297beda328350f4"
+    },
+    "category": {
+      "$oid": "47d48807b3244b712b604173"
+    }
+  },
+  {
+    "title": "دعاء قرآني - سورة المؤمنون، الآية 118",
+    "categorySlug": "quranic-duas",
+    "textArabic": "وَقُل رَّبِّ ٱغْفِرْ وَٱرْحَمْ وَأَنتَ خَيْرُ ٱلرَّٰحِمِينَ",
+    "sourceType": "quran",
+    "source": {
+      "book": "القرآن الكريم",
+      "reference": "سورة المؤمنون، الآية 118",
+      "hadithGrade": "not_applicable"
+    },
+    "order": 26,
+    "status": "draft",
+    "_id": {
+      "$oid": "7cf32feee8bdd9c93eda8745"
+    },
+    "category": {
+      "$oid": "47d48807b3244b712b604173"
+    }
+  },
+  {
+    "title": "دعاء قرآني - سورة الفرقان، الآية 65",
+    "categorySlug": "quranic-duas",
+    "textArabic": "وَٱلَّذِينَ يَقُولُونَ رَبَّنَا ٱصْرِفْ عَنَّا عَذَابَ جَهَنَّمَ ۖ إِنَّ عَذَابَهَا كَانَ غَرَامًا",
+    "sourceType": "quran",
+    "source": {
+      "book": "القرآن الكريم",
+      "reference": "سورة الفرقان، الآية 65",
+      "hadithGrade": "not_applicable"
+    },
+    "order": 27,
+    "status": "draft",
+    "_id": {
+      "$oid": "7df33181c0e8ee9cc6a44652"
+    },
+    "category": {
+      "$oid": "47d48807b3244b712b604173"
+    }
+  },
+  {
+    "title": "دعاء قرآني - سورة النمل، الآية 19",
+    "categorySlug": "quranic-duas",
+    "textArabic": "فَتَبَسَّمَ ضَاحِكًۭا مِّن قَوْلِهَا وَقَالَ رَبِّ أَوْزِعْنِىٓ أَنْ أَشْكُرَ نِعْمَتَكَ ٱلَّتِىٓ أَنْعَمْتَ عَلَىَّ وَعَلَىٰ وَٰلِدَىَّ وَأَنْ أَعْمَلَ صَـٰلِحًۭا تَرْضَىٰهُ وَأَدْخِلْنِى بِرَحْمَتِكَ فِى عِبَادِكَ ٱلصَّـٰلِحِينَ",
+    "sourceType": "quran",
+    "source": {
+      "book": "القرآن الكريم",
+      "reference": "سورة النمل، الآية 19",
+      "hadithGrade": "not_applicable"
+    },
+    "order": 28,
+    "status": "draft",
+    "_id": {
+      "$oid": "76f3267c3867b0237c93cba3"
+    },
+    "category": {
+      "$oid": "47d48807b3244b712b604173"
+    }
+  },
+  {
+    "title": "دعاء قرآني - سورة القصص، الآية 16",
+    "categorySlug": "quranic-duas",
+    "textArabic": "قَالَ رَبِّ إِنِّى ظَلَمْتُ نَفْسِى فَٱغْفِرْ لِى فَغَفَرَ لَهُۥٓ ۚ إِنَّهُۥ هُوَ ٱلْغَفُورُ ٱلرَّحِيمُ",
+    "sourceType": "quran",
+    "source": {
+      "book": "القرآن الكريم",
+      "reference": "سورة القصص، الآية 16",
+      "hadithGrade": "not_applicable"
+    },
+    "order": 29,
+    "status": "draft",
+    "_id": {
+      "$oid": "77f3280f1092c4f6045d8ab0"
+    },
+    "category": {
+      "$oid": "47d48807b3244b712b604173"
+    }
+  },
+  {
+    "title": "دعاء قرآني - سورة غافر، الآية 7",
+    "categorySlug": "quranic-duas",
+    "textArabic": "ٱلَّذِينَ يَحْمِلُونَ ٱلْعَرْشَ وَمَنْ حَوْلَهُۥ يُسَبِّحُونَ بِحَمْدِ رَبِّهِمْ وَيُؤْمِنُونَ بِهِۦ وَيَسْتَغْفِرُونَ لِلَّذِينَ ءَامَنُوا۟ رَبَّنَا وَسِعْتَ كُلَّ شَىْءٍۢ رَّحْمَةًۭ وَعِلْمًۭا فَٱغْفِرْ لِلَّذِينَ تَابُوا۟ وَٱتَّبَعُوا۟ سَبِيلَكَ وَقِهِمْ عَذَابَ ٱلْجَحِيمِ",
+    "sourceType": "quran",
+    "source": {
+      "book": "القرآن الكريم",
+      "reference": "سورة غافر، الآية 7",
+      "hadithGrade": "not_applicable"
+    },
+    "order": 30,
+    "status": "draft",
+    "_id": {
+      "$oid": "84f57b1d97c47e1406d8943a"
+    },
+    "category": {
+      "$oid": "47d48807b3244b712b604173"
+    }
+  },
+  {
+    "title": "دعاء قرآني - سورة الأحقاف، الآية 15",
+    "categorySlug": "quranic-duas",
+    "textArabic": "وَوَصَّيْنَا ٱلْإِنسَـٰنَ بِوَٰلِدَيْهِ إِحْسَـٰنًا ۖ حَمَلَتْهُ أُمُّهُۥ كُرْهًۭا وَوَضَعَتْهُ كُرْهًۭا ۖ وَحَمْلُهُۥ وَفِصَـٰلُهُۥ ثَلَـٰثُونَ شَهْرًا ۚ حَتَّىٰٓ إِذَا بَلَغَ أَشُدَّهُۥ وَبَلَغَ أَرْبَعِينَ سَنَةًۭ قَالَ رَبِّ أَوْزِعْنِىٓ أَنْ أَشْكُرَ نِعْمَتَكَ ٱلَّتِىٓ أَنْعَمْتَ عَلَىَّ وَعَلَىٰ وَٰلِدَىَّ وَأَنْ أَعْمَلَ صَـٰلِحًۭا تَرْضَىٰهُ وَأَصْلِحْ لِى فِى ذُرِّيَّتِىٓ ۖ إِنِّى تُبْتُ إِلَيْكَ وَإِنِّى مِنَ ٱلْمُسْلِمِينَ",
+    "sourceType": "quran",
+    "source": {
+      "book": "القرآن الكريم",
+      "reference": "سورة الأحقاف، الآية 15",
+      "hadithGrade": "not_applicable"
+    },
+    "order": 31,
+    "status": "draft",
+    "_id": {
+      "$oid": "83f5798abf996941542021e9"
+    },
+    "category": {
+      "$oid": "47d48807b3244b712b604173"
+    }
+  },
+  {
+    "title": "دعاء قرآني - سورة الحشر، الآية 10",
+    "categorySlug": "quranic-duas",
+    "textArabic": "وَٱلَّذِينَ جَآءُو مِنۢ بَعْدِهِمْ يَقُولُونَ رَبَّنَا ٱغْفِرْ لَنَا وَلِإِخْوَٰنِنَا ٱلَّذِينَ سَبَقُونَا بِٱلْإِيمَـٰنِ وَلَا تَجْعَلْ فِى قُلُوبِنَا غِلًّۭا لِّلَّذِينَ ءَامَنُوا۟ رَبَّنَآ إِنَّكَ رَءُوفٌۭ رَّحِيمٌ",
+    "sourceType": "quran",
+    "source": {
+      "book": "القرآن الكريم",
+      "reference": "سورة الحشر، الآية 10",
+      "hadithGrade": "not_applicable"
+    },
+    "order": 32,
+    "status": "draft",
+    "_id": {
+      "$oid": "82f577f7481aa7ba72fcc418"
+    },
+    "category": {
+      "$oid": "47d48807b3244b712b604173"
+    }
+  },
+  {
+    "title": "دعاء قرآني - سورة الممتحنة، الآية 4",
+    "categorySlug": "quranic-duas",
+    "textArabic": "قَدْ كَانَتْ لَكُمْ أُسْوَةٌ حَسَنَةٌۭ فِىٓ إِبْرَٰهِيمَ وَٱلَّذِينَ مَعَهُۥٓ إِذْ قَالُوا۟ لِقَوْمِهِمْ إِنَّا بُرَءَٰٓؤُا۟ مِنكُمْ وَمِمَّا تَعْبُدُونَ مِن دُونِ ٱللَّهِ كَفَرْنَا بِكُمْ وَبَدَا بَيْنَنَا وَبَيْنَكُمُ ٱلْعَدَٰوَةُ وَٱلْبَغْضَآءُ أَبَدًا حَتَّىٰ تُؤْمِنُوا۟ بِٱللَّهِ وَحْدَهُۥٓ إِلَّا قَوْلَ إِبْرَٰهِيمَ لِأَبِيهِ لَأَسْتَغْفِرَنَّ لَكَ وَمَآ أَمْلِكُ لَكَ مِنَ ٱللَّهِ مِن شَىْءٍۢ ۖ رَّبَّنَا عَلَيْكَ تَوَكَّلْنَا وَإِلَيْكَ أَنَبْنَا وَإِلَيْكَ ٱلْمَصِيرُ",
+    "sourceType": "quran",
+    "source": {
+      "book": "القرآن الكريم",
+      "reference": "سورة الممتحنة، الآية 4",
+      "hadithGrade": "not_applicable"
+    },
+    "order": 33,
+    "status": "draft",
+    "_id": {
+      "$oid": "81f576646fef92e7f73fe157"
+    },
+    "category": {
+      "$oid": "47d48807b3244b712b604173"
+    }
+  },
+  {
+    "title": "دعاء قرآني - سورة الممتحنة، الآية 5",
+    "categorySlug": "quranic-duas",
+    "textArabic": "رَبَّنَا لَا تَجْعَلْنَا فِتْنَةًۭ لِّلَّذِينَ كَفَرُوا۟ وَٱغْفِرْ لَنَا رَبَّنَآ ۖ إِنَّكَ أَنتَ ٱلْعَزِيزُ ٱلْحَكِيمُ",
+    "sourceType": "quran",
+    "source": {
+      "book": "القرآن الكريم",
+      "reference": "سورة الممتحنة، الآية 5",
+      "hadithGrade": "not_applicable"
+    },
+    "order": 34,
+    "status": "draft",
+    "_id": {
+      "$oid": "80f574d1f870d16041505c06"
+    },
+    "category": {
+      "$oid": "47d48807b3244b712b604173"
+    }
+  },
+  {
+    "title": "دعاء قرآني - سورة التحريم، الآية 8",
+    "categorySlug": "quranic-duas",
+    "textArabic": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ تُوبُوٓا۟ إِلَى ٱللَّهِ تَوْبَةًۭ نَّصُوحًا عَسَىٰ رَبُّكُمْ أَن يُكَفِّرَ عَنكُمْ سَيِّـَٔاتِكُمْ وَيُدْخِلَكُمْ جَنَّـٰتٍۢ تَجْرِى مِن تَحْتِهَا ٱلْأَنْهَـٰرُ يَوْمَ لَا يُخْزِى ٱللَّهُ ٱلنَّبِىَّ وَٱلَّذِينَ ءَامَنُوا۟ مَعَهُۥ ۖ نُورُهُمْ يَسْعَىٰ بَيْنَ أَيْدِيهِمْ وَبِأَيْمَـٰنِهِمْ يَقُولُونَ رَبَّنَآ أَتْمِمْ لَنَا نُورَنَا وَٱغْفِرْ لَنَآ ۖ إِنَّكَ عَلَىٰ كُلِّ شَىْءٍۢ قَدِيرٌۭ",
+    "sourceType": "quran",
+    "source": {
+      "book": "القرآن الكريم",
+      "reference": "سورة التحريم، الآية 8",
+      "hadithGrade": "not_applicable"
+    },
+    "order": 35,
+    "status": "draft",
+    "_id": {
+      "$oid": "7ff5733e2045bc8d602cfe35"
+    },
+    "category": {
+      "$oid": "47d48807b3244b712b604173"
+    }
+  }
+]
