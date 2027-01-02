@@ -22,6 +22,15 @@ jobs:
       - name: Type-check backend
         working-directory: server
         run: npm run typecheck
+      - name: Generate manual database import files
+        working-directory: server
+        run: npm run prepare:manual-imports
+      - name: Upload manual import files
+        uses: actions/upload-artifact@v4
+        with:
+          name: mishkat-manual-imports
+          path: server/imports/*.json
+          if-no-files-found: error
 
   frontend:
     runs-on: ubuntu-latest
