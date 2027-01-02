@@ -5,6 +5,8 @@ import mongoose from "mongoose";
 // Keep unrelated Quran, tafsir, and other collections out of this operation.
 const collections = [
   "azkars",
+  "duas",
+  "duacategories",
   "hadiths",
   "seerahperiods",
   "seerahevents",
