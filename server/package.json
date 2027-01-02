@@ -15,7 +15,8 @@
     "seed:seerah": "tsx src/scripts/seed-seerah.ts",
     "seed:companions": "tsx src/scripts/seed-companions.ts",
     "seed:library": "tsx src/scripts/seed-library.ts",
-    "test": "tsx --test src/tests/*.test.ts"
+    "test": "tsx --test src/tests/*.test.ts",
+    "prepare:hadith-import": "tsx src/scripts/prepare-hadith-import.ts"
   },
   "dependencies": {
     "bcrypt": "^5",
