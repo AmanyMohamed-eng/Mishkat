@@ -10,30 +10,21 @@
       <stop offset=".48" stop-color="#f3c66b"/>
       <stop offset="1" stop-color="#b87935"/>
     </linearGradient>
-    <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#c4a2ff" stop-opacity=".55"/>
-      <stop offset="1" stop-color="#7c3aed" stop-opacity="0"/>
-    </linearGradient>
-    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="9"/>
-    </filter>
   </defs>
   <rect width="512" height="512" rx="112" fill="#170827"/>
   <rect x="17" y="17" width="478" height="478" rx="100" fill="url(#violet)" stroke="url(#gold)" stroke-width="7"/>
-  <path d="M55 362V211C55 101 139 48 256 48s201 53 201 163v151" fill="none" stroke="url(#gold)" stroke-width="5" opacity=".45"/>
-  <path d="M78 342V222c0-96 72-151 178-151s178 55 178 151v120" fill="none" stroke="#c9a8ff" stroke-width="2" opacity=".22"/>
-  <path d="M256 83c-44 0-80 36-80 80 0 35 23 65 55 76-12-14-19-32-19-51 0-42 34-76 76-76 10 0 20 2 29 6-15-21-37-35-61-35z" fill="url(#gold)"/>
-  <path d="M256 145l-7 13h14z" fill="url(#gold)"/>
-  <circle cx="124" cy="160" r="5" fill="#f9dfa0"/><circle cx="388" cy="160" r="5" fill="#f9dfa0"/>
-  <path d="M116 257c0-44 34-80 77-80 28 0 49 13 63 34 14-21 35-34 63-34 43 0 77 36 77 80v81H116z" fill="url(#glow)" opacity=".8"/>
-  <path d="M133 340V256c0-34 26-61 59-61 29 0 49 18 64 48 15-30 35-48 64-48 33 0 59 27 59 61v84" fill="none" stroke="url(#gold)" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M256 227c-26-42-62-55-89-55" fill="none" stroke="#f6d58b" stroke-width="5" stroke-linecap="round" opacity=".9"/>
-  <path d="M256 227c26-42 62-55 89-55" fill="none" stroke="#f6d58b" stroke-width="5" stroke-linecap="round" opacity=".9"/>
-  <path d="M105 365c54-11 104 1 151 38 47-37 97-49 151-38l-151 86z" fill="url(#gold)"/>
-  <path d="M147 367c38-1 74 11 109 35 35-24 71-36 109-35l-109 65z" fill="#32134f"/>
-  <path d="M175 369c28 4 55 15 81 34 26-19 53-30 81-34" fill="none" stroke="#f5d998" stroke-width="7" stroke-linecap="round"/>
-  <path d="M256 404v31" stroke="#f5d998" stroke-width="4" stroke-linecap="round"/>
-  <path d="M84 400c47-15 91-13 132 7M428 400c-47-15-91-13-132 7" fill="none" stroke="#c99cff" stroke-width="3" opacity=".7" stroke-linecap="round"/>
-  <path d="M90 110l8 17 17 8-17 8-8 17-8-17-17-8 17-8zM422 110l7 14 14 7-14 7-7 14-7-14-14-7 14-7z" fill="url(#gold)" opacity=".85"/>
-  <circle cx="150" cy="222" r="3" fill="#fff0c5"/><circle cx="362" cy="222" r="3" fill="#fff0c5"/>
+  <path d="M92 350V218C92 124 157 65 256 65s164 59 164 153v132" fill="none" stroke="#d8b6ff" stroke-width="3" opacity=".32"/>
+  <path d="M256 83c-38 0-69 31-69 69 0 30 19 56 46 65-10-12-16-27-16-44 0-36 29-65 65-65 9 0 17 2 25 5-13-18-31-30-51-30z" fill="url(#gold)"/>
+  <path d="M256 142l-7 13h14z" fill="url(#gold)"/>
+  <path d="M111 170l7 14 14 7-14 7-7 14-7-14-14-7 14-7zM401 170l7 14 14 7-14 7-7 14-7-14-14-7 14-7z" fill="url(#gold)" opacity=".8"/>
+  <path d="M143 249c0-34 26-61 59-61 24 0 42 13 54 36 12-23 30-36 54-36 33 0 59 27 59 61v58H143z" fill="#a879e8" opacity=".22"/>
+  <path d="M256 212c-20-31-45-43-72-43M256 212c20-31 45-43 72-43" fill="none" stroke="url(#gold)" stroke-width="5" stroke-linecap="round"/>
+  <text x="256" y="315" text-anchor="middle" direction="rtl" unicode-bidi="plaintext"
+    font-family="Noto Naskh Arabic, Amiri, serif" font-size="91" font-weight="700"
+    fill="url(#gold)" stroke="#8c5b24" stroke-width="1.5" paint-order="stroke">مشكاة</text>
+  <path d="M105 359c54-12 104 0 151 38 47-38 97-50 151-38l-151 91z" fill="url(#gold)"/>
+  <path d="M148 361c38-1 73 11 108 35 35-24 70-36 108-35l-108 66z" fill="#32134f"/>
+  <path d="M176 365c27 4 54 15 80 34 26-19 53-30 80-34" fill="none" stroke="#f5d998" stroke-width="7" stroke-linecap="round"/>
+  <path d="M256 399v35" stroke="#f5d998" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="155" cy="119" r="4" fill="#fff0c5"/><circle cx="357" cy="119" r="4" fill="#fff0c5"/>
 </svg>
