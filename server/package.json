@@ -19,7 +19,8 @@
     "prepare:hadith-import": "tsx src/scripts/prepare-hadith-import.ts",
     "prepare:linked-import": "tsx src/scripts/prepare-linked-import.ts",
     "prepare:manual-imports": "tsx src/scripts/prepare-manual-imports.ts",
-    "prepare:companion-events": "tsx src/scripts/prepare-companion-events-import.ts"
+    "prepare:companion-events": "tsx src/scripts/prepare-companion-events-import.ts",
+    "publish:trusted-content": "tsx src/scripts/publish-trusted-content.ts"
   },
   "dependencies": {
     "bcrypt": "^5",
