@@ -1,4 +1,6 @@
-import { Component, inject } from '@angular/core';
+import { Component, inject, signal, PLATFORM_ID } from '@angular/core';
+import { HttpClient } from '@angular/common/http';
+import { isPlatformBrowser } from '@angular/common';
 import { ActivatedRoute } from '@angular/router';
 
 @Component({
@@ -65,22 +67,96 @@ export class HomePage {
 @Component({
   standalone: true,
   template: `
-    <section class="section-page">
-      <span class="eyebrow">مِشكاة · {{ title }}</span>
-      <h1>{{ title }}</h1>
-      <p>{{ description }}</p>
-      <div class="coming-soon"><span>✧</span><strong>القسم قيد التجهيز</strong><small>سيتم ربط هذه الصفحة ببيانات الـ API الخاصة بها ضمن مراحل تنفيذ الواجهة.</small></div>
-      <a href="/" class="back-link">العودة للرئيسية ←</a>
+    <section class="content-page" dir="rtl">
+      <header class="page-hero"><span class="eyebrow">مِشكاة · {{ title }}</span><h1>{{ title }}</h1><p>{{ description }}</p></header>
+      @if (endpoint) {
+        <label class="content-search"><span>⌕</span><input type="search" [value]="query()" (input)="query.set($any($event.target).value)" placeholder="ابحث داخل المحتوى..." /></label>
+        @if (loading()) { <p class="state">جارٍ تحميل المحتوى...</p> }
+        @if (error()) { <p class="state error">{{ error() }}</p> }
+        <div class="record-grid">
+          @for (record of filteredRecords(); track record._id || record.slug || record.order) {
+            <article class="record">
+              <span class="record-kicker">{{ record.category?.nameArabic || record.section || record.period?.titleArabic || record.source?.book || title }}</span>
+              <h2>{{ recordTitle(record) }}</h2>
+              <p class="arabic" [class.long-text]="isLong(recordBody(record))">{{ recordBody(record) }}</p>
+              @if (record.translation || record.summary || record.description) { <p class="secondary">{{ record.translation || record.summary || record.description }}</p> }
+              @if (record.repeatCount) { <small class="repeat">التكرار: {{ record.repeatCount }} مرات</small> }
+              @if (record.reference?.title || record.source?.reference) { <small class="source">المصدر: {{ record.reference?.title || record.source?.book }} {{ record.source?.reference || '' }}</small> }
+              @if (record.video?.url || record.videoUrl) { <a class="source-link" [href]="record.video?.url || record.videoUrl" target="_blank" rel="noopener noreferrer">مشاهدة المادة المرئية ↗</a> }
+            </article>
+          }
+        </div>
+        @if (!loading() && !error() && filteredRecords().length === 0) { <div class="empty"><span>✧</span><strong>لا يوجد محتوى منشور للعرض حاليًا</strong><small>سيظهر المحتوى هنا بمجرد نشره من قاعدة البيانات.</small></div> }
+      } @else {
+        <div class="interactive-panel">
+          @if (kind === 'tasbeeh') {
+            <div class="counter">{{ count() }}</div>
+            <p>خُذ لحظة هادئة وابدأ ذكرك.</p>
+            <div class="counter-actions"><button type="button" (click)="increment()">سبّح</button><button type="button" class="reset" (click)="count.set(0)">إعادة ضبط</button></div>
+            <p class="counter-hint">سبحان الله · الحمد لله · الله أكبر</p>
+          } @else if (kind === 'favorites') {
+            <strong>مساحتك الشخصية</strong><p>يمكنك حفظ مواضع القراءة والمحتوى المفضل بعد تسجيل الدخول وتفعيل المزامنة.</p>
+            <a href="/login">تسجيل الدخول</a>
+          } @else {
+            <strong>مرحبًا بك في مِشكاة</strong><p>سجّل الدخول للوصول إلى رحلتك الشخصية ومتابعة ما تحفظه.</p>
+          }
+        </div>
+      }
     </section>
   `,
   styles: [`
-    :host { display:block; }.section-page { min-height:460px; padding:42px; border:1px solid var(--line); border-radius:20px; background:var(--surface); }.eyebrow { color:var(--accent); font-size:11px; }.section-page h1 { margin:12px 0; font-family:'Amiri',serif; font-size:38px; color:var(--text); }.section-page>p { color:var(--muted); font-size:13px; }.coming-soon { display:grid; justify-items:center; gap:10px; max-width:430px; margin:65px auto 35px; padding:30px; border:1px dashed var(--line); border-radius:16px; text-align:center; }.coming-soon span { color:var(--accent); font-size:28px; }.coming-soon strong { color:var(--text); }.coming-soon small { color:var(--muted); line-height:1.9; }.back-link { color:var(--accent); text-decoration:none; font-size:12px; }
+    :host{display:block;color:var(--text)}.content-page{display:grid;gap:17px}.page-hero{padding:30px 32px;border-radius:20px;background:linear-gradient(120deg,#56364b,#81566f 65%,#b17b8f);color:#fff}.eyebrow{font-size:11px;color:#f2dce6}.page-hero h1{font:700 34px 'Amiri',serif;margin:7px 0}.page-hero p{margin:0;color:#f6eaf0;font-size:12px;line-height:2}
+    .content-search{display:flex;align-items:center;gap:10px;padding:0 15px;min-height:45px;border:1px solid var(--line);border-radius:11px;background:var(--surface);color:var(--muted)}.content-search input{width:100%;border:0;outline:0;background:transparent;color:var(--text);font:inherit;font-size:12px}
+    .record-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.record{padding:19px;border:1px solid var(--line);border-radius:15px;background:var(--surface);min-width:0}.record-kicker{font-size:10px;color:var(--accent)}.record h2{font:700 20px 'Amiri',serif;margin:8px 0;color:var(--text)}.arabic{font:20px/2 'Amiri',serif;white-space:pre-line;color:var(--text)}.long-text{font-size:17px}.secondary{font-size:12px;line-height:1.9;color:var(--muted)}.repeat,.source{display:block;margin-top:8px;font-size:10px;color:var(--muted)}.source-link{display:inline-block;margin-top:10px;color:var(--accent);font-size:11px;text-decoration:none}
+    .state,.empty{text-align:center;padding:35px;color:var(--muted);font-size:12px}.error{color:#b44e58}.empty{display:grid;justify-items:center;gap:8px;border:1px dashed var(--line);border-radius:15px;background:var(--surface)}.empty span{font-size:28px;color:var(--accent)}.empty small{font-size:10px}
+    .interactive-panel{display:grid;justify-items:center;gap:12px;min-height:320px;padding:35px;border:1px solid var(--line);border-radius:18px;background:var(--surface);text-align:center}.interactive-panel p{color:var(--muted);font-size:12px}.counter{display:grid;place-items:center;width:170px;height:170px;border:8px solid #eadbe3;border-radius:50%;background:#f8f0f4;color:#70465e;font:700 55px 'Amiri',serif}.counter-actions{display:flex;gap:10px}.counter-actions button{border:0;border-radius:10px;padding:12px 26px;background:#70465e;color:white;cursor:pointer}.counter-actions .reset{background:#f0e4ea;color:#70465e}.counter-hint{font:18px 'Amiri',serif!important}.interactive-panel a{color:var(--accent)}
+    @media(max-width:650px){.record-grid{grid-template-columns:1fr}.page-hero{padding:23px}.page-hero h1{font-size:29px}}
   `]
 })
 export class SectionPage {
   private readonly route = inject(ActivatedRoute);
+  private readonly http = inject(HttpClient);
+  private readonly browser = isPlatformBrowser(inject(PLATFORM_ID));
   protected readonly title = String(this.route.snapshot.data['title'] ?? 'القسم');
   protected readonly description = String(this.route.snapshot.data['description'] ?? '');
+  protected readonly endpoint = String(this.route.snapshot.data['endpoint'] ?? '');
+  protected readonly kind = String(this.route.snapshot.data['kind'] ?? '');
+  protected readonly query = signal('');
+  protected readonly records = signal<any[]>([]);
+  protected readonly loading = signal(false);
+  protected readonly error = signal('');
+  protected readonly count = signal(0);
+
+  constructor() {
+    if (!this.browser || !this.endpoint) return;
+    this.loading.set(true);
+    this.http.get<any>('http://localhost:5000/api/v1' + this.endpoint).subscribe({
+      next: (response) => {
+        const list = Array.isArray(response) ? response
+          : Array.isArray(response?.data) ? response.data
+          : Array.isArray(response?.items) ? response.items
+          : Array.isArray(response?.events) ? response.events
+          : [];
+        this.records.set(list);
+        this.loading.set(false);
+      },
+      error: () => { this.loading.set(false); this.error.set('تعذّر تحميل المحتوى. تأكدي من تشغيل الخادم ووجود بيانات منشورة.'); }
+    });
+  }
+
+  protected filteredRecords(): any[] {
+    const q = this.query().trim().toLocaleLowerCase();
+    if (!q) return this.records();
+    return this.records().filter((item) => JSON.stringify(item).toLocaleLowerCase().includes(q));
+  }
+  protected recordTitle(item: any): string {
+    return item.nameArabic || item.titleArabic || item.title || item.titleEnglish || item.nameEnglish || item.slug || 'محتوى من مِشكاة';
+  }
+  protected recordBody(item: any): string {
+    return item.text || item.textArabic || item.contentArabic || item.explanation || item.summary || item.description || item.meaning || 'تفاصيل هذا المحتوى ستظهر عند فتحه.';
+  }
+  protected isLong(value: string): boolean { return value.length > 420; }
+  protected increment(): void { this.count.update(v => v + 1); }
 }
 
 
