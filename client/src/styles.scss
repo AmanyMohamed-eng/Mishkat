@@ -1,6 +1,16 @@
 @import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;500;600;700;800&display=swap');
+
+:root {
+  color-scheme: light;
+  --oasis-deep: #164E4A;
+  --oasis-teal: #36A69A;
+  --oasis-coral: #F18470;
+  --oasis-sun: #F2C45C;
+  --oasis-ivory: #FFF8EC;
+}
 * { box-sizing: border-box; }
 html { direction: rtl; scroll-behavior: smooth; }
-body { margin: 0; font-family: 'Cairo', sans-serif; background: #f8f5f8; }
+body { margin: 0; font-family: 'Cairo', sans-serif; background: var(--oasis-ivory); }
 button, input, textarea, select { font: inherit; }
 a { -webkit-tap-highlight-color: transparent; }
+::selection { background: #B8DED5; color: #164E4A; }
