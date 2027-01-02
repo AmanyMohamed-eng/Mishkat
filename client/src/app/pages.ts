@@ -115,7 +115,7 @@ export class HomePage {
             @if (savedAyahs().length) {
               <div class="saved-list">
                 @for (saved of savedAyahs(); track saved.surahNumber + '-' + saved.ayahNumber) {
-                  <article class="record"><span class="record-kicker">سورة {{ saved.surahNumber }} · الآية {{ saved.ayahNumber }}</span><p class="arabic">{{ saved.textUthmani }}</p><div class="saved-actions"><a [href]="'/quran?surah=' + saved.surahNumber">العودة للقرآن</a><button type="button" (click)="removeSaved(saved)">إزالة من المحفوظات</button></div></article>
+                  <article class="record"><span class="record-kicker">سورة {{ saved.surahNumber }} · الآية {{ saved.ayahNumber }}</span><p class="arabic">{{ saved.textUthmani }}</p><div class="saved-actions"><a href="/quran">العودة للقرآن</a><button type="button" (click)="removeSaved(saved)">إزالة من المحفوظات</button></div></article>
                 }
               </div>
             } @else { <strong>لم تحفظ آيات بعد</strong><p>استخدمي زر «حفظ الآية» أثناء القراءة لتجديها هنا.</p><a href="/quran">ابدئي القراءة</a> }
@@ -347,7 +347,12 @@ export class QuranPage {
         this.loading.set(false);
         const lastRead = this.journey.getLastRead();
         const initial = response.data?.find((item) => item.surahNumber === lastRead?.surahNumber) ?? response.data?.[0];
-        if (initial) this.selectSurah(initial);
+        if (initial) {
+          this.selectSurah(initial);
+          if (lastRead && initial.surahNumber === lastRead.surahNumber) {
+            this.journey.saveLastRead(lastRead.surahNumber, lastRead.ayahNumber);
+          }
+        }
       },
       error: () => {
         this.loading.set(false);
