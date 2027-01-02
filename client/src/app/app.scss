@@ -1,15 +1,15 @@
 :host { display:block; min-height:100vh; }
 .app-shell {
-  --bg:#FFF8EC; --surface:#FFFFFF; --surface-soft:#EAF4EF; --text:#173F3B;
-  --muted:#71827C; --accent:#23877D; --accent-strong:#164E4A; --line:#DCE9E1;
-  --coral:#F18470; --sun:#F2C45C;
+  --bg:#FBF6F8; --surface:#FFFFFF; --surface-soft:#F3E8EE; --text:#493342;
+  --muted:#877785; --accent:#80536D; --accent-strong:#68445B; --line:#E8DCE3;
+  --coral:#C7839A; --sun:#D7B66D;
   min-height:100vh; background:var(--bg); color:var(--text); transition:background .2s,color .2s;
 }
 .app-shell.dark-theme {
   color-scheme:dark;
-  --bg:#102B29; --surface:#173936; --surface-soft:#204944; --text:#F5F4E9;
-  --muted:#B4C9C1; --accent:#65C5B7; --accent-strong:#9ADBCD; --line:#315A54;
-  --coral:#FF9A83; --sun:#F4D078;
+  --bg:#251C26; --surface:#332633; --surface-soft:#493448; --text:#FBF4F7;
+  --muted:#D0BBC8; --accent:#D49BB4; --accent-strong:#E6BBD0; --line:#594355;
+  --coral:#E5A6BC; --sun:#E4C887;
 }
 .topbar { min-height:76px; padding:0 5vw; display:flex; align-items:center; justify-content:space-between; gap:28px; background:var(--surface); border-bottom:1px solid var(--line); }
 .brand { display:flex; align-items:center; gap:11px; color:var(--text); text-decoration:none; min-width:180px; }
