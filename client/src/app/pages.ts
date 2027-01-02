@@ -27,6 +27,23 @@ import { JourneyStorageService, type SavedAyah } from './journey-storage.service
     </section>
     <section class="continue-strip"><div><span class="eyebrow">أكمل رحلتك</span><h2>كل عودة تبدأ من خطوة</h2><p>تابع القراءة أو افتح جلسة ذكر قصيرة. سنضيف مزامنة موضعك وملاحظاتك إلى مساحتك الشخصية.</p></div><div class="continue-actions"><a href="/quran">القرآن والتدبر</a><a href="/tasbeeh">ابدأ التسبيح</a></div></section>
     <div class="section-heading"><div><span class="eyebrow">اكتشف بالمعنى</span><h2>ماذا يحتاج قلبك اليوم؟</h2></div><p>مداخل مختلفة لموضوع واحد</p></div>
+    <section class="explore-search">
+      <label><span>اكتشف بالمعنى</span><input type="search" [value]="searchQuery()" (input)="searchQuery.set($any($event.target).value)" (keydown.enter)="searchByMeaning()" placeholder="اكتب: الصبر، الرحمة، التوبة، الرزق..." /></label>
+      <button type="button" (click)="searchByMeaning()" [disabled]="searchLoading()">{{ searchLoading() ? 'جارٍ البحث...' : 'ابحث في مِشكاة' }}</button>
+    </section>
+    @if (searchError()) { <p class="search-error">{{ searchError() }}</p> }
+    @if (searchGroups().length) {
+      <section class="meaning-results">
+        @for (group of searchGroups(); track group.key) {
+          <article class="meaning-group"><h3>{{ group.label }}</h3>
+            @for (item of group.items; track item._id || item.slug || item.ayahNumber) {
+              <p>{{ item.nameArabic || item.titleArabic || item.title || item.textArabic || item.textSimple || item.text || item.summary || item.meaning || item.contentArabic }}</p>
+            }
+            <a [href]="group.href">استكشف هذا الباب ←</a>
+          </article>
+        }
+      </section>
+    }
     <section class="topic-grid"><a href="/quran"><strong>الصبر</strong><span>آيات ومعانٍ وتفسير</span></a><a href="/azkar"><strong>الطمأنينة</strong><span>أذكار وأدعية مأثورة</span></a><a href="/seerah"><strong>الثبات</strong><span>مواقف من السيرة النبوية</span></a><a href="/library"><strong>القدوة</strong><span>قصص الأنبياء والصالحين</span></a></section>
     <div class="section-heading"><div><span class="eyebrow">أبواب مِشكاة</span><h2>رحلات تتجاوز التصفح المعتاد</h2></div><p>تعلّم، تدبّر، وارجع لما أثر فيك</p></div>
     <section class="feature-grid">
@@ -54,6 +71,31 @@ import { JourneyStorageService, type SavedAyah } from './journey-storage.service
   `]
 })
 export class HomePage {
+  private readonly http = inject(HttpClient);
+  protected readonly searchQuery = signal('');
+  protected readonly searchResults = signal<Record<string, any[]> | null>(null);
+  protected readonly searchLoading = signal(false);
+  protected readonly searchError = signal('');
+  protected searchGroups(): { key: string; label: string; href: string; items: any[] }[] {
+    const labels: Record<string, { label: string; href: string }> = {
+      Ayah: { label: 'القرآن الكريم', href: '/quran' }, Tafsir: { label: 'التفسير', href: '/quran' },
+      Hadith: { label: 'الحديث', href: '/hadith' }, Azkar: { label: 'الأذكار', href: '/azkar' },
+      Dua: { label: 'الأدعية', href: '/duas' }, SeerahEvent: { label: 'السيرة', href: '/seerah' },
+      Companion: { label: 'الصحابة', href: '/companions' }, Library: { label: 'المكتبة', href: '/library' },
+      AsmaName: { label: 'أسماء الله الحسنى', href: '/asma' }
+    };
+    return Object.entries(this.searchResults() ?? {}).filter(([, items]) => items?.length)
+      .map(([key, items]) => ({ key, ...labels[key], items }));
+  }
+  protected searchByMeaning(): void {
+    const q = this.searchQuery().trim();
+    if (q.length < 2) { this.searchError.set('اكتب كلمتين على الأقل للبحث.'); return; }
+    this.searchLoading.set(true); this.searchError.set('');
+    this.http.get<any>('http://localhost:5000/api/v1/search', { params: { q } }).subscribe({
+      next: response => { this.searchResults.set(response.data ?? {}); this.searchLoading.set(false); },
+      error: () => { this.searchLoading.set(false); this.searchError.set('تعذّر البحث الآن. تأكدي من تشغيل الخادم.'); }
+    });
+  }
   private readonly dailyContent = [
     { ayahRef: "البقرة · ١٥٢", ayah: "فَاذْكُرُونِي أَذْكُرْكُمْ وَاشْكُرُوا لِي وَلَا تَكْفُرُونِ", reflection: "الذكر والشكر صلة متجددة بالله، وليسا مجرد كلمات تُقال على عجل.", value: "الشكر", meaning: "لاحظ نعمة اعتدت وجودها، وتأمل كيف تستخدمها في الخير.", step: "اكتب نعمة واحدة، ثم استخدمها اليوم في عمل نافع.", dhikr: "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ", dhikrNote: "اجمع بين تنزيه الله وحمده، وقل الذكر بتأنٍ وحضور قلب.", dhikrSource: "صحيح البخاري، كتاب الدعوات؛ وصحيح مسلم، كتاب الذكر.", storyTitle: "عبادة الشاكر", story: "كان النبي ﷺ يقوم من الليل حتى تتفطر قدماه، فلما سُئل عن ذلك قال: «أفلا أكون عبدًا شكورًا؟»", storySource: "صحيح البخاري، حديث ٤٨٣٧." },
     { ayahRef: "الرعد · ٢٨", ayah: "أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ", reflection: "طمأنينة القلب ليست وعدًا بزوال كل ابتلاء، بل سكينة يستمدها القلب من صلته بالله.", value: "الطمأنينة", meaning: "امنح نفسك لحظة هدوء، وردّ قلبك إلى ذكر الله بدل الاسترسال مع القلق.", step: "ابتعد عن المشتتات لدقيقة وردد ذكرًا تعرفه.", dhikr: "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ", dhikrNote: "استعن بالله واعترف أن القوة والتوفيق منه سبحانه.", dhikrSource: "صحيح البخاري، حديث ٦٣٨٤؛ وصحيح مسلم، كتاب الذكر.", storyTitle: "الكلمة التي تطمئن", story: "علّم النبي ﷺ أصحابه أن «لا حول ولا قوة إلا بالله» كنز من كنوز الجنة؛ فهي تذكير بالافتقار إلى الله.", storySource: "صحيح البخاري، حديث ٦٣٨٤." },
@@ -126,7 +168,7 @@ export class HomePage {
       }
     </section>
   `,
-  styles: [`
+  styles: [`.explore-search{display:flex;gap:9px;margin:12px 0}.explore-search label{display:flex;align-items:center;gap:10px;flex:1;padding:0 14px;border:1px solid var(--line);border-radius:11px;background:var(--surface);font-size:11px;color:var(--accent)}.explore-search input{width:100%;min-width:0;border:0;outline:0;background:transparent;padding:12px 0;color:var(--text);font:inherit}.explore-search button{border:0;border-radius:10px;padding:0 17px;background:#75485f;color:white;font-size:11px;cursor:pointer}.explore-search button:disabled{opacity:.6}.search-error{font-size:11px;color:#b44e58}.meaning-results{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.meaning-group{padding:14px;border:1px solid var(--line);border-radius:13px;background:var(--surface)}.meaning-group h3{font:700 17px 'Amiri',serif;margin:0 0 8px}.meaning-group p{font:14px/1.8 'Amiri',serif;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:7px}.meaning-group a{font-size:10px;color:var(--accent);text-decoration:none}@media(max-width:760px){.meaning-results{grid-template-columns:1fr}.explore-search{flex-wrap:wrap}.explore-search button{min-height:42px}}
     :host{display:block;color:var(--text)}.content-page{display:grid;gap:17px}.page-hero{padding:30px 32px;border-radius:20px;background:linear-gradient(120deg,#56364b,#81566f 65%,#b17b8f);color:#fff}.eyebrow{font-size:11px;color:#f2dce6}.page-hero h1{font:700 34px 'Amiri',serif;margin:7px 0}.page-hero p{margin:0;color:#f6eaf0;font-size:12px;line-height:2}
     .content-search{display:flex;align-items:center;gap:10px;padding:0 15px;min-height:45px;border:1px solid var(--line);border-radius:11px;background:var(--surface);color:var(--muted)}.content-search input{width:100%;border:0;outline:0;background:transparent;color:var(--text);font:inherit;font-size:12px}
     .record-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.record{padding:19px;border:1px solid var(--line);border-radius:15px;background:var(--surface);min-width:0}.record-kicker{font-size:10px;color:var(--accent)}.record h2{font:700 20px 'Amiri',serif;margin:8px 0;color:var(--text)}.arabic{font:20px/2 'Amiri',serif;white-space:pre-line;color:var(--text)}.long-text{font-size:17px}.secondary{font-size:12px;line-height:1.9;color:var(--muted)}.repeat,.source{display:block;margin-top:8px;font-size:10px;color:var(--muted)}.source-link{display:inline-block;margin-top:10px;color:var(--accent);font-size:11px;text-decoration:none}
