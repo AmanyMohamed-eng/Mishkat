@@ -1,0 +1,328 @@
+[
+  {
+    "slug": "first-revelation-and-khadijah-support",
+    "titleArabic": "خديجة رضي الله عنها ومواساة النبي ﷺ عند بدء الوحي",
+    "titleEnglish": "Khadijah comforts the Prophet after the first revelation",
+    "description": "عاد النبي ﷺ من غار حراء بعد نزول الوحي عليه، فطمأنته خديجة رضي الله عنها وذكّرته بخصاله من صلة الرحم وإعانة المحتاج وإكرام الضيف. وتذكر الرواية ذهابها به إلى ورقة بن نوفل. يُعرض الحدث بوصفه موقفًا ثابتًا في خبر بدء الوحي.",
+    "dateLabel": "بداية البعثة",
+    "dateCertainty": "established",
+    "companions": [
+      "khadijah-bint-khuwaylid"
+    ],
+    "sources": [
+      {
+        "title": "صحيح البخاري، كتاب بدء الوحي، حديث 3",
+        "author": "محمد بن إسماعيل البخاري",
+        "sourceUrl": "https://sunnah.com/bukhari:3",
+        "notes": "أصل خبر بدء الوحي ومواساة خديجة رضي الله عنها."
+      }
+    ],
+    "order": 1,
+    "status": "under_review"
+  },
+  {
+    "slug": "bilal-persecution-in-makkah",
+    "titleArabic": "ثبات بلال بن رباح رضي الله عنه على التوحيد",
+    "titleEnglish": "Bilal's steadfastness under persecution",
+    "description": "كان بلال رضي الله عنه من المستضعفين الذين تعرضوا للأذى في مكة بسبب إسلامهم، وثبت على التوحيد. تذكر كتب السيرة خبر تعذيبه وشراء أبي بكر رضي الله عنه له وإعتاقه؛ وتفاصيل القصة تحتاج إلى مراجعة أسانيد الروايات قبل النشر.",
+    "dateLabel": "العهد المكي",
+    "dateCertainty": "approximate",
+    "companions": [
+      "bilal-ibn-rabah",
+      "abu-bakr-as-siddiq"
+    ],
+    "sources": [
+      {
+        "title": "سيرة ابن هشام",
+        "author": "ابن هشام",
+        "sourceUrl": "https://shamela.ws/book/238ની",
+        "notes": "مرجع تاريخي عام؛ يلزم ضبط موضع النص وتخريج تفاصيل الخبر."
+      }
+    ],
+    "order": 2,
+    "status": "under_review"
+  },
+  {
+    "slug": "sumayyah-martyrdom",
+    "titleArabic": "سمية بنت خياط رضي الله عنها من أوائل الشهداء",
+    "titleEnglish": "Sumayyah bint Khayyat among the earliest martyrs",
+    "description": "تذكر مصادر السيرة أن سمية بنت خياط رضي الله عنها تعرضت للأذى بسبب إسلامها وقُتلت في مكة، وتُذكر في كتب السيرة ضمن أوائل شهداء الإسلام. تبقى تفاصيل الروايات التاريخية بحاجة إلى مقابلة مصادرها.",
+    "dateLabel": "العهد المكي",
+    "dateCertainty": "approximate",
+    "companions": [
+      "sumayyah-bint-khayyat",
+      "ammar-ibn-yasir",
+      "yasir-ibn-amir"
+    ],
+    "sources": [
+      {
+        "title": "سيرة ابن هشام",
+        "author": "ابن هشام",
+        "sourceUrl": "https://shamela.ws/book/238",
+        "notes": "مرجع في أخبار أوائل المسلمين بمكة؛ يحتاج الحدث إلى مراجعة موضع الرواية."
+      }
+    ],
+    "order": 3,
+    "status": "under_review"
+  },
+  {
+    "slug": "migration-to-abyssinia",
+    "titleArabic": "الهجرة إلى الحبشة",
+    "titleEnglish": "The migration to Abyssinia",
+    "description": "هاجر عدد من المسلمين إلى الحبشة فرارًا بدينهم من أذى قريش. وتُذكر أسماء من الصحابة والصحابيات في روايات السيرة، ومنهم أسماء بنت عميس رضي الله عنها. تُراجع قوائم المشاركين وتفاصيل الوفود من مصادر السيرة قبل اعتمادها.",
+    "dateLabel": "نحو السنة الخامسة من البعثة",
+    "dateCertainty": "approximate",
+    "companions": [
+      "asma-bint-umays",
+      "jaafar-ibn-abi-talib"
+    ],
+    "sources": [
+      {
+        "title": "سيرة ابن هشام",
+        "author": "ابن هشام",
+        "sourceUrl": "https://shamela.ws/book/238",
+        "notes": "مرجع تاريخي لأخبار الهجرة إلى الحبشة."
+      }
+    ],
+    "order": 4,
+    "status": "under_review"
+  },
+  {
+    "slug": "migration-to-madinah-asma",
+    "titleArabic": "أسماء بنت أبي بكر رضي الله عنها وتجهيز الهجرة",
+    "titleEnglish": "Asma bint Abi Bakr and preparations for the Hijrah",
+    "description": "تروي أسماء بنت أبي بكر رضي الله عنها خبر تجهيز الطعام للنبي ﷺ وأبيها عند خروجهما مهاجرين، وارتباط ذلك بلقب ذات النطاقين. أصل الخبر وارد في صحيح البخاري.",
+    "dateLabel": "الهجرة النبوية، 1 هـ",
+    "dateCertainty": "established",
+    "companions": [
+      "asma-bint-abi-bakr",
+      "abu-bakr-as-siddiq"
+    ],
+    "sources": [
+      {
+        "title": "صحيح البخاري، حديث 3905",
+        "author": "محمد بن إسماعيل البخاري",
+        "sourceUrl": "https://sunnah.com/bukhari:3905",
+        "notes": "خبر أسماء رضي الله عنها في الهجرة."
+      }
+    ],
+    "order": 5,
+    "status": "under_review"
+  },
+  {
+    "slug": "abu-bakr-in-the-cave",
+    "titleArabic": "أبو بكر رضي الله عنه مع النبي ﷺ في الغار",
+    "titleEnglish": "Abu Bakr accompanies the Prophet in the cave",
+    "description": "صحب أبو بكر الصديق رضي الله عنه النبي ﷺ في الهجرة، وكان معه في الغار. أشار القرآن إلى هذا الموقف في سورة التوبة، الآية 40، وترد تفاصيله في كتب الحديث والسيرة.",
+    "dateLabel": "الهجرة النبوية، 1 هـ",
+    "dateCertainty": "established",
+    "companions": [
+      "abu-bakr-as-siddiq"
+    ],
+    "sources": [
+      {
+        "title": "القرآن الكريم، سورة التوبة، الآية 40",
+        "author": "القرآن الكريم",
+        "sourceUrl": "https://quran.com/9/40",
+        "notes": "النص القرآني يثبت صحبة الغار."
+      }
+    ],
+    "order": 6,
+    "status": "under_review"
+  },
+  {
+    "slug": "salman-and-trench",
+    "titleArabic": "سلمان الفارسي رضي الله عنه وفكرة الخندق",
+    "titleEnglish": "Salman al-Farisi and the trench",
+    "description": "في غزوة الأحزاب أُخذ برأي سلمان الفارسي رضي الله عنه في حفر الخندق حول المدينة. يُذكر الحدث في مصادر السيرة والمغازي، وتحتاج تفاصيل نسبة الاقتراح وصياغة المشورة إلى مراجعة المصادر التاريخية.",
+    "dateLabel": "5 هـ",
+    "dateCertainty": "approximate",
+    "companions": [
+      "salman-al-farisi"
+    ],
+    "sources": [
+      {
+        "title": "السيرة النبوية لابن هشام",
+        "author": "ابن هشام",
+        "sourceUrl": "https://shamela.ws/book/238",
+        "notes": "مرجع تاريخي لأخبار غزوة الخندق."
+      }
+    ],
+    "order": 7,
+    "status": "under_review"
+  },
+  {
+    "slug": "hamza-at-uhud",
+    "titleArabic": "استشهاد حمزة بن عبد المطلب رضي الله عنه في أُحد",
+    "titleEnglish": "Hamza ibn Abd al-Muttalib at Uhud",
+    "description": "استشهد حمزة بن عبد المطلب رضي الله عنه في غزوة أُحد. وتعرض كتب الحديث والسيرة خبر مقتله ومكانته، ويجب إبقاء تفاصيل الكيفية والروايات ضمن حدود المصادر المحققة.",
+    "dateLabel": "3 هـ",
+    "dateCertainty": "established",
+    "companions": [
+      "hamza-ibn-abd-al-muttalib"
+    ],
+    "sources": [
+      {
+        "title": "صحيح البخاري، كتاب المغازي، أخبار غزوة أُحد",
+        "author": "محمد بن إسماعيل البخاري",
+        "sourceUrl": "https://sunnah.com/bukhari",
+        "notes": "تُراجع أبواب المغازي والروايات ذات الصلة قبل اعتماد النص التفصيلي."
+      }
+    ],
+    "order": 8,
+    "status": "under_review"
+  },
+  {
+    "slug": "nusaybah-at-uhud",
+    "titleArabic": "نسيبة بنت كعب رضي الله عنها يوم أُحد",
+    "titleEnglish": "Nusaybah bint Ka'b at Uhud",
+    "description": "تذكر كتب السيرة مشاركة نسيبة بنت كعب رضي الله عنها في أُحد وثباتها في الموقف. تفاصيل الروايات التاريخية وألفاظها متفاوتة، ولذلك يبقى هذا السجل قيد المراجعة ولا يُنشر قبل التحقق.",
+    "dateLabel": "3 هـ",
+    "dateCertainty": "approximate",
+    "companions": [
+      "nusaybah-bint-kab"
+    ],
+    "sources": [
+      {
+        "title": "السيرة النبوية لابن هشام",
+        "author": "ابن هشام",
+        "sourceUrl": "https://shamela.ws/book/238",
+        "notes": "مرجع تاريخي؛ يلزم تعيين موضع الخبر ومقارنة طرقه."
+      }
+    ],
+    "order": 9,
+    "status": "under_review"
+  },
+  {
+    "slug": "umm-salama-at-hudaybiyyah",
+    "titleArabic": "مشورة أم سلمة رضي الله عنها يوم الحديبية",
+    "titleEnglish": "Umm Salama's counsel at Hudaybiyyah",
+    "description": "لما تأخر الصحابة في التحلل بعد صلح الحديبية، أشارت أم سلمة رضي الله عنها على النبي ﷺ أن يخرج فينحر هديه ويحلق، فاقتدى به الصحابة. يرد أصل الخبر في كتب الحديث والسيرة.",
+    "dateLabel": "6 هـ",
+    "dateCertainty": "established",
+    "companions": [
+      "umm-salama-bint-abi-umayya"
+    ],
+    "sources": [
+      {
+        "title": "صحيح البخاري، حديث 2731–2732",
+        "author": "محمد بن إسماعيل البخاري",
+        "sourceUrl": "https://sunnah.com/bukhari:2731",
+        "notes": "خبر صلح الحديبية ومشورة أم سلمة رضي الله عنها."
+      }
+    ],
+    "order": 10,
+    "status": "under_review"
+  },
+  {
+    "slug": "abu-bakr-after-prophets-death",
+    "titleArabic": "موقف أبي بكر رضي الله عنه بعد وفاة النبي ﷺ",
+    "titleEnglish": "Abu Bakr's address after the Prophet's death",
+    "description": "بعد وفاة النبي ﷺ خطب أبو بكر رضي الله عنه في الناس وذكّرهم بأن من كان يعبد محمدًا فإن محمدًا قد مات، ومن كان يعبد الله فإن الله حي لا يموت، ثم تلا آية آل عمران 144. أصل الخبر ثابت في صحيح البخاري.",
+    "dateLabel": "11 هـ",
+    "dateCertainty": "established",
+    "companions": [
+      "abu-bakr-as-siddiq",
+      "umar-ibn-al-khattab"
+    ],
+    "sources": [
+      {
+        "title": "صحيح البخاري، حديث 3667",
+        "author": "محمد بن إسماعيل البخاري",
+        "sourceUrl": "https://sunnah.com/bukhari:3667",
+        "notes": "خبر موقف أبي بكر رضي الله عنه عقب الوفاة."
+      }
+    ],
+    "order": 11,
+    "status": "under_review"
+  },
+  {
+    "slug": "quran-compilation-abu-bakr-umar",
+    "titleArabic": "جمع القرآن في عهد أبي بكر رضي الله عنه",
+    "titleEnglish": "The compilation of the Quran during Abu Bakr's caliphate",
+    "description": "بعد وقعة اليمامة أشار عمر بن الخطاب رضي الله عنه على أبي بكر بجمع القرآن، فكلف أبو بكر زيد بن ثابت بالمهمة. يرد الخبر مفصلًا في صحيح البخاري، ويجب عدم الخلط بين الجمع الأول ونسخ المصاحف في عهد عثمان.",
+    "dateLabel": "بعد وقعة اليمامة، 12 هـ تقريبًا",
+    "dateCertainty": "established",
+    "companions": [
+      "abu-bakr-as-siddiq",
+      "umar-ibn-al-khattab",
+      "uthman-ibn-affan"
+    ],
+    "sources": [
+      {
+        "title": "صحيح البخاري، حديث 4986",
+        "author": "محمد بن إسماعيل البخاري",
+        "sourceUrl": "https://sunnah.com/bukhari:4986",
+        "notes": "خبر جمع القرآن في عهد أبي بكر رضي الله عنه."
+      }
+    ],
+    "order": 12,
+    "status": "under_review"
+  },
+  {
+    "slug": "uthman-standardization-mushaf",
+    "titleArabic": "نسخ المصاحف في عهد عثمان رضي الله عنه",
+    "titleEnglish": "Standardizing the Mushaf during Uthman's caliphate",
+    "description": "لما ظهرت الحاجة إلى توحيد القراءة المكتوبة بين الأمصار، أمر عثمان بن عفان رضي الله عنه بنسخ المصاحف وإرسالها إلى الأقاليم. يرد أصل الخبر في صحيح البخاري.",
+    "dateLabel": "نحو 25 هـ",
+    "dateCertainty": "approximate",
+    "companions": [
+      "uthman-ibn-affan",
+      "ali-ibn-abi-talib"
+    ],
+    "sources": [
+      {
+        "title": "صحيح البخاري، حديث 4987",
+        "author": "محمد بن إسماعيل البخاري",
+        "sourceUrl": "https://sunnah.com/bukhari:4987",
+        "notes": "خبر نسخ المصاحف في خلافة عثمان رضي الله عنه."
+      }
+    ],
+    "order": 13,
+    "status": "under_review"
+  },
+  {
+    "slug": "fatimah-after-prophets-death",
+    "titleArabic": "فاطمة رضي الله عنها بعد وفاة النبي ﷺ",
+    "titleEnglish": "Fatimah after the Prophet's death",
+    "description": "تروي عائشة رضي الله عنها أن فاطمة رضي الله عنها سألت أبا بكر عن ميراثها، ودار بينهما الحوار المعروف في حديث: لا نورث ما تركنا صدقة. يُعرض الخبر بنصه وسياقه من الرواية دون إضافة استنتاجات مذهبية.",
+    "dateLabel": "11 هـ",
+    "dateCertainty": "established",
+    "companions": [
+      "fatimah-bint-muhammad",
+      "abu-bakr-as-siddiq",
+      "aisha-bint-abi-bakr"
+    ],
+    "sources": [
+      {
+        "title": "صحيح البخاري، حديث 6725",
+        "author": "محمد بن إسماعيل البخاري",
+        "sourceUrl": "https://sunnah.com/bukhari:6725",
+        "notes": "خبر مطالبة فاطمة رضي الله عنها بالميراث كما ورد في الرواية."
+      }
+    ],
+    "order": 14,
+    "status": "under_review"
+  },
+  {
+    "slug": "bilal-first-call-to-prayer",
+    "titleArabic": "بلال رضي الله عنه ومكانته في الأذان",
+    "titleEnglish": "Bilal and the call to prayer",
+    "description": "كان بلال بن رباح رضي الله عنه من مؤذني النبي ﷺ، وتثبت أحاديث صحيحة فضله ومكانته. يُخصص السجل لعرض خدمته في الأذان، مع تجنب تفاصيل غير موثقة عن أول أذان أو ترتيب الأحداث.",
+    "dateLabel": "العهد المدني",
+    "dateCertainty": "unknown",
+    "companions": [
+      "bilal-ibn-rabah"
+    ],
+    "sources": [
+      {
+        "title": "صحيح البخاري، كتاب الأذان",
+        "author": "محمد بن إسماعيل البخاري",
+        "sourceUrl": "https://sunnah.com/bukhari",
+        "notes": "تُحدد الرواية المناسبة قبل تحرير النص النهائي."
+      }
+    ],
+    "order": 15,
+    "status": "under_review"
+  }
+]
