@@ -35,7 +35,7 @@
       {
         "title": "سيرة ابن هشام",
         "author": "ابن هشام",
-        "sourceUrl": "https://shamela.ws/book/238ની",
+        "sourceUrl": "https://shamela.ws/book/238",
         "notes": "مرجع تاريخي عام؛ يلزم ضبط موضع النص وتخريج تفاصيل الخبر."
       }
     ],
@@ -73,8 +73,7 @@
     "dateLabel": "نحو السنة الخامسة من البعثة",
     "dateCertainty": "approximate",
     "companions": [
-      "asma-bint-umays",
-      "jaafar-ibn-abi-talib"
+      "asma-bint-umays"
     ],
     "sources": [
       {
