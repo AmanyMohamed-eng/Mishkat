@@ -207,8 +207,19 @@ export class SectionPage {
     this.http.get<any>('http://localhost:5000/api/v1' + this.endpoint).subscribe({
       next: (response) => {
         const list = Array.isArray(response) ? response : Array.isArray(response?.data) ? response.data : Array.isArray(response?.items) ? response.items : Array.isArray(response?.events) ? response.events : [];
-        this.records.set(list);
-        this.loading.set(false);
+        if (this.endpoint === '/seerah/periods') {
+          this.http.get<any>('http://localhost:5000/api/v1/seerah/events?page=1&limit=100').subscribe({
+            next: eventsResponse => {
+              const events = Array.isArray(eventsResponse?.events) ? eventsResponse.events : [];
+              this.records.set([...list, ...events]);
+              this.loading.set(false);
+            },
+            error: () => { this.records.set(list); this.loading.set(false); }
+          });
+        } else {
+          this.records.set(list);
+          this.loading.set(false);
+        }
       },
       error: () => { this.loading.set(false); this.error.set('تعذّر تحميل المحتوى. تأكدي من تشغيل الخادم ووجود بيانات منشورة.'); }
     });
