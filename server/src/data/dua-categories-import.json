@@ -1,0 +1,66 @@
+[
+  {
+    "nameArabic": "أدعية قرآنية",
+    "nameEnglish": "Quranic Duas",
+    "slug": "quranic-duas",
+    "description": "الأدعية الواردة في القرآن الكريم.",
+    "order": 1,
+    "status": "published"
+  },
+  {
+    "nameArabic": "أدعية الأنبياء",
+    "nameEnglish": "Prophets Duas",
+    "slug": "prophets-duas",
+    "description": "أدعية الأنبياء والمرسلين الواردة في القرآن.",
+    "order": 2,
+    "status": "published"
+  },
+  {
+    "nameArabic": "أدعية نبوية",
+    "nameEnglish": "Prophetic Duas",
+    "slug": "prophetic-duas",
+    "description": "الأدعية الثابتة عن النبي محمد ﷺ.",
+    "order": 3,
+    "status": "published"
+  },
+  {
+    "nameArabic": "الاستغفار والتوبة",
+    "nameEnglish": "Repentance and Forgiveness",
+    "slug": "repentance-forgiveness",
+    "description": "أدعية التوبة والاستغفار وطلب المغفرة.",
+    "order": 4,
+    "status": "published"
+  },
+  {
+    "nameArabic": "الهم والكرب",
+    "nameEnglish": "Distress and Anxiety",
+    "slug": "distress-anxiety",
+    "description": "أدعية الهم والحزن والكرب.",
+    "order": 5,
+    "status": "published"
+  },
+  {
+    "nameArabic": "الرزق والخير",
+    "nameEnglish": "Provision and Goodness",
+    "slug": "provision-goodness",
+    "description": "أدعية سؤال الله الرزق والخير والبركة.",
+    "order": 6,
+    "status": "published"
+  },
+  {
+    "nameArabic": "الوالدان والأسرة",
+    "nameEnglish": "Parents and Family",
+    "slug": "parents-family",
+    "description": "أدعية الوالدين والذرية والأسرة.",
+    "order": 7,
+    "status": "published"
+  },
+  {
+    "nameArabic": "الهداية والثبات",
+    "nameEnglish": "Guidance and Steadfastness",
+    "slug": "guidance-steadfastness",
+    "description": "أدعية الهداية والثبات وصلاح القلب.",
+    "order": 8,
+    "status": "published"
+  }
+]
