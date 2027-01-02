@@ -1,5 +1,5 @@
+import { afterNextRender, Component, PLATFORM_ID, inject, signal } from '@angular/core';
 import { isPlatformBrowser } from '@angular/common';
-import { Component, PLATFORM_ID, inject, signal } from '@angular/core';
 import { RouterLink, RouterLinkActive, RouterOutlet } from '@angular/router';
 import { DhikrReminderComponent } from './dhikr-reminder.component';
 
@@ -16,14 +16,16 @@ export class App {
   protected readonly darkMode = signal(false);
 
   constructor() {
-    if (!isPlatformBrowser(this.platformId)) return;
-
-    try {
-      const savedTheme = localStorage.getItem(this.themeStorageKey);
-      this.darkMode.set(savedTheme === 'dark');
-    } catch {
-      // Keep the default light theme when browser storage is unavailable.
-    }
+    // Read browser storage after the first render to keep the SSR and
+    // hydration markup consistent.
+    afterNextRender(() => {
+      if (!isPlatformBrowser(this.platformId)) return;
+      try {
+        this.darkMode.set(localStorage.getItem(this.themeStorageKey) === 'dark');
+      } catch {
+        // Keep the default light theme when browser storage is unavailable.
+      }
+    });
   }
 
   protected toggleTheme(): void {
