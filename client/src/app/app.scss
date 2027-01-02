@@ -159,3 +159,45 @@
   .sidebar a { flex:0 0 auto; white-space:nowrap; padding:9px 11px; }
   .sidebar a span { display:none; }
 }
+
+
+/* Keep legacy page accents readable when the global dark theme is active. */
+.dark-theme .continue-strip {
+  background:#302432;
+  border-color:#594254;
+  color:#F5EAF3;
+}
+.dark-theme .continue-strip p { color:#CBB8C9; }
+.dark-theme .continue-strip .eyebrow { color:#D5B1C9; }
+.dark-theme .continue-actions a { background:#A77B9C; color:#1D1520; }
+.dark-theme .today-strip {
+  background:#332B1F;
+  border-color:#625033;
+  color:#F6E8C8;
+}
+.dark-theme .today-strip p { color:#D4C39C; }
+.dark-theme .today-strip .eyebrow { color:#E2C17F; }
+.dark-theme .feature-card:nth-child(2) .feature-icon,
+.dark-theme .feature-card:nth-child(6) .feature-icon {
+  background:#49303D;
+  color:#E0A0B3;
+}
+.dark-theme .feature-card:nth-child(3) .feature-icon {
+  background:#46391F;
+  color:#E2C17F;
+}
+.dark-theme .counter {
+  border-color:#594254;
+  background:#332638;
+  color:#E4C8E8;
+}
+.dark-theme .counter-actions button { background:#A77B9C; color:#1D1520; }
+.dark-theme .counter-actions .reset {
+  background:#403044;
+  color:#E4C8E8;
+}
+.dark-theme .voice-button {
+  border-color:#A77B9C;
+  background:#302432;
+  color:#E4C8E8;
+}
