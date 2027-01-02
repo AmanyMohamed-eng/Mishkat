@@ -2,15 +2,15 @@
 
 :root {
   color-scheme: light;
-  --oasis-deep: #164E4A;
-  --oasis-teal: #36A69A;
-  --oasis-coral: #F18470;
-  --oasis-sun: #F2C45C;
-  --oasis-ivory: #FFF8EC;
+  --oasis-deep: #4F6034;
+  --oasis-teal: #7F9160;
+  --oasis-coral: #C7836D;
+  --oasis-sun: #D7B66D;
+  --oasis-ivory: #F6F7F0;
 }
 * { box-sizing: border-box; }
 html { direction: rtl; scroll-behavior: smooth; }
 body { margin: 0; font-family: 'Cairo', sans-serif; background: var(--oasis-ivory); }
 button, input, textarea, select { font: inherit; }
 a { -webkit-tap-highlight-color: transparent; }
-::selection { background: #B8DED5; color: #164E4A; }
+::selection { background: #DCE5CB; color: #30382A; }
