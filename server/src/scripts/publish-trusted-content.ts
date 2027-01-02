@@ -4,7 +4,8 @@ import mongoose from "mongoose";
 // Only publish the content collections involved in the missing public sections.
 // Keep unrelated Quran, tafsir, and other collections out of this operation.
 const collections = [
-  "azkars",
+  "asmanames",  
+   "azkars",
   "duas",
   "duacategories",
   "hadiths",
