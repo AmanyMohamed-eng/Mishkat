@@ -69,6 +69,8 @@ export class HomePage {
   template: `
     <section class="content-page" dir="rtl">
       <header class="page-hero"><span class="eyebrow">مِشكاة · {{ title }}</span><h1>{{ title }}</h1><p>{{ description }}</p></header>
+      @if (title === 'الأذكار والأدعية') { <nav class="subnav"><a href="/azkar">الأذكار</a><a href="/duas">الأدعية المأثورة</a></nav> }
+      @if (title === 'المكتبة الإسلامية') { <nav class="journey-links"><a href="/prophets">قصص الأنبياء</a><a href="/tabiun">التابعون</a><a href="/places">الأماكن التاريخية</a><a href="/sunnah">السنة النبوية</a></nav> }
       @if (endpoint) {
         <label class="content-search"><span>⌕</span><input type="search" [value]="query()" (input)="query.set($any($event.target).value)" placeholder="ابحث داخل المحتوى..." /></label>
         @if (loading()) { <p class="state">جارٍ تحميل المحتوى...</p> }
@@ -91,8 +93,12 @@ export class HomePage {
         <div class="interactive-panel">
           @if (kind === 'tasbeeh') {
             <div class="counter">{{ count() }}</div><p>خُذ لحظة هادئة وابدأ ذكرك.</p>
-            <div class="counter-actions"><button type="button" (click)="increment()">سبّح</button><button type="button" class="reset" (click)="count.set(0)">إعادة ضبط</button></div>
-            <p class="counter-hint">سبحان الله · الحمد لله · الله أكبر</p>
+            <div class="counter-actions"><button type="button" (click)="increment()">سبّح باللمس</button><button type="button" class="reset" (click)="count.set(0)">إعادة ضبط</button></div>
+            <button type="button" class="voice-button" (click)="toggleVoice()">{{ voiceListening() ? 'إيقاف العدّ الصوتي' : 'ابدأ العدّ الصوتي' }}</button>
+            <p class="counter-hint">انطق الذكر بوضوح: سبحان الله، الحمد لله، الله أكبر، لا إله إلا الله.</p>
+            @if (voiceMessage()) { <small class="voice-message" role="status">{{ voiceMessage() }}</small> }
+          } @else if (kind === 'library') {
+            <div class="journey-links"><a href="/prophets">قصص الأنبياء</a><a href="/tabiun">التابعون</a><a href="/places">الكعبة والأقصى والمسجد النبوي</a><a href="/sunnah">السنة النبوية</a></div>
           } @else if (kind === 'favorites') {
             <strong>مساحتك الشخصية</strong><p>يمكنك حفظ مواضع القراءة والمحتوى المفضل بعد تسجيل الدخول وتفعيل المزامنة.</p><a href="/login">تسجيل الدخول</a>
           } @else {
@@ -107,7 +113,7 @@ export class HomePage {
     .content-search{display:flex;align-items:center;gap:10px;padding:0 15px;min-height:45px;border:1px solid var(--line);border-radius:11px;background:var(--surface);color:var(--muted)}.content-search input{width:100%;border:0;outline:0;background:transparent;color:var(--text);font:inherit;font-size:12px}
     .record-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.record{padding:19px;border:1px solid var(--line);border-radius:15px;background:var(--surface);min-width:0}.record-kicker{font-size:10px;color:var(--accent)}.record h2{font:700 20px 'Amiri',serif;margin:8px 0;color:var(--text)}.arabic{font:20px/2 'Amiri',serif;white-space:pre-line;color:var(--text)}.long-text{font-size:17px}.secondary{font-size:12px;line-height:1.9;color:var(--muted)}.repeat,.source{display:block;margin-top:8px;font-size:10px;color:var(--muted)}.source-link{display:inline-block;margin-top:10px;color:var(--accent);font-size:11px;text-decoration:none}
     .state,.empty{text-align:center;padding:35px;color:var(--muted);font-size:12px}.error{color:#b44e58}.empty{display:grid;justify-items:center;gap:8px;border:1px dashed var(--line);border-radius:15px;background:var(--surface)}.empty span{font-size:28px;color:var(--accent)}.empty small{font-size:10px}
-    .interactive-panel{display:grid;justify-items:center;gap:12px;min-height:320px;padding:35px;border:1px solid var(--line);border-radius:18px;background:var(--surface);text-align:center}.interactive-panel p{color:var(--muted);font-size:12px}.counter{display:grid;place-items:center;width:170px;height:170px;border:8px solid #eadbe3;border-radius:50%;background:#f8f0f4;color:#70465e;font:700 55px 'Amiri',serif}.counter-actions{display:flex;gap:10px}.counter-actions button{border:0;border-radius:10px;padding:12px 26px;background:#70465e;color:white;cursor:pointer}.counter-actions .reset{background:#f0e4ea;color:#70465e}.counter-hint{font:18px 'Amiri',serif!important}
+    .interactive-panel{display:grid;justify-items:center;gap:12px;min-height:320px;padding:35px;border:1px solid var(--line);border-radius:18px;background:var(--surface);text-align:center}.interactive-panel p{color:var(--muted);font-size:12px}.counter{display:grid;place-items:center;width:170px;height:170px;border:8px solid #eadbe3;border-radius:50%;background:#f8f0f4;color:#70465e;font:700 55px 'Amiri',serif}.counter-actions{display:flex;gap:10px}.counter-actions button{border:0;border-radius:10px;padding:12px 26px;background:#70465e;color:white;cursor:pointer}.counter-actions .reset{background:#f0e4ea;color:#70465e} .counter-hint{font:18px 'Amiri',serif!important}.voice-button{border:1px solid #80536d;border-radius:10px;padding:10px 18px;background:#fff;color:#70465e;cursor:pointer}.voice-message{font-size:10px;color:var(--muted)}.subnav,.journey-links{display:flex;gap:9px;flex-wrap:wrap}.subnav a,.journey-links a{padding:10px 14px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--accent);font-size:11px;text-decoration:none}
     @media(max-width:650px){.record-grid{grid-template-columns:1fr}.page-hero{padding:23px}.page-hero h1{font-size:29px}}
   `]
 })
@@ -124,6 +130,9 @@ export class SectionPage {
   protected readonly loading = signal(false);
   protected readonly error = signal('');
   protected readonly count = signal(0);
+  protected readonly voiceListening = signal(false);
+  protected readonly voiceMessage = signal('');
+  private recognition: any = null;
 
   constructor() {
     if (!this.browser || !this.endpoint) return;
@@ -145,6 +154,35 @@ export class SectionPage {
   protected recordBody(item: any): string { return item.text || item.textArabic || item.contentArabic || item.explanation || item.summary || item.description || item.meaning || 'تفاصيل هذا المحتوى ستظهر عند فتحه.'; }
   protected isLong(value: string): boolean { return value.length > 420; }
   protected increment(): void { this.count.update(value => value + 1); }
+  protected toggleVoice(): void {
+    if (this.voiceListening()) {
+      this.recognition?.stop();
+      this.voiceListening.set(false);
+      return;
+    }
+    const SpeechRecognition = (globalThis as any).SpeechRecognition || (globalThis as any).webkitSpeechRecognition;
+    if (!SpeechRecognition) {
+      this.voiceMessage.set('التعرّف الصوتي غير مدعوم في هذا المتصفح. استخدمي العدّ باللمس.');
+      return;
+    }
+    const recognition = new SpeechRecognition();
+    this.recognition = recognition;
+    recognition.lang = 'ar-EG';
+    recognition.continuous = true;
+    recognition.interimResults = false;
+    recognition.onstart = () => { this.voiceListening.set(true); this.voiceMessage.set('أستمع للذكر فقط؛ لن أعدّ الكلام غير المطابق.'); };
+    recognition.onresult = (event: any) => {
+      for (let i = event.resultIndex; i < event.results.length; i++) {
+        if (!event.results[i].isFinal) continue;
+        const phrase = String(event.results[i][0]?.transcript ?? '').replace(/[ًٌٍَُِّْـ]/g, '').replace(/[أإآ]/g, 'ا').replace(/\s+/g, ' ').trim();
+        const accepted = ['سبحان الله', 'الحمد لله', 'الله اكبر', 'لا اله الا الله'];
+        if (accepted.includes(phrase)) this.count.update(value => value + 1);
+      }
+    };
+    recognition.onerror = () => { this.voiceMessage.set('تعذّر التعرّف على الصوت. تحققي من إذن الميكروفون.'); this.voiceListening.set(false); };
+    recognition.onend = () => this.voiceListening.set(false);
+    try { recognition.start(); } catch { this.voiceMessage.set('تعذّر بدء الميكروفون.'); this.voiceListening.set(false); }
+  }
 }
 
 
