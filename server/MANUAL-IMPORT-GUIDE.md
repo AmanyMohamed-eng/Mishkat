@@ -38,3 +38,12 @@ In Atlas: Database → Browse Collections → database `mishkat` → collection 
 - Content keeps its editorial status. Draft and under-review content is not returned by public endpoints until it is reviewed and published.
 - Hadiths are intentionally separate because the existing book/category collections already have Atlas-generated IDs. Use the dedicated hadith conversion process after exporting those collections from Atlas.
 - The 15-minute browser reminder requires notification permission and the Mishkat tab to remain open. Browser notifications cannot be guaranteed while the site is closed without a configured push-notification service.
+
+
+## Companion events
+
+Run `npm run prepare:companion-events` from `server`. This creates `server/imports/companion-events.json` with companion references matching the deterministic IDs used by the companions import file. Import it into `companionevents` only after the `companions` collection has been imported. All event records are `under_review` until their historical wording and source references are reviewed.
+
+## Hadiths
+
+Follow `server/HADITH-IMPORT-GUIDE.md`. Hadith import needs exports of the existing Atlas `hadithbooks` and `hadithcategories` collections so each narration/category can reference their actual ObjectIds. The converter writes to `server/imports/hadiths.json` and will stop rather than create broken references.
